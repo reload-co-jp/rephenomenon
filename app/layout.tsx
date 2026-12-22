@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import type { ReactNode } from "react"
 import { Footer } from "@/components/Footer"
+import { GoogleAnalytics } from "@/components/GoogleAnalytics"
 import { Header } from "@/components/Header"
 import { Container } from "@/components/Layout"
 import { site } from "@/lib/site"
@@ -22,6 +23,7 @@ const RootLayout = ({ children }: { children: ReactNode }) => (
         <Container style={{ paddingTop: "2rem" }}>{children}</Container>
       </main>
       <Footer />
+      <GoogleAnalytics />
     </body>
   </html>
 )
