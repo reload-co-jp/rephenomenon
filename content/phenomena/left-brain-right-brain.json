@@ -1,0 +1,52 @@
+{
+  "id": "left-brain-right-brain",
+  "slug": "left-brain-right-brain",
+  "name": "右脳型・左脳型",
+  "reading": "うのうがたさのうがた",
+  "englishName": "Left-brained / right-brained",
+  "aliases": [
+    {
+      "name": "右脳派・左脳派",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "人は右脳か左脳のどちらかが優位で、性格や能力が決まるとされる説。脳画像の研究では支持されていない。",
+  "experience": "腕の組み方で、「あなたは右脳型」と診断された。",
+  "categories": ["neuroscience", "psychology"],
+  "tags": ["doubtful", "personality"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "脳の左右に役割の違いはあるが、人を右脳型と左脳型に分ける根拠は見つかっていない。"
+  },
+  "profile": {
+    "subject": "脳の左右の役割と、個人の性格や能力",
+    "mechanism": "働きの偏りは、部位ごとのもので、脳全体のものではない"
+  },
+  "description": [
+    "「右脳は創造的、左脳は論理的」という分け方は、診断や教材で人気があります。言葉の処理が左側に偏りやすいなど、機能の左右差そのものは事実です。"
+  ],
+  "research": [
+    "2013年の研究は、7歳から29歳までの1011人の脳画像を調べました。左右どちらかに偏ったつながりは見られましたが、それは脳の一部ごとの性質でした。脳全体で左右のどちらかが強い人がいるという考えには、合わない結果でした。[@nielsen-2013]"
+  ],
+  "misconceptions": [
+    "脳に左右差がないという意味ではありません。否定されているのは、人の型を分ける部分です。"
+  ],
+  "relations": [
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "誰にでも当てはまる説明が書かれていると、診断の結果が当たっていると感じやすい。"
+    },
+    {
+      "targetId": "blood-type-personality",
+      "type": "similar",
+      "note": "右脳型・左脳型は脳、血液型性格診断は血液型によって、人の性格を分ける。",
+      "common": "体の特徴で性格を分類するが、研究では支持されていない",
+      "difference": "右脳型・左脳型は、脳の左右差という事実を拡大して解釈したもの"
+    }
+  ],
+  "sources": ["nielsen-2013"],
+  "lastReviewedAt": "2026-12-22"
+}

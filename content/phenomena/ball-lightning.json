@@ -1,0 +1,51 @@
+{
+  "id": "ball-lightning",
+  "slug": "ball-lightning",
+  "name": "球電",
+  "reading": "きゅうでん",
+  "englishName": "Ball lightning",
+  "aliases": [
+    {
+      "name": "火の玉",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "球雷",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "雷の近くなどで、光る球が空中を漂うとされる現象。目撃は多いが、確かな観測は少なく、仕組みも未解明。",
+  "experience": "雷の後、光る玉がふわふわ動いていくのを見た。",
+  "categories": ["physics", "nature"],
+  "tags": ["doubtful", "light-and-sound", "nature-observation"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "観測の報告はあるが、とてもまれで、仕組みには定説がない。"
+  },
+  "profile": {
+    "subject": "雷に伴って現れる光る球",
+    "mechanism": "土の成分が関わるという説など、複数の説がある"
+  },
+  "description": [
+    "昔から多くの目撃談があります。しかし、いつどこに現れるか予想できないため、詳しい記録はほとんどありません。"
+  ],
+  "research": [
+    "2014年の論文は、約0.9キロメートル離れた場所から、偶然、球電と見られる光の色や大きさ、明るさの変化を記録したと報告しました。地面への落雷から生じ、横へ移動しました。光の成分からは、土に含まれる元素が、消えるまで検出されました。[@cen-2014]"
+  ],
+  "misconceptions": ["目撃された光る球が、すべて球電だとは限りません。"],
+  "limitations": [
+    "一つの観測から、すべての球電の仕組みを決めることはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "earthquake-animal-anomalies",
+      "type": "related",
+      "note": "どちらも、自然の中の珍しい現象で、目撃談が多い一方、系統立った観測が難しい。"
+    }
+  ],
+  "sources": ["cen-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

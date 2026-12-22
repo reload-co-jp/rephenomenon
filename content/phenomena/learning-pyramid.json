@@ -1,0 +1,52 @@
+{
+  "id": "learning-pyramid",
+  "slug": "learning-pyramid",
+  "name": "ラーニングピラミッド",
+  "reading": "らーにんぐぴらみっど",
+  "englishName": "Learning pyramid",
+  "aliases": [
+    {
+      "name": "学習ピラミッド",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "「読むと10%、教えると90%」のように、学習方法ごとの定着率を示した図。数字の根拠は確認されていない。",
+  "experience": "研修の資料で、三角形の図を何度も見かける。",
+  "categories": ["psychology"],
+  "tags": ["doubtful", "learning", "data"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "数字のもとになった研究は確認されていない。"
+  },
+  "profile": {
+    "subject": "学習方法と記憶の定着",
+    "mechanism": "数字の根拠となる研究が見つからない"
+  },
+  "description": [
+    "講義、読書、実演、討論、人に教えることなどを、定着率の順に並べた三角形の図です。もっともらしい数字ですが、どのように測ったのかが示されていません。"
+  ],
+  "research": [
+    "2018年の論文は、図の由来を過去の文献でたどりました。似た考え方は160年以上前から教育の議論に現れており、実験の結果から生まれたものではないことを示しました。また、人の記憶についての一般的な理解とも大きく異なるとしています。[@letrud-hernes-2018]"
+  ],
+  "misconceptions": [
+    "自分で思い出すことや、作り出すことが記憶に役立つという研究はあります。それは、この図の数字が正しいことの証拠ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "testing-effect",
+      "type": "contrast",
+      "note": "ラーニングピラミッドの数字には根拠がないが、テスト効果は多くの実験で確かめられている。",
+      "common": "受け身でない学び方の利点を説く",
+      "difference": "テスト効果は、条件を比べた実験に基づく"
+    },
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "related",
+      "note": "同じ図が何度も引用されることで、確かなものだと感じられやすくなる。"
+    }
+  ],
+  "sources": ["letrud-hernes-2018"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "boiling-frog",
+  "slug": "boiling-frog",
+  "name": "ゆでガエル現象",
+  "reading": "ゆでがえるげんしょう",
+  "englishName": "Boiling frog",
+  "aliases": [
+    {
+      "name": "ゆでガエルの法則",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "茹でガエル",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "ゆっくり温めた水の中のカエルは、逃げずにゆで上がるとされる話。実際のカエルの行動とは異なるとされる。",
+  "experience": "気づいたときには、会社の状況が手遅れになっていた。",
+  "categories": ["biology", "psychology"],
+  "tags": ["doubtful", "work", "judgment"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "たとえ話としては広く使われるが、カエルの行動としては否定的な見方が多い。"
+  },
+  "profile": {
+    "subject": "ゆっくり進む環境の悪化",
+    "mechanism": "少しずつの変化には気づきにくいという、たとえ"
+  },
+  "description": [
+    "急な変化には対応できても、ゆっくりした変化は見過ごしてしまうことのたとえです。経営や社会問題の話でよく使われます。"
+  ],
+  "research": [
+    "19世紀には、十分にゆっくり温めればカエルは逃げないとする実験の報告がありました。一方、脳を取り除いていないカエルは逃げようとしたという報告もありました。現代の生物学者は、カエルは温度が上がると活発に動き、逃げられるなら逃げると説明し、この話を否定しています。[@wikipedia-boiling-frog]"
+  ],
+  "misconceptions": [
+    "たとえ話として役立つことと、生物の事実として正しいことは別です。"
+  ],
+  "relations": [
+    {
+      "targetId": "normalcy-bias",
+      "type": "similar",
+      "note": "ゆでガエル現象はゆっくりした変化、正常性バイアスは危険を知らせる情報を、深刻に受け止めないことを指す。",
+      "common": "悪い変化への対応が遅れる",
+      "difference": "ゆでガエル現象は、変化が少しずつ進むことに注目したたとえ話"
+    },
+    {
+      "targetId": "change-blindness",
+      "type": "related",
+      "note": "どちらも、目の前の変化に気づかないことに関わる。変化盲は、実験で確かめられた視覚の現象。"
+    }
+  ],
+  "sources": ["wikipedia-boiling-frog"],
+  "lastReviewedAt": "2026-12-22"
+}

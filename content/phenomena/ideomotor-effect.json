@@ -1,0 +1,54 @@
+{
+  "id": "ideomotor-effect",
+  "slug": "ideomotor-effect",
+  "name": "観念運動",
+  "reading": "かんねんうんどう",
+  "englishName": "Ideomotor effect",
+  "aliases": [
+    {
+      "name": "観念運動効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "考えたことが、意図しないうちに体の小さな動きとして表れる現象。こっくりさんなどの説明とされる。",
+  "experience": "誰も動かしていないはずなのに、硬貨が動く。",
+  "categories": ["psychology", "neuroscience"],
+  "tags": ["doubtful", "expectation", "perception"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported",
+    "note": "現象そのものは研究で示されている。疑わしいのは、霊や未知の力によるという解釈の方である。"
+  },
+  "profile": {
+    "subject": "本人に自覚のない小さな動き",
+    "mechanism": "考えや予想が、意識しないまま動作になる"
+  },
+  "description": [
+    "こっくりさん、ウィジャ盤、振り子占い、ダウジングなどでは、道具がひとりでに動くように感じられます。実際には、触れている人が自覚なく動かしていると説明できます。"
+  ],
+  "research": [
+    "2012年の研究では、ウィジャ盤を使って「はい」「いいえ」の問題に答えてもらいました。自分では当てずっぽうだと思った問題では、普通に答えると正解は50%でしたが、ウィジャ盤では65%でした。意識して思い出せない知識が、動きに表れたと考えられます。[@gauchou-2012]"
+  ],
+  "misconceptions": [
+    "霊が答えた証拠ではありません。また、参加者がわざとだましているとも限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "clever-hans-effect",
+      "type": "similar",
+      "note": "観念運動は自覚のない自分の動き、クレバー・ハンス効果は自覚なく出した合図を相手が読み取ることを指す。",
+      "common": "本人が気づかない体の動きが、不思議な出来事に見える",
+      "difference": "クレバー・ハンス効果では、合図に反応する相手がいる"
+    },
+    {
+      "targetId": "illusion-of-control",
+      "type": "contrast",
+      "note": "観念運動では自分が動かしているのに気づかず、コントロールの錯覚では影響できないものを動かせると感じる。",
+      "common": "自分の行動と結果の関係を見誤る",
+      "difference": "見誤る方向が反対になる"
+    }
+  ],
+  "sources": ["gauchou-2012"],
+  "lastReviewedAt": "2026-12-22"
+}

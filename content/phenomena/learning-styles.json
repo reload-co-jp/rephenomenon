@@ -1,0 +1,52 @@
+{
+  "id": "learning-styles",
+  "slug": "learning-styles",
+  "name": "学習スタイル説",
+  "reading": "がくしゅうすたいるせつ",
+  "englishName": "Learning styles",
+  "aliases": [
+    {
+      "name": "視覚型・聴覚型・体感型",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "人には「視覚型」などの型があり、型に合わせて教えると身につくとされる説。十分な裏づけはない。",
+  "experience": "「自分は視覚型だから、聞いても覚えられない」と思っている。",
+  "categories": ["psychology"],
+  "tags": ["doubtful", "learning"],
+  "classification": ["hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "好みの違いはあるが、好みに合わせて教えると成績が上がるという証拠は不足している。"
+  },
+  "profile": {
+    "subject": "学習者の好みと教え方の組み合わせ",
+    "mechanism": "型に合わせた効果を示すには、特定の実験結果が必要"
+  },
+  "description": [
+    "図で学ぶのが好き、聞いて学ぶのが好き、といった好みの違いはあります。問題は、好みに合わせることで、実際に学習の成果が上がるかどうかです。"
+  ],
+  "research": [
+    "2008年の総説は、この説を確かめるには、型で分けた学習者を無作為に別の教え方に割り当て、同じ試験で比べる必要があるとしました。型によって、最もよい教え方が異なることを示さなければなりません。著者らは、教育の現場での広い使われ方に見合う証拠はないと結論づけました。[@pashler-2008]"
+  ],
+  "misconceptions": [
+    "いろいろな教え方を組み合わせることが無意味なのではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "learning-pyramid",
+      "type": "similar",
+      "note": "学習スタイル説は人の型、ラーニングピラミッドは学習方法ごとの定着率を主張する。",
+      "common": "教育の現場で広く知られるが、裏づけが乏しい",
+      "difference": "学習スタイル説は個人差、ラーニングピラミッドは全員に共通する順位を扱う"
+    },
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "型の説明が誰にでも当てはまる内容だと、自分の型だと納得しやすい。"
+    }
+  ],
+  "sources": ["pashler-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

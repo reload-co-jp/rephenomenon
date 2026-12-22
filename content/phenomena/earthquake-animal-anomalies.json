@@ -1,0 +1,53 @@
+{
+  "id": "earthquake-animal-anomalies",
+  "slug": "earthquake-animal-anomalies",
+  "name": "動物の地震予知",
+  "reading": "どうぶつのじしんよち",
+  "englishName": "Animal earthquake prediction",
+  "aliases": [
+    {
+      "name": "宏観異常現象",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "地震の前に、動物が異常な行動をするとされる説。報告は多いが、予知の証拠としては不十分。",
+  "experience": "地震の前の晩、犬がやけに騒いでいた。",
+  "categories": ["nature", "biology"],
+  "tags": ["doubtful", "nature-observation", "data"],
+  "classification": ["hypothesis", "debated"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "報告の多くは地震の後の体験談で、予知に使える証拠は得られていない。"
+  },
+  "profile": {
+    "subject": "地震の前の動物の行動",
+    "mechanism": "大きな地震の前の、小さな地震に反応した可能性など"
+  },
+  "description": [
+    "ナマズが暴れる、犬がほえるなど、昔から多くの話があります。動物が騒いだのに地震が起きなかった日は、ほとんど記録に残りません。"
+  ],
+  "research": [
+    "2018年の総説は、180の文献から、160の地震に関する700を超える記録を調べました。続けて観察した記録は14だけで、残りは1回限りの観察でした。多くは、地震の後に思い出された体験談です。動物の異常が見られた時期は前震の時期とよく似ており、少なくとも一部は、前震への反応だと考えられます。[@woith-2018]"
+  ],
+  "misconceptions": [
+    "動物が人より早く小さな揺れに気づくことと、地震を予知することは、別のことです。"
+  ],
+  "limitations": [
+    "動物の様子を、避難の判断の根拠にしないでください。公的な情報を確認することが大切です。"
+  ],
+  "relations": [
+    {
+      "targetId": "hindsight-bias",
+      "type": "related",
+      "note": "地震が起きた後では、前の晩の様子が前触れだったように見える。"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "地震の前の異常だけを集めると、何も起きなかったときの異常が抜け落ちる。"
+    }
+  ],
+  "sources": ["woith-2018"],
+  "lastReviewedAt": "2026-12-22"
+}

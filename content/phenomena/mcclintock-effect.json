@@ -1,0 +1,55 @@
+{
+  "id": "mcclintock-effect",
+  "slug": "mcclintock-effect",
+  "name": "マクリントック効果",
+  "reading": "まくりんとっくこうか",
+  "englishName": "McClintock effect",
+  "aliases": [
+    {
+      "name": "月経同期",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "一緒に暮らす女性の月経の周期が近づくとされる現象。その後の研究では支持されていない。",
+  "experience": "寮の友人と、時期がそろってきた気がする。",
+  "categories": ["biology", "psychology"],
+  "tags": ["doubtful", "medicine", "statistics"],
+  "classification": ["hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "最初の報告は有名だが、その後の研究と再検討では支持されていない。"
+  },
+  "profile": {
+    "subject": "一緒に暮らす人どうしの月経の周期",
+    "mechanism": "周期の長さの違いによって、偶然に重なったり離れたりする"
+  },
+  "description": [
+    "友人や家族と時期が重なった経験から、広く信じられています。しかし、周期の長さが違えば、時期は自然に近づいたり離れたりします。"
+  ],
+  "history": [
+    "1971年に、マーサ・マクリントックが学術誌『ネイチャー』で報告しました。[@mcclintock-1971]"
+  ],
+  "research": [
+    "2006年の研究では、寮で暮らす中国の女性186人を1年以上調べましたが、周期はそろいませんでした。また、最初の研究を再検討し、見られた同期は偶然の範囲だったとしています。周期のばらつきによる一時的な重なりが、そろったと感じる理由かもしれません。[@yang-schank-2006]"
+  ],
+  "misconceptions": [
+    "時期が重なったという体験が、うそだという意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "spontaneous-synchronization",
+      "type": "contrast",
+      "note": "マクリントック効果は同期するとされたが確かめられていない現象、自発的同期は物理的な仕組みで実際にリズムがそろう現象を指す。",
+      "common": "別々のリズムがそろうことを扱う",
+      "difference": "自発的同期では、台の揺れなど、互いに影響を与える仕組みが確かめられている"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "重なった月は印象に残り、ずれた月は忘れられやすい。"
+    }
+  ],
+  "sources": ["mcclintock-1971", "yang-schank-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

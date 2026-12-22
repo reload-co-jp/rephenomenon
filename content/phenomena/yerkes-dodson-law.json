@@ -1,0 +1,46 @@
+{
+  "id": "yerkes-dodson-law",
+  "slug": "yerkes-dodson-law",
+  "name": "ヤーキーズ・ドットソンの法則",
+  "reading": "やーきーずどっとそんのほうそく",
+  "englishName": "Yerkes–Dodson law",
+  "aliases": [],
+  "summary": "ほどよい緊張のときに最も成果が上がるとされる法則。元の実験から、大きく意味が広げられている。",
+  "experience": "少し緊張したくらいが、一番うまくいく。",
+  "categories": ["psychology"],
+  "tags": ["doubtful", "learning", "work"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "元の実験はストレスと人の仕事の成果を調べたものではなく、後の解釈で意味が広げられてきた。"
+  },
+  "profile": {
+    "subject": "刺激や緊張の強さと成績",
+    "mechanism": "強すぎても弱すぎても成績が下がるという考え"
+  },
+  "description": [
+    "山の形のグラフで、緊張と成果の関係を示す説明がよく知られています。研修や自己啓発でも使われます。"
+  ],
+  "research": [
+    "1994年の論文は、この法則の扱われ方の変化をたどりました。1908年の元の研究は、見分ける難しさの異なる課題での、刺激の強さと習慣の形成の関係を述べたものでした。その後、罰、動機、不安、緊張、ストレスなどと、成績、問題解決、記憶などの関係へ、説明が変わっていきました。変更はほとんど明示されず、ヤーキーズとドットソン自身の主張だと誤って紹介されることも多いとしています。[@teigen-1994]"
+  ],
+  "misconceptions": [
+    "ストレスをかけるほど人が伸びる、という根拠にはなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "social-facilitation",
+      "type": "related",
+      "note": "他人がいることで緊張が高まり、簡単な課題は良く、難しい課題は悪くなるという説明が、社会的促進でも用いられる。"
+    },
+    {
+      "targetId": "mehrabian-rule",
+      "type": "similar",
+      "note": "ヤーキーズ・ドットソンの法則は緊張と成果、メラビアンの法則は言葉と見た目について、元の研究から離れて使われている。",
+      "common": "元の実験より広い意味に解釈されている",
+      "difference": "ヤーキーズ・ドットソンの法則は動物の学習、メラビアンの法則は感情の伝達の研究から始まった"
+    }
+  ],
+  "sources": ["teigen-1994"],
+  "lastReviewedAt": "2026-12-22"
+}

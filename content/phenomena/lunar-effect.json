@@ -1,0 +1,50 @@
+{
+  "id": "lunar-effect",
+  "slug": "lunar-effect",
+  "name": "満月効果",
+  "reading": "まんげつこうか",
+  "englishName": "Lunar effect",
+  "aliases": [
+    {
+      "name": "月の狂気",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "満月の夜に、事件や異常な行動が増えるとされる説。研究では、ほぼ否定されている。",
+  "experience": "忙しい夜勤の日、外を見たら満月だった。",
+  "categories": ["psychology", "nature"],
+  "tags": ["doubtful", "judgment", "statistics"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "多くの研究を合わせた分析で、意味のある関係は見られていない。"
+  },
+  "profile": {
+    "subject": "月の満ち欠けと人の行動",
+    "mechanism": "関係があるように見えるのは、印象的な例が記憶に残るため"
+  },
+  "description": [
+    "満月になると、犯罪や救急の患者が増えるという話は、世界の各地で語られています。英語で狂気を意味する「lunacy」も、月を表す言葉に由来します。"
+  ],
+  "research": [
+    "1985年のメタ分析は、発表されたものと未発表のものを合わせた37の研究をもとに、月の満ち欠けと異常な行動などとの関係を調べました。[@rotton-kelly-1985] 2009年の解説記事によると、著者らは一貫した影響を見いだせず、これ以上の研究は必要ないと結論づけました。少数の肯定的な報告を挙げて反論する人もいます。[@arkowitz-lilienfeld-2009]"
+  ],
+  "misconceptions": [
+    "月の満ち欠けは、潮の満ち引きには確かに影響します。しかし、それは人の行動が変わる証拠にはなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "満月の日の事件だけに注目し、何もなかった満月の日を見落とすと、関係があるように見える。"
+    },
+    {
+      "targetId": "availability-heuristic",
+      "type": "related",
+      "note": "満月と事件が重なった印象的な例は、思い出しやすいため、多いと感じやすい。"
+    }
+  ],
+  "sources": ["rotton-kelly-1985", "arkowitz-lilienfeld-2009"],
+  "lastReviewedAt": "2026-12-22"
+}

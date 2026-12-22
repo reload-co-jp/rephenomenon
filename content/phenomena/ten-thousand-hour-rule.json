@@ -1,0 +1,45 @@
+{
+  "id": "ten-thousand-hour-rule",
+  "slug": "ten-thousand-hour-rule",
+  "name": "1万時間の法則",
+  "reading": "いちまんじかんのほうそく",
+  "englishName": "10,000-hour rule",
+  "aliases": [],
+  "summary": "どの分野でも、1万時間練習すれば一流になれるとされる説。研究では、練習量だけで差は説明できない。",
+  "experience": "あと何時間で一流になれるか、計算してみた。",
+  "categories": ["psychology"],
+  "tags": ["doubtful", "learning", "work"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "練習が大切なことは支持されているが、決まった時間で一流になれるという根拠はない。"
+  },
+  "profile": {
+    "subject": "技能の習得と練習時間",
+    "mechanism": "練習量は要因の一つだが、他の要因も大きい"
+  },
+  "description": [
+    "切りのよい数字で広まりましたが、必要な時間は分野や人によって大きく異なり、練習の内容も重要です。"
+  ],
+  "history": [
+    "マルコム・グラッドウェルの2008年の著書で、広く知られるようになりました。"
+  ],
+  "research": [
+    "2014年のメタ分析によると、上達を目的とした練習の量で説明できる成績の差は、ゲームで26%、音楽で21%、スポーツで18%、教育で4%、職業では1%未満でした。練習は重要だが、これまで言われてきたほどではないと結論づけています。[@macnamara-2014]"
+  ],
+  "misconceptions": ["練習しても無駄だ、という意味ではありません。"],
+  "relations": [
+    {
+      "targetId": "survivorship-bias",
+      "type": "related",
+      "note": "成功した人の練習時間だけを見ると、同じだけ練習しても一流にならなかった人を見落とす。"
+    },
+    {
+      "targetId": "learning-styles",
+      "type": "related",
+      "note": "どちらも、学習について広く信じられているが、研究の裏づけが主張に追いついていない考え。"
+    }
+  ],
+  "sources": ["macnamara-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "red-romance-effect",
+  "slug": "red-romance-effect",
+  "name": "赤色効果",
+  "reading": "あかいろこうか",
+  "englishName": "Red effect",
+  "aliases": [
+    {
+      "name": "ロマンティック・レッド効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "赤い服や背景によって、異性が魅力的に見えるとされる効果。大きめの追試では確かめられなかった例がある。",
+  "experience": "デートには赤い服がよい、という記事を読んだ。",
+  "categories": ["psychology"],
+  "tags": ["doubtful", "vision", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "支持する研究の後に、より多くの参加者で効果が見られなかった研究が報告された。"
+  },
+  "profile": {
+    "subject": "赤い色と、人の魅力の評価",
+    "mechanism": "赤が恋愛や性的な関心と結びつくという説"
+  },
+  "description": [
+    "恋愛や服装の記事で、科学的に証明された方法のように紹介されることがあります。"
+  ],
+  "research": [
+    "2016年の3つの実験には、合わせて830人の男性が参加しました。女性の服の色を変えて魅力を評価してもらいましたが、赤の効果は見られませんでした。3つ目の実験は、効果があったとする研究を、より多くの参加者で再現しようとしたものでした。[@peperkoorn-2016]"
+  ],
+  "misconceptions": [
+    "赤い服が似合わない、という意味ではありません。誰にでも効くという主張に、確かな裏づけがないということです。"
+  ],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "どちらも、一つの目立つ特徴が人の評価を変えるという考えに関わる。"
+    },
+    {
+      "targetId": "publication-bias",
+      "type": "related",
+      "note": "効果が出た小さな研究だけが発表されやすいと、効果が確かなものに見える。"
+    }
+  ],
+  "sources": ["peperkoorn-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

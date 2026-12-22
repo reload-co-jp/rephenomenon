@@ -1,0 +1,45 @@
+{
+  "id": "facial-feedback-hypothesis",
+  "slug": "facial-feedback-hypothesis",
+  "name": "表情フィードバック仮説",
+  "reading": "ひょうじょうふぃーどばっくかせつ",
+  "englishName": "Facial feedback hypothesis",
+  "aliases": [
+    {
+      "name": "顔面フィードバック仮説",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "笑顔を作ると楽しくなるように、表情が感情に影響するという仮説。有名な実験は追試に失敗している。",
+  "experience": "無理にでも笑っていたら、少し楽しくなってきた。",
+  "categories": ["psychology"],
+  "tags": ["doubtful", "replication-debate"],
+  "classification": ["hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "有名なペンの実験は追試で確かめられなかったが、表情をまねる方法では効果が報告されている。"
+  },
+  "profile": {
+    "subject": "表情と感情",
+    "mechanism": "顔の動きの情報が、感情の感じ方に影響するという説"
+  },
+  "description": [
+    "普通は、楽しいから笑うと考えます。この仮説は、笑うから楽しくなるという、反対の影響もあるとします。"
+  ],
+  "research": [
+    "1988年の研究では、ペンを歯でくわえて笑顔に近い顔にした人は、漫画をより面白いと評価しました。[@strack-1988]",
+    "2016年に報告された17の研究室での追試では、この差は10点満点中0.03点で、ほとんどありませんでした（元の研究では0.82点）。[@wagenmakers-2016]",
+    "2022年の、19か国3878人の研究では、笑顔をまねたり、意識して作ったりすると、幸せな気持ちが強まりました。ペンをくわえる方法では、結果ははっきりしませんでした。[@coles-2022]"
+  ],
+  "misconceptions": ["つらいときも笑えば解決する、という意味ではありません。"],
+  "relations": [
+    {
+      "targetId": "suspension-bridge-effect",
+      "type": "related",
+      "note": "どちらも、体の状態が感情の感じ方に影響するという考えに関わる。"
+    }
+  ],
+  "sources": ["strack-1988", "wagenmakers-2016", "coles-2022"],
+  "lastReviewedAt": "2026-12-22"
+}

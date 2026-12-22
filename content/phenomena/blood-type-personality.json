@@ -1,0 +1,60 @@
+{
+  "id": "blood-type-personality",
+  "slug": "blood-type-personality",
+  "name": "血液型性格診断",
+  "reading": "けつえきがたせいかくしんだん",
+  "englishName": "Blood type personality theory",
+  "aliases": [
+    {
+      "name": "血液型性格分類",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "血液型占い",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "ABO式の血液型によって性格が違うとされる説。大規模な調査では否定されている。",
+  "experience": "「A型だから几帳面だよね」と言われる。",
+  "categories": ["psychology"],
+  "tags": ["doubtful", "personality", "judgment"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "大規模な調査で、血液型と性格の間に意味のある関係は見られていない。"
+  },
+  "profile": {
+    "subject": "血液型と性格",
+    "mechanism": "当てはまる例だけに注目することなど"
+  },
+  "description": [
+    "日本などでは、日常の話題として広く親しまれています。しかし、性格を予想する根拠にはなりません。"
+  ],
+  "research": [
+    "2014年の研究は、日本と米国の合わせて1万人を超える調査データを分析しました。68項目のうち65項目では、血液型による有意な差がありませんでした。血液型で説明できるのは、性格のばらつきの0.3%未満でした。[@nawata-2014]"
+  ],
+  "misconceptions": [
+    "話題として楽しむことと、事実として信じることは別です。採用や人の評価に使うと、不当な扱いにつながります。"
+  ],
+  "relations": [
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "誰にでも当てはまる説明が、自分の血液型の特徴のように感じられる。"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "血液型の印象に合う行動だけに目が向くと、当たっているように見える。"
+    },
+    {
+      "targetId": "self-fulfilling-prophecy",
+      "type": "related",
+      "note": "「この血液型らしく」と期待されることで、振る舞いや自己評価が期待に近づく可能性がある。"
+    }
+  ],
+  "sources": ["nawata-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

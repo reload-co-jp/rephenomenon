@@ -1,0 +1,54 @@
+{
+  "id": "mariko-aoki-phenomenon",
+  "slug": "mariko-aoki-phenomenon",
+  "name": "青木まりこ現象",
+  "reading": "あおきまりこげんしょう",
+  "englishName": "Mariko Aoki phenomenon",
+  "aliases": [],
+  "summary": "書店に行くと便意を感じるとされる現象。体験談は多いが、科学的な裏づけは乏しい。",
+  "experience": "本屋に入ると、なぜかトイレに行きたくなる。",
+  "categories": ["behavior", "psychology"],
+  "tags": ["doubtful", "everyday", "expectation"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "体験談は多いが、実在を確かめた本格的な研究は見当たらず、原因も分かっていない。"
+  },
+  "profile": {
+    "subject": "書店にいるときの便意",
+    "mechanism": "においや習慣、緊張のゆるみなどの説があるが、未確認"
+  },
+  "description": [
+    "日本で広く知られる呼び名で、医学や生理学の正式な用語ではありません。体験を語る人が多い一方、都市伝説と見る人もいます。"
+  ],
+  "examples": ["背表紙を眺めているうちに、トイレの場所が気になってくる。"],
+  "mechanism": [
+    "紙やインクのにおい、トイレで本を読む習慣による条件反射、緊張のゆるみ、「書店では行きたくなる」という予想の影響などが挙げられてきました。いずれも仮説で、確かめられたものはありません。[@wikipedia-mariko-aoki]"
+  ],
+  "history": [
+    "1985年、雑誌『本の雑誌』に載った読者の投書が話題となり、続く号の特集で、投稿者の名前にちなんで名づけられました。[@wikipedia-mariko-aoki]"
+  ],
+  "research": [
+    "この現象を扱った2022年の記事は、医学的な研究は、あったとしてもごくわずかだとしています。[@thompson-2022]"
+  ],
+  "misconceptions": [
+    "においが原因だと証明されたわけではありません。また、これ自体が病気の名前なのでもありません。"
+  ],
+  "limitations": [
+    "「本屋で便意を感じた」という体験は記憶に残りやすく、感じなかった日は忘れられがちです。書店で本当に起こりやすいのかを知るには、他の場所と比べた調査が必要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "現象を知った後は、書店で便意を感じた体験だけが目につき、裏づけられたように感じる可能性がある。"
+    },
+    {
+      "targetId": "nocebo-effect",
+      "type": "related",
+      "note": "「書店では行きたくなる」という予想が体の感覚に影響するという説は、期待が不快な症状を生むノセボ効果の考え方に近い。"
+    }
+  ],
+  "sources": ["wikipedia-mariko-aoki", "thompson-2022"],
+  "lastReviewedAt": "2026-12-22"
+}
