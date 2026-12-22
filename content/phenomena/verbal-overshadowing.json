@@ -1,0 +1,55 @@
+{
+  "id": "verbal-overshadowing",
+  "slug": "verbal-overshadowing",
+  "name": "言語隠蔽効果",
+  "reading": "げんごいんぺいこうか",
+  "englishName": "Verbal overshadowing",
+  "aliases": [
+    {
+      "name": "言語的隠蔽効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "見た顔などを言葉で説明すると、後でそれを見分けにくくなる現象。",
+  "experience": "犯人の顔を説明したら、かえって顔があやふやになった。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "language", "replication-debate"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "大規模な追試で確かめられたが、効果の大きさは課題の順番と時間に左右される。"
+  },
+  "profile": {
+    "subject": "言葉にしにくい顔などの記憶",
+    "mechanism": "言葉による説明が、元の見た目の記憶を使いにくくする"
+  },
+  "description": [
+    "覚えたことを思い出すと、普通は記憶が強まります。しかし、顔のように言葉では表しにくいものでは、反対の結果になることがあります。"
+  ],
+  "examples": ["初めて会った人の顔を詳しく説明した後、写真から選べなくなる。"],
+  "research": [
+    "元の研究では、強盗の映像を見て犯人の特徴を説明した人は、説明しなかった人より、犯人を選べる割合が25%低くなりました。2014年に報告された多数の研究室による追試では、映像の直後に説明した場合は4%、20分後に説明した場合は16%低くなりました。著者らは、効果は確かだが、時間の条件に強く影響されるとしています。[@alogna-2014]"
+  ],
+  "misconceptions": [
+    "目撃したことを話すべきではない、という意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "misinformation-effect",
+      "type": "similar",
+      "note": "言語隠蔽効果は自分の説明、事後情報効果は外から得た情報によって、目撃した記憶が影響を受ける。",
+      "common": "出来事の後の言葉が記憶に影響する",
+      "difference": "言語隠蔽効果では、誤った情報を与えられなくても起こる"
+    },
+    {
+      "targetId": "testing-effect",
+      "type": "contrast",
+      "note": "言語隠蔽効果は言葉で説明した後に見分けにくくなること、テスト効果は思い出すことで記憶が強まることを指す。",
+      "common": "一度思い出すことが、後の記憶に影響する",
+      "difference": "言語隠蔽効果は、顔など言葉にしにくいもので問題になる"
+    }
+  ],
+  "sources": ["alogna-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

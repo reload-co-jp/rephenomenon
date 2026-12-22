@@ -1,0 +1,49 @@
+{
+  "id": "online-disinhibition-effect",
+  "slug": "online-disinhibition-effect",
+  "name": "オンライン脱抑制効果",
+  "reading": "おんらいんだつよくせいこうか",
+  "englishName": "Online disinhibition effect",
+  "aliases": [],
+  "summary": "インターネット上では、対面のときよりも自分をさらけ出したり、激しい言動をとったりしやすくなる現象。",
+  "experience": "面と向かっては言えないことを、書き込んでしまう。",
+  "categories": ["psychology", "information-science"],
+  "tags": ["internet", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "オンラインでの発言や振る舞い",
+    "mechanism": "匿名であること、相手が見えないことなど"
+  },
+  "description": [
+    "悩みを打ち明けやすくなるような良い面と、攻撃的な発言が増えるような悪い面の両方があります。"
+  ],
+  "examples": [
+    "匿名の相談掲示板で、誰にも話せなかったことを書く。",
+    "普段は穏やかな人が、投稿では乱暴な言葉を使う。"
+  ],
+  "research": [
+    "2004年の論文は、匿名であること、姿が見えないこと、時間のずれがあること、相手を自分の頭の中で思い描くこと、現実とは別の世界だと感じること、権威が弱まることの6つを要因として挙げました。性格によっても、表れ方が変わるとしています。[@suler-2004]"
+  ],
+  "misconceptions": [
+    "オンラインでの姿が、隠れていた「本当の自分」だとは限りません。同じ論文は、対面とは違う感情や考えの組み合わせに移った状態と見ることを提案しています。"
+  ],
+  "relations": [
+    {
+      "targetId": "echo-chamber",
+      "type": "related",
+      "note": "どちらもオンラインでの言動に関わる。オンライン脱抑制効果は個人の振る舞い、エコーチェンバーは意見の集まり方を扱う。"
+    },
+    {
+      "targetId": "social-loafing",
+      "type": "contrast",
+      "note": "オンライン脱抑制効果は言動の抑制、社会的手抜きは努力が弱まることを指す。",
+      "common": "自分が個人として見えにくい状況に関わる",
+      "difference": "オンライン脱抑制効果はオンラインの言動、社会的手抜きは共同作業での努力を扱う"
+    }
+  ],
+  "sources": ["suler-2004"],
+  "lastReviewedAt": "2026-12-22"
+}

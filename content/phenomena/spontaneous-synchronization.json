@@ -1,0 +1,47 @@
+{
+  "id": "spontaneous-synchronization",
+  "slug": "spontaneous-synchronization",
+  "name": "自発的同期",
+  "reading": "じはつてきどうき",
+  "englishName": "Spontaneous synchronization",
+  "aliases": [
+    {
+      "name": "同期現象",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "別々のリズムで動くものが、互いに影響し合い、ひとりでにリズムをそろえる現象。",
+  "experience": "ばらばらのメトロノームが、いつの間にかそろう。",
+  "categories": ["physics", "biology"],
+  "tags": ["nature-observation"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "互いにつながった振動やリズム",
+    "mechanism": "わずかな影響が伝わり合い、リズムがそろう"
+  },
+  "description": [
+    "誰かが合図を出さなくても、共通の台のような小さなつながりがあれば、全体のリズムがそろうことがあります。"
+  ],
+  "examples": [
+    "動く台に置いた複数のメトロノームがそろう。",
+    "コンサートの拍手が、次第に同じリズムになる。"
+  ],
+  "research": [
+    "2002年の研究は、自由に動く台に置いたメトロノームを調べました。台のわずかな動きが振り子どうしを結びつけ、そろわせていました。通常は同じ向きにそろい、反対向きにそろうのは特別な条件に限られました。生物のリズムの同期を説明する有名なモデルを、実物で示す例とされています。[@pantaleone-2002]"
+  ],
+  "relations": [
+    {
+      "targetId": "phantom-traffic-jam",
+      "type": "similar",
+      "note": "自発的同期ではリズムがそろい、自然渋滞では車の流れがまとまって滞る。",
+      "common": "一つひとつの相互作用から、全体のふるまいが生まれる",
+      "difference": "自発的同期はリズム、自然渋滞は密度と流れの変化を扱う"
+    }
+  ],
+  "sources": ["pantaleone-2002"],
+  "lastReviewedAt": "2026-12-22"
+}

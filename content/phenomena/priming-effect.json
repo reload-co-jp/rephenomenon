@@ -1,0 +1,60 @@
+{
+  "id": "priming-effect",
+  "slug": "priming-effect",
+  "name": "プライミング効果",
+  "reading": "ぷらいみんぐこうか",
+  "englishName": "Priming effect",
+  "aliases": [
+    {
+      "name": "プライミング",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "先に触れた情報が、後に続く情報の処理に影響する現象。",
+  "experience": "「医者」の後だと、「看護師」がすぐに読める。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "language", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "関連する言葉の認識が速くなる効果は確立しているが、複雑な行動まで変わるとする研究には再現性の議論がある。"
+  },
+  "profile": {
+    "subject": "続けて示される言葉や絵",
+    "mechanism": "関連する記憶が引き出しやすくなる"
+  },
+  "description": [
+    "先に見たものが、意識していなくても、次の認識や連想の準備になる現象です。"
+  ],
+  "examples": [
+    "果物の話をした後で「赤いもの」と聞かれ、リンゴを思い浮かべる。"
+  ],
+  "research": [
+    "1971年の実験では、2つの文字列がどちらも単語かどうかを判断してもらいました。関連の強い単語の組は、関連のない単語の組より速く判断されました。[@meyer-schvaneveldt-1971]"
+  ],
+  "misconceptions": [
+    "人の考えや行動を、自由に操れるという意味ではありません。言葉の認識が速くなる効果と、行動が変わるという主張は、分けて考える必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "semantic-satiation",
+      "type": "contrast",
+      "note": "プライミング効果では関連する言葉が処理しやすくなり、意味飽和では繰り返した言葉の意味が感じにくくなる。",
+      "common": "先に触れた言葉が、後の処理に影響する",
+      "difference": "影響の方向が逆になる"
+    },
+    {
+      "targetId": "anchoring",
+      "type": "related",
+      "note": "どちらも、先に示された情報が後の処理や判断に影響する。"
+    },
+    {
+      "targetId": "stroop-effect",
+      "type": "related",
+      "note": "どちらも、言葉の自動的な処理が反応の速さに表れる。"
+    }
+  ],
+  "sources": ["meyer-schvaneveldt-1971"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "social-jetlag",
+  "slug": "social-jetlag",
+  "name": "社会的時差ぼけ",
+  "reading": "しゃかいてきじさぼけ",
+  "englishName": "Social jetlag",
+  "aliases": [
+    {
+      "name": "ソーシャル・ジェットラグ",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "体内時計の時間と、仕事や学校などの社会の時間とがずれること。",
+  "experience": "休日に昼まで寝て、月曜の朝がつらい。",
+  "categories": ["biology", "sociology"],
+  "tags": ["everyday", "work", "medicine"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "平日と休日の睡眠の時間帯",
+    "mechanism": "体内時計と社会の予定の不一致"
+  },
+  "description": [
+    "外国へ旅行しなくても、平日と休日で眠る時間が大きく違うと、時差のある場所を行き来するような状態になります。"
+  ],
+  "examples": ["夜型の人が、早朝の勤務に合わせて睡眠不足になる。"],
+  "research": [
+    "2006年の研究は、仕事の日と休みの日の睡眠の時間のずれを「社会的時差ぼけ」と名づけ、501人に質問しました。夜型の人ほど、仕事の日に睡眠不足をため、休みの日に補っていました。夜型と喫煙などとの関連は、夜型そのものよりも、社会的時差ぼけによる可能性が高いとしています。[@wittmann-2006]"
+  ],
+  "misconceptions": ["夜型の人が怠けているために起こるのではありません。"],
+  "limitations": [
+    "この調査で示されたのは関連であり、社会的時差ぼけが喫煙などの直接の原因だと確かめたものではありません。"
+  ],
+  "relations": [],
+  "sources": ["wittmann-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

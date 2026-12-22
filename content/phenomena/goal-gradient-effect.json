@@ -1,0 +1,52 @@
+{
+  "id": "goal-gradient-effect",
+  "slug": "goal-gradient-effect",
+  "name": "目標勾配効果",
+  "reading": "もくひょうこうばいこうか",
+  "englishName": "Goal-gradient effect",
+  "aliases": [
+    {
+      "name": "目標勾配仮説",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "目標に近づくほど、達成に向けた努力や行動が増える現象。",
+  "experience": "スタンプがあと2つになると、急に店へ通いたくなる。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["money", "everyday", "work"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "終わりや報酬のある活動",
+    "mechanism": "残りの割合が小さくなるほど力を入れる"
+  },
+  "description": [
+    "もとは、動物が報酬に近づくほど力を出すという、行動主義の研究から生まれた考え方です。"
+  ],
+  "examples": [
+    "読み終わりが近づくと、本を読む速さが上がる。",
+    "進み具合を示す棒が残りわずかになると、最後までやりたくなる。"
+  ],
+  "research": [
+    "2006年の研究では、喫茶店のスタンプカードで、無料の1杯に近づくほど購入の間隔が短くなりました。初めから2つ押された12個のカードを受け取った客は、普通の10個のカードの客より、必要な10回の購入を早く終えました。残りの回数は同じでも、進んでいるという見かけが行動を早めたことになります。[@kivetz-2006]"
+  ],
+  "relations": [
+    {
+      "targetId": "zeigarnik-effect",
+      "type": "related",
+      "note": "目標勾配効果は目標に近づくほど行動が増えること、ツァイガルニク効果は中断した課題が記憶に残りやすいとされることを指す。"
+    },
+    {
+      "targetId": "sunk-cost-effect",
+      "type": "contrast",
+      "note": "目標勾配効果は残りの距離、サンクコスト効果はこれまでに費やしたものが、続ける動機になる。",
+      "common": "活動を続けたくなる",
+      "difference": "目標勾配効果は先にある目標、サンクコスト効果は過去の支出に目が向く"
+    }
+  ],
+  "sources": ["kivetz-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

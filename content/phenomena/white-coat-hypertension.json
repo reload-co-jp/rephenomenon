@@ -1,0 +1,48 @@
+{
+  "id": "white-coat-hypertension",
+  "slug": "white-coat-hypertension",
+  "name": "白衣高血圧",
+  "reading": "はくいこうけつあつ",
+  "englishName": "White coat hypertension",
+  "aliases": [],
+  "summary": "普段の血圧は正常なのに、診察室で測ると高くなる状態。",
+  "experience": "家では正常なのに、病院では高いと言われる。",
+  "categories": ["biology", "psychology"],
+  "tags": ["medicine", "everyday"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "診察室での血圧の測定",
+    "mechanism": "医療者による測定への緊張など"
+  },
+  "description": [
+    "医師の白衣に由来する名前です。測定という状況が、測定値を変えてしまう例の一つです。"
+  ],
+  "research": [
+    "1988年の研究では、境界域の高血圧とされた未治療の患者292人のうち、21%は日中の普段の血圧が正常でした。医療技術者より医師が測ったときに目立ち、高血圧の診断を誤る原因になりうるとされました。[@pickering-1988]"
+  ],
+  "misconceptions": [
+    "病院で血圧が高くても必ず白衣高血圧だ、というわけではありません。"
+  ],
+  "limitations": [
+    "この項目は診断の助言ではありません。血圧が気になる場合は、家庭での測定の記録などをもとに、医療機関に相談してください。"
+  ],
+  "relations": [
+    {
+      "targetId": "hawthorne-effect",
+      "type": "similar",
+      "note": "白衣高血圧は血圧、ホーソン効果は行動や成果が、測られたり観察されたりすることで変わるとされる。",
+      "common": "測定や観察の場面が、結果に影響する",
+      "difference": "白衣高血圧は、意識して変えにくい体の反応を扱う"
+    },
+    {
+      "targetId": "observer-effect-physics",
+      "type": "related",
+      "note": "どちらも、測ることで対象の状態が変わる例として挙げられるが、仕組みは異なる。"
+    }
+  ],
+  "sources": ["pickering-1988"],
+  "lastReviewedAt": "2026-12-22"
+}

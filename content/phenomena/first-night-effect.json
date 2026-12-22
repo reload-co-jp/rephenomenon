@@ -1,0 +1,42 @@
+{
+  "id": "first-night-effect",
+  "slug": "first-night-effect",
+  "name": "第一夜効果",
+  "reading": "だいいちやこうか",
+  "englishName": "First-night effect",
+  "aliases": [],
+  "summary": "初めての場所で眠る最初の夜に、眠りが浅くなったり、寝つきが悪くなったりする現象。",
+  "experience": "旅先の一泊目は、よく眠れない。",
+  "categories": ["neuroscience", "biology"],
+  "tags": ["everyday", "evolution"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "慣れない場所での最初の睡眠",
+    "mechanism": "脳の片側の眠りが浅く、周囲を見張る状態に近い"
+  },
+  "description": [
+    "睡眠の研究では古くから知られ、最初の夜の記録を分析から除く理由にもなってきました。"
+  ],
+  "examples": ["出張先のホテルで、小さな物音に何度も目が覚める。"],
+  "research": [
+    "2016年の研究は、最初の夜の深い眠りで、脳の左右の眠りの深さに差があることを示しました。眠りの浅い側は、普段と違う音に強く反応し、その音で目が覚めやすく、反応も速くなりました。次の睡眠では、この差は見られませんでした。著者らは、慣れない場所で危険を見張る働きだと考えています。[@tamaki-2016]"
+  ],
+  "misconceptions": ["神経質な人だけに起こるものではありません。"],
+  "relations": [
+    {
+      "targetId": "cocktail-party-effect",
+      "type": "related",
+      "note": "どちらも、注意を向けていない間も、脳が周囲の音を処理していることに関わる。"
+    },
+    {
+      "targetId": "social-jetlag",
+      "type": "related",
+      "note": "どちらも眠りの乱れに関わる。第一夜効果は場所、社会的時差ぼけは時刻の違いから生じる。"
+    }
+  ],
+  "sources": ["tamaki-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

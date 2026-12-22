@@ -1,0 +1,50 @@
+{
+  "id": "production-effect",
+  "slug": "production-effect",
+  "name": "プロダクション効果",
+  "reading": "ぷろだくしょんこうか",
+  "englishName": "Production effect",
+  "aliases": [],
+  "summary": "黙って読むより、声に出して読んだ言葉の方が、よく覚えられる現象。",
+  "experience": "声に出した単語だけ、試験で思い出せた。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "学習するときの声や口の動き",
+    "mechanism": "声に出した項目が、他の項目から際立つ"
+  },
+  "description": [
+    "すべてを同じように音読するより、覚えたい一部を声に出すことで、その項目が目立つと考えられています。"
+  ],
+  "examples": ["覚えにくい単語だけを、声に出して読む。"],
+  "research": [
+    "2010年の8つの実験では、声に出した単語の方が、黙読した単語よりよく認識されました。効果は、一つの一覧の中で音読と黙読を混ぜた場合に限られていました。声を出さず口だけ動かした場合にも見られました。著者らは、音読した項目が際立つためだと解釈しています。[@macleod-2010]"
+  ],
+  "relations": [
+    {
+      "targetId": "generation-effect",
+      "type": "similar",
+      "note": "プロダクション効果は声に出すこと、生成効果は自分で答えを作ることで、記憶が良くなる。",
+      "common": "学ぶときに自分から何かを行うと、覚えやすくなる",
+      "difference": "プロダクション効果では、示された言葉をそのまま読めばよい"
+    },
+    {
+      "targetId": "generation-effect",
+      "type": "confused-with",
+      "note": "プロダクション効果は声に出すこと、生成効果は自分で答えを作り出すことの効果を指す。",
+      "common": "どちらも、学ぶときに自分から何かを出す",
+      "difference": "研究では、生成効果にプロダクション効果が上乗せされることも示されている"
+    },
+    {
+      "targetId": "von-restorff-effect",
+      "type": "related",
+      "note": "どちらも、他の項目から際立つものが記憶に残りやすいという説明に関わる。"
+    }
+  ],
+  "sources": ["macleod-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

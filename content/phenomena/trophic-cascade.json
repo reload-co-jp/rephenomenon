@@ -1,0 +1,43 @@
+{
+  "id": "trophic-cascade",
+  "slug": "trophic-cascade",
+  "name": "栄養カスケード",
+  "reading": "えいようかすけーど",
+  "englishName": "Trophic cascade",
+  "aliases": [],
+  "summary": "食物連鎖の上位の生き物の増減が、下位の生き物へ次々に影響を及ぼすこと。",
+  "experience": "捕食者がいなくなると、草木まで減っていく。",
+  "categories": ["biology", "nature"],
+  "tags": ["nature-observation"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "捕食者、草食動物、植物などのつながり",
+    "mechanism": "食べる・食べられる関係を通じた影響の連鎖"
+  },
+  "description": [
+    "大型の捕食者が減ると草食動物が増え、増えた草食動物が植物を食べ尽くす、というように影響が広がります。"
+  ],
+  "examples": ["ラッコが減るとウニが増え、海藻の森が失われる。"],
+  "research": [
+    "2011年の総説は、大型の捕食者などが失われたことの影響が、世界中の海、陸、淡水の生態系に広がっていることを示しました。影響は、病気、山火事、炭素の貯蔵、外来種、物質の循環にも及ぶとしています。[@estes-2011]"
+  ],
+  "relations": [
+    {
+      "targetId": "butterfly-effect",
+      "type": "contrast",
+      "note": "栄養カスケードは食物連鎖に沿った影響の広がり、バタフライ効果は初期のわずかな差が予測を難しくすることを指す。",
+      "common": "一つの変化が、離れたところまで影響する",
+      "difference": "栄養カスケードでは、影響の伝わる道筋を食べる・食べられる関係からたどれる"
+    },
+    {
+      "targetId": "allee-effect",
+      "type": "related",
+      "note": "どちらも、生き物の数の変化がもたらす影響を扱う生態学の考え方。"
+    }
+  ],
+  "sources": ["estes-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

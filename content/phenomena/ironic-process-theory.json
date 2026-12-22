@@ -1,0 +1,49 @@
+{
+  "id": "ironic-process-theory",
+  "slug": "ironic-process-theory",
+  "name": "思考抑制の逆説的効果",
+  "reading": "しこうよくせいのぎゃくせつてきこうか",
+  "englishName": "Ironic effects of thought suppression",
+  "aliases": [
+    {
+      "name": "シロクマ効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "考えないようにするほど、かえってそのことが頭に浮かびやすくなる現象。",
+  "experience": "「シロクマのことは考えないで」と言われると、浮かんでくる。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["memory", "attention", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "抑えようとした考え",
+    "mechanism": "抑えようとする努力が、かえってその考えへのとらわれを生む"
+  },
+  "description": [
+    "忘れたいことや気になることを頭から追い出そうとすると、そのことばかり考えてしまう現象です。"
+  ],
+  "examples": ["眠る前に心配事を考えまいとして、ますます目が冴える。"],
+  "research": [
+    "1987年の実験では、シロクマのことを考えないように指示しても、参加者は完全には抑えられませんでした。その後で考えてもよいと言われると、初めから考えるよう指示された人より、シロクマのことを多く考えました。気をそらすために考える別の対象を決めておくと、後のとらわれは少なくなりました。[@wegner-1987]"
+  ],
+  "relations": [
+    {
+      "targetId": "earworm",
+      "type": "related",
+      "note": "どちらも、意図せず頭に浮かぶ考えや音に関わる。"
+    },
+    {
+      "targetId": "psychological-reactance",
+      "type": "contrast",
+      "note": "思考抑制の逆説的効果は自分の考え、心理的リアクタンスは制限された行動や選択に関わる。",
+      "common": "禁じられたものへ、かえって向かいやすくなる",
+      "difference": "思考抑制の逆説的効果は、自由を奪われた反発ではなく、考えを抑える働きから生じる"
+    }
+  ],
+  "sources": ["wegner-1987"],
+  "lastReviewedAt": "2026-12-22"
+}

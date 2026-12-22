@@ -1,0 +1,44 @@
+{
+  "id": "tetris-effect",
+  "slug": "tetris-effect",
+  "name": "テトリス効果",
+  "reading": "てとりすこうか",
+  "englishName": "Tetris effect",
+  "aliases": [
+    {
+      "name": "テトリス現象",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "長く続けた活動の映像や動きが、活動を終えた後も頭に浮かぶ現象。",
+  "experience": "目を閉じると、ブロックが落ちてくる。",
+  "categories": ["cognition", "neuroscience"],
+  "tags": ["memory", "learning", "everyday"],
+  "classification": ["empirical-effect", "popular-term"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "ゲームや作業などを長く続けた後",
+    "mechanism": "最近の体験が、寝入りばなの映像に表れる"
+  },
+  "description": [
+    "パズルゲーム「テトリス」を長く遊んだ人が、眠る前にブロックの映像を見ることから名づけられました。"
+  ],
+  "examples": ["一日中イチゴを摘んだ夜、目を閉じるとイチゴが見える。"],
+  "research": [
+    "2000年の研究では、テトリスを遊んだ参加者が、寝入りばなに決まったようなゲームの映像を見たと報告しました。脳の損傷でゲームをしたことを思い出せない3人の患者でも、似た映像が現れました。著者らは、出来事を意識的に思い出す記憶の働きがなくても、映像は生じうるとしています。[@stickgold-2000]"
+  ],
+  "relations": [
+    {
+      "targetId": "earworm",
+      "type": "similar",
+      "note": "テトリス効果は映像や動き、イヤーワームは音楽が、意図せず頭に浮かぶ。",
+      "common": "体験した後も、頭の中で繰り返される",
+      "difference": "テトリス効果の研究では、主に寝入りばなの映像が調べられた"
+    }
+  ],
+  "sources": ["stickgold-2000"],
+  "lastReviewedAt": "2026-12-22"
+}

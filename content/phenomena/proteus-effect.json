@@ -1,0 +1,41 @@
+{
+  "id": "proteus-effect",
+  "slug": "proteus-effect",
+  "name": "プロテウス効果",
+  "reading": "ぷろてうすこうか",
+  "englishName": "Proteus effect",
+  "aliases": [],
+  "summary": "仮想空間で使うアバターの見た目に合わせて、本人の行動が変わる現象。",
+  "experience": "背の高いアバターを使うと、いつもより強気になる。",
+  "categories": ["psychology", "information-science"],
+  "tags": ["internet", "self-perception", "social-influence"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "仮想空間のアバターと利用者",
+    "mechanism": "自分の姿から期待される振る舞いに、行動を合わせる"
+  },
+  "description": [
+    "周りの人がどう見るかとは別に、自分自身がアバターをどう見るかが、行動に影響するという考えです。名前は、姿を自在に変えるギリシャ神話の神プロテウスに由来します。"
+  ],
+  "examples": ["強そうな姿のキャラクターを使うと、遊び方まで大胆になる。"],
+  "research": [
+    "2007年の実験では、魅力的なアバターを割り当てられた人は、そうでない人より、相手に近づき、自分のことを多く話しました。背の高いアバターを使った人は、低いアバターの人より、交渉で自信のある振る舞いをしました。[@yee-bailenson-2007]"
+  ],
+  "relations": [
+    {
+      "targetId": "online-disinhibition-effect",
+      "type": "related",
+      "note": "どちらも、オンラインで普段と違う振る舞いをすることに関わる。プロテウス効果はアバターの見た目に注目する。"
+    },
+    {
+      "targetId": "self-fulfilling-prophecy",
+      "type": "related",
+      "note": "どちらも、期待される姿に行動が近づくことに関わる。プロテウス効果では、自分のアバターが期待のもとになる。"
+    }
+  ],
+  "sources": ["yee-bailenson-2007"],
+  "lastReviewedAt": "2026-12-22"
+}

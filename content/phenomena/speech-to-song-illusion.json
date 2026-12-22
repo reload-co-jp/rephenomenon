@@ -1,0 +1,48 @@
+{
+  "id": "speech-to-song-illusion",
+  "slug": "speech-to-song-illusion",
+  "name": "話し声が歌に聞こえる錯覚",
+  "reading": "はなしごえがうたにきこえるさっかく",
+  "englishName": "Speech-to-song illusion",
+  "aliases": [],
+  "summary": "話し言葉の一部を何度も繰り返して聞くと、歌のように聞こえてくる現象。",
+  "experience": "同じせりふを繰り返し聞くうち、メロディーになった。",
+  "categories": ["cognition", "neuroscience", "linguistics"],
+  "tags": ["light-and-sound", "illusion", "language"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "まったく同じ形で繰り返される話し声",
+    "mechanism": "繰り返しによって、音の高さの聞こえ方が変わる"
+  },
+  "description": [
+    "音そのものは変えていないのに、話し声として聞こえていたものが、突然歌のように聞こえます。"
+  ],
+  "examples": ["動画の短い一言が繰り返し再生され、歌のように頭に残る。"],
+  "research": [
+    "2011年の実験では、同じ言葉を10回聞くと、話し声から歌へと評価が変わりました。途中で高さを少し変えたり、音節の順番を入れ替えたりすると、変化は起こりませんでした。10回聞いた後に復唱してもらうと、参加者は歌うように繰り返しました。[@deutsch-2011]"
+  ],
+  "relations": [
+    {
+      "targetId": "semantic-satiation",
+      "type": "similar",
+      "note": "話し声が歌に聞こえる錯覚では歌に、意味飽和では意味の薄れた音に感じられる。",
+      "common": "同じ言葉の繰り返しで、感じ方が変わる",
+      "difference": "話し声が歌に聞こえる錯覚では、音の高さやリズムが目立ってくる"
+    },
+    {
+      "targetId": "shepard-tone",
+      "type": "related",
+      "note": "どちらも音の高さの聞こえ方に関わる錯覚。"
+    },
+    {
+      "targetId": "earworm",
+      "type": "related",
+      "note": "どちらも、短い音の繰り返しに関わる。イヤーワームは頭の中で曲が繰り返される現象を指す。"
+    }
+  ],
+  "sources": ["deutsch-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

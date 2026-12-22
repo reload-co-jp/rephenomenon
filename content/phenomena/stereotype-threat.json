@@ -1,0 +1,50 @@
+{
+  "id": "stereotype-threat",
+  "slug": "stereotype-threat",
+  "name": "ステレオタイプ脅威",
+  "reading": "すてれおたいぷきょうい",
+  "englishName": "Stereotype threat",
+  "aliases": [],
+  "summary": "自分の属する集団への否定的な固定観念を意識することで、成績が下がるとされる現象。",
+  "experience": "「この集団は苦手」と言われる科目ほど、試験で緊張する。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["social-influence", "expectation", "learning", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "有名な実験の後に多くの研究が行われたが、大規模な事前登録研究では効果が見られない例もある。"
+  },
+  "profile": {
+    "subject": "固定観念の対象となる集団の人の成績",
+    "mechanism": "固定観念を裏づけてしまうことへの重圧など"
+  },
+  "description": [
+    "能力そのものではなく、試験の場でかかる重圧が、成績の差の一部を生むという考え方です。"
+  ],
+  "research": [
+    "1995年の実験では、難しい言語の試験を能力を測るものだと説明すると、黒人の参加者の成績は、白人の参加者より低くなりました。能力を測らないと説明した場合には、この差は見られませんでした（もともとの学力試験の得点を統計的に調整した結果）。[@steele-aronson-1995]",
+    "2018年に報告された、オランダの高校生2064人を対象とする事前登録研究では、女子の数学の成績に、ステレオタイプ脅威の影響は見られませんでした。[@flore-2018]"
+  ],
+  "misconceptions": [
+    "集団の間の成績の差を、すべてこの現象で説明できるわけではありません。"
+  ],
+  "limitations": [
+    "2つの研究は、対象の集団、年齢、試験が異なります。一方の結果だけで、すべての場面について結論を出すことはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "pygmalion-effect",
+      "type": "contrast",
+      "note": "ステレオタイプ脅威は否定的な固定観念で成績が下がること、ピグマリオン効果は高い期待で成果が上がることを指す。",
+      "common": "周囲の期待や見方が成果に影響する",
+      "difference": "影響の方向が逆で、ステレオタイプ脅威は集団への固定観念を扱う"
+    },
+    {
+      "targetId": "self-fulfilling-prophecy",
+      "type": "related",
+      "note": "固定観念が、それに沿った結果を生み出すという点で関わる。"
+    }
+  ],
+  "sources": ["steele-aronson-1995", "flore-2018"],
+  "lastReviewedAt": "2026-12-22"
+}

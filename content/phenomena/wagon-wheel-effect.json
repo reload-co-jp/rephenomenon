@@ -1,0 +1,39 @@
+{
+  "id": "wagon-wheel-effect",
+  "slug": "wagon-wheel-effect",
+  "name": "ワゴンホイール効果",
+  "reading": "わごんほいーるこうか",
+  "englishName": "Wagon-wheel effect",
+  "aliases": [],
+  "summary": "回っている車輪が、映像などで、逆回転したり止まったりして見える現象。",
+  "experience": "映画の中の車輪が、後ろ向きに回っている。",
+  "categories": ["cognition", "neuroscience", "physics"],
+  "tags": ["vision", "illusion", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "映像の中で起こる仕組みは確立しているが、連続した光の下で見える理由には議論がある。"
+  },
+  "profile": {
+    "subject": "回転する車輪やプロペラ",
+    "mechanism": "一定の間隔で切り取った画像を、動きとしてつなぐ"
+  },
+  "description": [
+    "映像は、短い間隔で撮った静止画の連続です。次の画像までに車輪がほぼ一回り進むと、少しだけ後ろへ戻ったように見えます。"
+  ],
+  "examples": ["走る車のホイールが、動画ではゆっくり逆に回って見える。"],
+  "research": [
+    "1996年の研究は、映像や点滅する光だけでなく、連続した光の下でも似た錯視が見えることを報告しました。著者らは、普段の視覚も、映画のように一続きの場面として動きを処理していると示唆しました。[@purves-1996]"
+  ],
+  "relations": [
+    {
+      "targetId": "motion-aftereffect",
+      "type": "similar",
+      "note": "ワゴンホイール効果は回転の逆向きの見え方、運動残効は止まったものが逆に動く見え方を指す。",
+      "common": "実際とは逆向きの動きが見える",
+      "difference": "ワゴンホイール効果は動いているものを見ている間、運動残効は見終えた後に起こる"
+    }
+  ],
+  "sources": ["purves-1996"],
+  "lastReviewedAt": "2026-12-22"
+}

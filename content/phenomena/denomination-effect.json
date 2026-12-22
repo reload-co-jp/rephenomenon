@@ -1,0 +1,44 @@
+{
+  "id": "denomination-effect",
+  "slug": "denomination-effect",
+  "name": "額面効果",
+  "reading": "がくめんこうか",
+  "englishName": "Denomination effect",
+  "aliases": [],
+  "summary": "同じ金額でも、少額の紙幣や硬貨より、高額の紙幣1枚で持っている方が、使いにくくなる現象。",
+  "experience": "一万円札は、くずした途端になくなっていく。",
+  "categories": ["economics", "behavior"],
+  "tags": ["money", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "同じ金額の、異なる持ち方",
+    "mechanism": "高額の紙幣は、他のお金と置き換えにくく感じられる"
+  },
+  "description": [
+    "1万円札1枚と千円札10枚は同じ価値ですが、使うときの心理的な抵抗が違います。"
+  ],
+  "examples": ["無駄遣いを防ぐため、あえて高額紙幣だけを財布に入れる。"],
+  "research": [
+    "2009年の研究では、3つの実地調査から、20ドル札1枚で持つ場合の方が、1ドル札20枚で持つ場合などより使う可能性が低いことが示されました。ただし、2つの調査では、いったん使うと決めた人の支出は多くなりました。使いすぎを抑えたい場面では、高額の紙幣で受け取ることを自分から選ぶ人もいました。[@raghubir-srivastava-2009]"
+  ],
+  "misconceptions": ["高額紙幣なら必ず節約になるわけではありません。"],
+  "relations": [
+    {
+      "targetId": "pain-of-paying",
+      "type": "related",
+      "note": "額面効果は、支払いの痛みを減らしたいという気持ちの個人差によって変わると報告されている。"
+    },
+    {
+      "targetId": "money-illusion",
+      "type": "contrast",
+      "note": "額面効果は紙幣の種類、貨幣錯覚は金額の数字と実質的な価値の違いによって判断が変わる。",
+      "common": "お金の実際の価値以外の特徴に判断が左右される",
+      "difference": "額面効果では価値が同じお金の形、貨幣錯覚では物価を考慮していない数字が問題になる"
+    }
+  ],
+  "sources": ["raghubir-srivastava-2009"],
+  "lastReviewedAt": "2026-12-22"
+}

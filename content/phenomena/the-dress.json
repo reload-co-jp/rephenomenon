@@ -1,0 +1,48 @@
+{
+  "id": "the-dress",
+  "slug": "the-dress",
+  "name": "青黒・白金ドレス",
+  "reading": "あおくろしろきんどれす",
+  "englishName": "The dress",
+  "aliases": [],
+  "summary": "同じ写真のドレスが、人によって青と黒、または白と金に見える現象。",
+  "experience": "隣の人には、まったく違う色に見えている。",
+  "categories": ["cognition", "neuroscience", "information-science"],
+  "tags": ["vision", "illusion", "internet"],
+  "classification": ["empirical-effect", "internet-origin"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "照明のはっきりしない一枚の写真",
+    "mechanism": "照明の色についての、脳の推定の違い"
+  },
+  "description": [
+    "2015年にインターネットで話題になりました。目に届く光は同じでも、脳がどのような照明の下の写真だと推定するかで、感じる色が変わると考えられています。"
+  ],
+  "research": [
+    "2015年の研究は1401人に見える色を自由に答えてもらいました。多くは白と金、または青と黒と答え、青と茶と答える人もいました。年齢の高い人と女性では、白と金の割合が高くなりました。著者らは、青空のような光を想定する人は白と金、電球のような光を想定する人は青と黒に見えると推測しています。照明の手がかりを加えると、見え方を変えることもできました。[@lafer-sousa-2015]"
+  ],
+  "misconceptions": ["白と金に見える人の目に、異常があるわけではありません。"],
+  "relations": [
+    {
+      "targetId": "moon-illusion",
+      "type": "related",
+      "note": "どちらも、周囲の状況の捉え方によって、見え方が変わる例。"
+    },
+    {
+      "targetId": "false-consensus-effect",
+      "type": "related",
+      "note": "自分に見える色が誰にでも同じに見えると思い込むと、他の人の答えに驚くことになる。"
+    },
+    {
+      "targetId": "muller-lyer-illusion",
+      "type": "contrast",
+      "note": "青黒・白金ドレスは人によって見え方が大きく分かれ、ミュラー・リヤー錯視では多くの人が同じ方向に見誤る。",
+      "common": "目に入る情報と見え方がずれる",
+      "difference": "青黒・白金ドレスは色、ミュラー・リヤー錯視は長さの見え方を扱う"
+    }
+  ],
+  "sources": ["lafer-sousa-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

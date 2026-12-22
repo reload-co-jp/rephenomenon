@@ -1,0 +1,50 @@
+{
+  "id": "zero-sum-bias",
+  "slug": "zero-sum-bias",
+  "name": "ゼロサム・バイアス",
+  "reading": "ぜろさむばいあす",
+  "englishName": "Zero-sum bias",
+  "aliases": [
+    {
+      "name": "ゼロサム思考",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "誰かの得が必ず誰かの損になる状況ではないのに、そうだと思い込む傾向。",
+  "experience": "友人が良い成績を取ると、自分の分が減る気がする。",
+  "categories": ["psychology", "economics"],
+  "tags": ["judgment", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "成績や利益などの分配",
+    "mechanism": "限られたものを奪い合っていると直感的に考える"
+  },
+  "description": [
+    "ゼロサムとは、全員の得と損を足すとゼロになる状況を指します。全員が得をすることもできる場面まで、奪い合いとみなしてしまう偏りです。"
+  ],
+  "research": [
+    "2010年の研究では、決められた基準で成績をつける授業の学生に、次の発表者の成績を予想してもらいました。良い成績が既に多く出ていると、人数の制限がないにもかかわらず、次は低い成績だと予想する人が増えました。反対に、低い成績が多く出ても、次の高い成績を予想する人は増えませんでした。[@meegan-2010]"
+  ],
+  "relations": [
+    {
+      "targetId": "gamblers-fallacy",
+      "type": "similar",
+      "note": "ゼロサム・バイアスは限られた資源の取り合い、ギャンブラーの誤謬は偶然のつり合いを想定し、次の結果を予想する。",
+      "common": "これまでの結果から、次は反対になると考える",
+      "difference": "ゼロサム・バイアスは、望ましいものの配分について起こる"
+    },
+    {
+      "targetId": "prisoners-dilemma",
+      "type": "contrast",
+      "note": "ゼロサム・バイアスは協力で全員が得をする可能性を見落とすこと、囚人のジレンマは協力の利点が分かっていても裏切りやすい構造を指す。",
+      "common": "人どうしの利害の関係を扱う",
+      "difference": "囚人のジレンマは、実際にはゼロサムではない状況の例"
+    }
+  ],
+  "sources": ["meegan-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

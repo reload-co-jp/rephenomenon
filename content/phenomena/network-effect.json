@@ -1,0 +1,54 @@
+{
+  "id": "network-effect",
+  "slug": "network-effect",
+  "name": "ネットワーク効果",
+  "reading": "ねっとわーくこうか",
+  "englishName": "Network effect",
+  "aliases": [],
+  "summary": "利用者が増えるほど、製品やサービスの価値が高まること。",
+  "experience": "みんなが使っているから、そのアプリを使う。",
+  "categories": ["economics", "information-science"],
+  "tags": ["internet", "money", "social-influence"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "通信や規格など、互換性が重要な製品",
+    "mechanism": "つながる相手や、対応する製品が増える"
+  },
+  "description": [
+    "電話は、持っているのが一人だけでは役に立ちません。使う人が増えるほど、連絡できる相手が増え、価値が上がります。"
+  ],
+  "examples": [
+    "友人の多い交流サイトに、人が集まる。",
+    "利用者の多いゲーム機に、多くのゲームが作られる。"
+  ],
+  "research": [
+    "1994年の論文は、通信網や、機器とソフトウェアの組み合わせのような市場では、普及した製品ほど本質的に価値が高くなると説明しました。この性質が、企業の戦略や、技術の普及の仕方を左右するとしています。[@katz-shapiro-1994]"
+  ],
+  "misconceptions": ["普及した製品が、技術的に最も優れているとは限りません。"],
+  "relations": [
+    {
+      "targetId": "bandwagon-effect",
+      "type": "similar",
+      "note": "ネットワーク効果は利用者が増えて実際の便利さが上がること、バンドワゴン効果は他の人が選んでいることで需要が増えることを指す。",
+      "common": "選ぶ人が増えると、さらに選ばれやすくなる",
+      "difference": "ネットワーク効果では、つながる相手が増えるなど、使う価値そのものが変わる"
+    },
+    {
+      "targetId": "bandwagon-effect",
+      "type": "confused-with",
+      "note": "ネットワーク効果は使う価値の増加、バンドワゴン効果は流行に乗ろうとする需要を指す。",
+      "common": "どちらも人気がさらに人気を呼ぶ",
+      "difference": "電話のように、流行を気にしなくても利用者が多い方が便利なのがネットワーク効果"
+    },
+    {
+      "targetId": "matthew-effect",
+      "type": "related",
+      "note": "どちらも、先に優位に立ったものがさらに有利になる仕組みに関わる。"
+    }
+  ],
+  "sources": ["katz-shapiro-1994"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cheerios-effect",
+  "slug": "cheerios-effect",
+  "name": "チェリオス効果",
+  "reading": "ちぇりおすこうか",
+  "englishName": "Cheerios effect",
+  "aliases": [],
+  "summary": "液体に浮かぶ小さなものが、互いに引き寄せられて集まる現象。",
+  "experience": "牛乳に残ったシリアルが、最後にくっつき合う。",
+  "categories": ["physics", "nature"],
+  "tags": ["everyday", "nature-observation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "液体の表面に浮かぶ小さな物体",
+    "mechanism": "液面のゆがみと、浮力や重力の働き"
+  },
+  "description": [
+    "物体が浮かぶと、周りの液面がわずかに盛り上がったり、くぼんだりします。その傾きに沿って別の物体が動き、近づいていきます。名前は、朝食用シリアルの商品名に由来します。"
+  ],
+  "examples": ["飲み物の表面の泡が、コップの縁に集まる。"],
+  "research": [
+    "2005年の論文は、小さな粒では、よく考えられている毛管の吸引力よりも、浮力の働きが重要だと説明しました。引き合う条件と反発する条件を導き、簡単なモデルの結果は、2つの同じ球が引き合う実験と一致しました。[@vella-mahadevan-2005]"
+  ],
+  "misconceptions": [
+    "磁石のような力が、シリアルの間に働いているわけではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "coffee-ring-effect",
+      "type": "similar",
+      "note": "チェリオス効果は液面に浮かぶもの、コーヒーリング効果は液体に含まれる粒が、特定の場所に集まる。",
+      "common": "液体の中や表面のものが、ひとりでに集まる",
+      "difference": "チェリオス効果は液面のゆがみ、コーヒーリング効果は蒸発に伴う流れによる"
+    },
+    {
+      "targetId": "marangoni-effect",
+      "type": "related",
+      "note": "どちらも液体の表面で起こる。マランゴニ効果は表面張力の差が生む流れを指す。"
+    }
+  ],
+  "sources": ["vella-mahadevan-2005"],
+  "lastReviewedAt": "2026-12-22"
+}

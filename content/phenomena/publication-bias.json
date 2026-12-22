@@ -1,0 +1,49 @@
+{
+  "id": "publication-bias",
+  "slug": "publication-bias",
+  "name": "出版バイアス",
+  "reading": "しゅっぱんばいあす",
+  "englishName": "Publication bias",
+  "aliases": [
+    {
+      "name": "公表バイアス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "はっきりした結果の出た研究ほど発表されやすく、出なかった研究は世に出にくいという偏り。",
+  "experience": "「効果なし」の研究は、机の引き出しに眠る。",
+  "categories": ["mathematics-statistics", "sociology"],
+  "tags": ["statistics", "data"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "発表された研究の全体像",
+    "mechanism": "有意でない結果が、論文になりにくい"
+  },
+  "description": [
+    "発表された論文だけを集めると、効果が実際より大きく、確かに見えることがあります。"
+  ],
+  "examples": ["20の研究のうち、効果が出た1つだけが発表される。"],
+  "research": [
+    "1979年の論文は、効果のなかった研究が引き出しにしまわれている可能性を「引き出し問題」と呼び、その影響の大きさを見積もる方法を示しました。[@rosenthal-1979]",
+    "2014年の研究は、社会科学で実施されたことが分かっている221の研究を追跡しました。強い結果の出た研究は、効果の見られなかった研究より、発表される可能性が40ポイント高く、論文に書かれる可能性も60ポイント高くなりました。発表の審査より前に、著者が書かないという段階で偏りが生じていました。[@franco-2014]"
+  ],
+  "misconceptions": ["研究者が結果を捏造するという意味ではありません。"],
+  "relations": [
+    {
+      "targetId": "survivorship-bias",
+      "type": "broader",
+      "note": "出版バイアスは、発表されて残った研究だけを見ることで生じる、生存者バイアスの一種と見ることができる。"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "どちらも、期待に合う結果に目が向きやすいことに関わる。出版バイアスは、研究が世に出る過程の偏りを指す。"
+    }
+  ],
+  "sources": ["rosenthal-1979", "franco-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "peltzman-effect",
+  "slug": "peltzman-effect",
+  "name": "ペルツマン効果",
+  "reading": "ぺるつまんこうか",
+  "englishName": "Peltzman effect",
+  "aliases": [],
+  "summary": "安全対策によって人の行動が大胆になり、対策の効果が打ち消されるとされる現象。",
+  "experience": "安全な車だからと、つい速度を上げる。",
+  "categories": ["economics", "behavior"],
+  "tags": ["decision-making", "data"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "安全対策の効果がどの程度打ち消されるかには、議論がある。"
+  },
+  "profile": {
+    "subject": "安全のための規制や装置",
+    "mechanism": "安全になった分、人が危険な行動を増やすという説"
+  },
+  "description": [
+    "安全対策の効果を考えるときは、装置の性能だけでなく、人の行動の変化も見る必要があるという指摘です。"
+  ],
+  "research": [
+    "1975年の論文は、米国の自動車の安全規制を分析しました。装置の性能からは死亡者が大きく減るはずでしたが、行動の変化などでほぼ完全に相殺され、交通事故の死亡者は減っていないと主張しました。乗員の命が救われる一方、歩行者の死亡や、死亡に至らない事故が増えたことを示すデータもあるとしています。[@peltzman-1975]"
+  ],
+  "misconceptions": [
+    "安全対策は無意味だ、という結論には直ちにつながりません。相殺される程度は、対策ごとに確かめる必要があります。"
+  ],
+  "limitations": [
+    "1975年の論文の結果は、当時の米国の自動車の規制についてのものです。"
+  ],
+  "relations": [
+    {
+      "targetId": "jevons-paradox",
+      "type": "similar",
+      "note": "ペルツマン効果は安全、ジェボンズのパラドックスは資源の効率の改善が、行動の変化によって打ち消される。",
+      "common": "改善への反応が、期待した効果を減らす",
+      "difference": "ペルツマン効果は危険な行動、ジェボンズのパラドックスは資源の消費量を扱う"
+    },
+    {
+      "targetId": "moral-licensing",
+      "type": "similar",
+      "note": "ペルツマン効果は安全になったこと、モラル・ライセンシングは良い行いをしたことが、その後の望ましくない行動につながるとされる。",
+      "common": "良い変化の後に、反対の方向の行動が増える",
+      "difference": "ペルツマン効果は、危険の大きさに合わせた行動の調整として説明される"
+    }
+  ],
+  "sources": ["peltzman-1975"],
+  "lastReviewedAt": "2026-12-22"
+}

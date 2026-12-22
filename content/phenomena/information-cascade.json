@@ -1,0 +1,57 @@
+{
+  "id": "information-cascade",
+  "slug": "information-cascade",
+  "name": "情報カスケード",
+  "reading": "じょうほうかすけーど",
+  "englishName": "Information cascade",
+  "aliases": [],
+  "summary": "先に行動した人たちにならって、自分の持つ情報を使わずに同じ選択をする動きが連なること。",
+  "experience": "並んでいる店の方がおいしいはずだと、自分も並ぶ。",
+  "categories": ["economics", "sociology"],
+  "tags": ["social-influence", "decision-making", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "順番に行われる選択",
+    "mechanism": "他人の行動を、情報として重視する"
+  },
+  "description": [
+    "先の人の行動には、その人の情報が表れていると考えられます。そのため、自分の情報と違っていても、先の人に合わせる方が合理的に思えることがあります。"
+  ],
+  "examples": [
+    "他の応募者が辞退したと聞き、自分も条件をよく調べずに辞退する。"
+  ],
+  "research": [
+    "1992年の論文は、先の人の行動を見た後では、自分の情報に関係なく同じ行動をとることが最善になる場合があると理論的に示しました。流行の広がりやすさと、もろさの両方を説明できるとしています。[@bikhchandani-1992]"
+  ],
+  "misconceptions": [
+    "大勢が選んだことは、大勢が独立に調べた証拠とは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "conformity",
+      "type": "similar",
+      "note": "情報カスケードは他人の行動を情報と見て従うこと、同調は多数の意見や行動に合わせること全般を指す。",
+      "common": "周囲と同じ行動をとる",
+      "difference": "情報カスケードは、順番に選ぶ人たちの情報の使い方を説明する"
+    },
+    {
+      "targetId": "wisdom-of-crowds",
+      "type": "contrast",
+      "note": "情報カスケードでは一人ひとりの情報が使われなくなり、群衆の知恵では多様な判断を合わせることで精度が上がる。",
+      "common": "多くの人の判断が集まる",
+      "difference": "群衆の知恵では、それぞれの判断が互いに独立していることが重要になる"
+    },
+    {
+      "targetId": "social-proof",
+      "type": "similar",
+      "note": "情報カスケードは連鎖が起こる過程、社会的証明は他人の行動を正しさの手がかりにする心理を指す。",
+      "common": "他人の行動を判断の手がかりにする",
+      "difference": "情報カスケードは、理論では各自が合理的に行動しても生じる"
+    }
+  ],
+  "sources": ["bikhchandani-1992"],
+  "lastReviewedAt": "2026-12-22"
+}

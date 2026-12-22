@@ -1,0 +1,48 @@
+{
+  "id": "chameleon-effect",
+  "slug": "chameleon-effect",
+  "name": "カメレオン効果",
+  "reading": "かめれおんこうか",
+  "englishName": "Chameleon effect",
+  "aliases": [],
+  "summary": "一緒にいる相手の姿勢やしぐさ、表情を、気づかないうちにまねてしまう現象。",
+  "experience": "相手が腕を組むと、自分も腕を組んでいた。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["social-influence", "communication", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "会話や共同作業での動作",
+    "mechanism": "他人の行動を見ると、同じ行動が起こりやすくなる"
+  },
+  "description": [
+    "意図してまねるのではなく、相手に合わせて自分の振る舞いが自然に変わることを指します。"
+  ],
+  "examples": ["友人と話すうち、話し方や身ぶりが似てくる。"],
+  "research": [
+    "1999年の実験では、参加者の動作が、一緒に作業した初対面の相手の動作と、意図せず一致しました。反対に、相手から姿勢や動きをまねられると、やり取りが滑らかになり、相手への好意も高まりました。他人に共感しやすい人では、効果がより強く見られました。[@chartrand-bargh-1999]"
+  ],
+  "misconceptions": [
+    "わざとまねる会話術としての「ミラーリング」とは異なり、カメレオン効果は無意識の模倣を指します。"
+  ],
+  "relations": [
+    {
+      "targetId": "contagious-yawning",
+      "type": "similar",
+      "note": "カメレオン効果はしぐさや表情全般、あくびの伝染はあくびが、見た人に広がる。",
+      "common": "他人の行動を見ると、同じ行動が起こる",
+      "difference": "カメレオン効果は、人とのやり取りの中での模倣を扱う"
+    },
+    {
+      "targetId": "conformity",
+      "type": "contrast",
+      "note": "カメレオン効果は無意識に動作をまねること、同調は意見や行動を多数に合わせることを指す。",
+      "common": "周囲の人に合わせて振る舞いが変わる",
+      "difference": "カメレオン効果は、集団の圧力がなくても起こる"
+    }
+  ],
+  "sources": ["chartrand-bargh-1999"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "rhyme-as-reason-effect",
+  "slug": "rhyme-as-reason-effect",
+  "name": "韻踏み効果",
+  "reading": "いんふみこうか",
+  "englishName": "Rhyme-as-reason effect",
+  "aliases": [
+    {
+      "name": "押韻理由効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "韻を踏んだ言葉の方が、同じ意味の韻を踏まない言葉より、正しいと感じられやすい現象。",
+  "experience": "語呂がよいだけで、もっともらしく聞こえる。",
+  "categories": ["psychology", "linguistics"],
+  "tags": ["language", "judgment", "communication"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "格言や標語の正しさの判断",
+    "mechanism": "韻による理解しやすさを、内容の確かさと取り違える"
+  },
+  "description": [
+    "言葉の響きのよさは、内容が正しいことの根拠にはなりません。それでも、心地よく理解できると、内容まで確かだと感じやすくなります。"
+  ],
+  "examples": ["語呂のよい宣伝文句が、本当のことのように思えてくる。"],
+  "research": [
+    "2000年の研究では、韻を踏んだなじみのない格言が、同じ意味で韻を踏まない形に変えた格言より、正確だと判断されました。表現の美しさと内容を区別するよう注意すると、この差は小さくなりました。[@mcglone-2000]"
+  ],
+  "limitations": ["この実験で使われたのは英語の格言です。"],
+  "relations": [
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "similar",
+      "note": "韻踏み効果は韻、真実性の錯覚は繰り返しによって、言葉が正しいと感じられやすくなる。",
+      "common": "理解のしやすさが、内容の正しさの判断に影響する",
+      "difference": "韻踏み効果は言葉の形、真実性の錯覚は接した回数が鍵になる"
+    },
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "related",
+      "note": "どちらも、処理のしやすさが評価を高めるという説明が挙げられている。"
+    }
+  ],
+  "sources": ["mcglone-2000"],
+  "lastReviewedAt": "2026-12-22"
+}

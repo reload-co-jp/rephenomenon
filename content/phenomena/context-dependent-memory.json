@@ -1,0 +1,51 @@
+{
+  "id": "context-dependent-memory",
+  "slug": "context-dependent-memory",
+  "name": "文脈依存記憶",
+  "reading": "ぶんみゃくいぞんきおく",
+  "englishName": "Context-dependent memory",
+  "aliases": [
+    {
+      "name": "環境的文脈依存効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "覚えたときと同じ環境にいると、思い出しやすくなる現象。",
+  "experience": "元の部屋に戻ったら、用事を思い出した。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "覚えたときと思い出すときの環境",
+    "mechanism": "周囲の環境が、思い出す手がかりになる"
+  },
+  "description": [
+    "場所、音、においなどの環境が、内容と一緒に記憶と結びつき、手がかりとして働くという考えです。"
+  ],
+  "examples": ["卒業した学校を訪れると、忘れていた出来事を思い出す。"],
+  "research": [
+    "1975年の実験では、潜水士が陸上か水中で単語を覚えました。水中で覚えた単語は水中で、陸上で覚えた単語は陸上で、最もよく思い出されました。[@godden-baddeley-1975]",
+    "2001年のメタ分析は、環境の効果が全体として確かに見られるとしました。ただし、環境以外の手がかりを使うと弱まり、覚えたときの環境を頭の中で思い浮かべることでも、環境の違いの影響を減らせます。[@smith-vela-2001]"
+  ],
+  "misconceptions": [
+    "覚えた部屋でなければ思い出せない、という意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "doorway-effect",
+      "type": "related",
+      "note": "どちらも、場所の変化と記憶の関係を扱う。文脈依存記憶は、元の環境が思い出す手がかりになることを指す。"
+    },
+    {
+      "targetId": "tip-of-the-tongue",
+      "type": "related",
+      "note": "どちらも、覚えているはずの情報を引き出すことに関わる。"
+    }
+  ],
+  "sources": ["godden-baddeley-1975", "smith-vela-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

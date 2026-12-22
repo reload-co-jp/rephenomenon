@@ -1,0 +1,45 @@
+{
+  "id": "interleaving-effect",
+  "slug": "interleaving-effect",
+  "name": "インターリーブ効果",
+  "reading": "いんたーりーぶこうか",
+  "englishName": "Interleaving effect",
+  "aliases": [],
+  "summary": "同じ種類をまとめて学ぶより、違う種類を交ぜて学ぶ方が、見分け方が身につきやすい現象。",
+  "experience": "交ぜた練習は難しいのに、後の試験ではよくできた。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["learning", "memory"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "全体では中程度の効果があるが、学ぶ内容によって大きく異なる。"
+  },
+  "profile": {
+    "subject": "複数の種類の例題や分類",
+    "mechanism": "種類の違いを比べる機会が増える"
+  },
+  "description": [
+    "「AAABBBCCC」とまとめて学ぶ代わりに、「ABCABCABC」と交ぜて学ぶ方法の効果です。"
+  ],
+  "examples": ["計算問題を単元ごとに解かず、違う種類の問題を交ぜて解く。"],
+  "research": [
+    "2019年のメタ分析は、59の研究を統合し、全体で中程度の効果を示しました。絵画などの視覚的な教材では大きく、数学の課題では小さめでした。説明文では明確な効果がなく、単語ではまとめて学ぶ方が優れていました。互いによく似た種類を見分ける学習で、効果が大きくなります。[@brunmair-richter-2019]"
+  ],
+  "misconceptions": ["何でも交ぜれば効果が出るわけではありません。"],
+  "relations": [
+    {
+      "targetId": "spacing-effect",
+      "type": "similar",
+      "note": "インターリーブ効果は異なる種類を交ぜること、分散効果は学習の間隔を空けることに注目する。",
+      "common": "同じ内容を続けて学ばない方が身につく",
+      "difference": "インターリーブ効果は、種類の違いを比べることを重視する"
+    },
+    {
+      "targetId": "testing-effect",
+      "type": "related",
+      "note": "どちらも、学習の仕方を変えることで、後の成績を高める方法として研究されている。"
+    }
+  ],
+  "sources": ["brunmair-richter-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

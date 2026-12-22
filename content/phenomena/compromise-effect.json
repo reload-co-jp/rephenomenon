@@ -1,0 +1,52 @@
+{
+  "id": "compromise-effect",
+  "slug": "compromise-effect",
+  "name": "妥協効果",
+  "reading": "だきょうこうか",
+  "englishName": "Compromise effect",
+  "aliases": [
+    {
+      "name": "松竹梅の法則",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "選択肢の中で中間に位置するものが、選ばれやすくなる現象。",
+  "experience": "松・竹・梅とあれば、つい竹を頼む。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "価格や性能に段階のある選択肢",
+    "mechanism": "中間の選択肢は、選んだ理由を説明しやすい"
+  },
+  "description": [
+    "2つの商品を比べていたところに、より高級な商品が加わると、それまで高い方だった商品が中間になり、選ばれやすくなります。"
+  ],
+  "examples": ["3種類のコース料理で、真ん中の値段のコースを選ぶ。"],
+  "research": [
+    "1989年の研究では、商品は選択肢の中で中間に位置すると選ばれる割合が増える傾向がありました。この効果は、選択の理由を他人に説明すると予想している人で強くなりました。[@simonson-1989]"
+  ],
+  "misconceptions": [
+    "いつも中間の選択肢が最も選ばれるという法則ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "decoy-effect",
+      "type": "similar",
+      "note": "妥協効果は中間に位置することで、おとり効果は明らかに劣る選択肢と比べられることで、特定の選択肢が選ばれやすくなる。",
+      "common": "選択肢を加えると、元の選択肢の選ばれ方が変わる",
+      "difference": "妥協効果で加わる選択肢は、元の選択肢より明らかに劣っている必要がない"
+    },
+    {
+      "targetId": "framing-effect",
+      "type": "related",
+      "note": "どちらも、選択肢の示し方が選択を変えることを示す。"
+    }
+  ],
+  "sources": ["simonson-1989"],
+  "lastReviewedAt": "2026-12-22"
+}

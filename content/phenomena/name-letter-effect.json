@@ -1,0 +1,47 @@
+{
+  "id": "name-letter-effect",
+  "slug": "name-letter-effect",
+  "name": "ネームレター効果",
+  "reading": "ねーむれたーこうか",
+  "englishName": "Name-letter effect",
+  "aliases": [],
+  "summary": "自分の名前に含まれる文字を、他の文字より好む傾向。",
+  "experience": "なぜか好きな文字は、自分の名前の文字だった。",
+  "categories": ["psychology", "linguistics"],
+  "tags": ["self-perception", "language"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分の名前に含まれる文字",
+    "mechanism": "自分に属するものを好ましく感じる"
+  },
+  "description": [
+    "本人が名前との関係に気づいていなくても、文字の好みに表れるとされます。"
+  ],
+  "research": [
+    "1985年の研究は、見た目や音、意味、使われる頻度とは別に、自分の名前や名字に含まれる文字が、含まれない文字より好まれることを示しました。名前が含まれていることに気づいていなくても、この効果が見られました。[@nuttin-1985]"
+  ],
+  "misconceptions": [
+    "名前の文字が、職業や結婚相手の選択まで決めることを示した研究ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "endowment-effect",
+      "type": "similar",
+      "note": "ネームレター効果は自分の名前の文字、保有効果は自分の持ち物を、高く評価する。",
+      "common": "自分のものだということが、好みや評価を高める",
+      "difference": "ネームレター効果は、所有ではなく名前との結びつきによる"
+    },
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "contrast",
+      "note": "ネームレター効果は自分に属すること、単純接触効果は繰り返し接することで好みが高まる。",
+      "common": "本人が気づかない理由で好ましく感じる",
+      "difference": "元の研究は、文字に接する頻度では説明できないとしている"
+    }
+  ],
+  "sources": ["nuttin-1985"],
+  "lastReviewedAt": "2026-12-22"
+}

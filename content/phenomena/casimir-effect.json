@@ -1,0 +1,35 @@
+{
+  "id": "casimir-effect",
+  "slug": "casimir-effect",
+  "name": "カシミール効果",
+  "reading": "かしみーるこうか",
+  "englishName": "Casimir effect",
+  "aliases": [],
+  "summary": "真空中で、ごく近くに置いた2枚の金属の板などが、引き合う現象。",
+  "experience": "何もないはずの真空が、板を押す。",
+  "categories": ["physics"],
+  "tags": [],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "真空中で非常に近づけた導体",
+    "mechanism": "電磁場のゼロ点での揺らぎが、板の間で変化する"
+  },
+  "description": [
+    "量子論では、真空でも電磁場がわずかに揺らいでいます。板の間では許される揺らぎが限られるため、外側との差が、板どうしを近づける力として表れます。日常の大きさでは感じられないほど小さな力です。"
+  ],
+  "history": [
+    "オランダの物理学者ヘンドリック・カシミールが1948年に理論的に予言しました。"
+  ],
+  "research": [
+    "1997年の実験では、ねじれを利用した精密な秤を使い、0.6〜6マイクロメートルの範囲でこの力を測定しました。理論とは5%の水準で一致しました。[@lamoreaux-1997]"
+  ],
+  "misconceptions": [
+    "真空から自由にエネルギーを取り出せることを示すものではありません。"
+  ],
+  "relations": [],
+  "sources": ["lamoreaux-1997"],
+  "lastReviewedAt": "2026-12-22"
+}

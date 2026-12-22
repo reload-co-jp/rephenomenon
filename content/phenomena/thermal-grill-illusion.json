@@ -1,0 +1,42 @@
+{
+  "id": "thermal-grill-illusion",
+  "slug": "thermal-grill-illusion",
+  "name": "サーマルグリル錯覚",
+  "reading": "さーまるぐりるさっかく",
+  "englishName": "Thermal grill illusion",
+  "aliases": [],
+  "summary": "温かい棒と冷たい棒を交互に並べたものに触れると、痛いほどの熱さを感じる錯覚。",
+  "experience": "温かいものと冷たいものに触れただけなのに、熱くて手を引っ込めた。",
+  "categories": ["neuroscience", "cognition"],
+  "tags": ["perception", "illusion"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "交互に並んだ、温かい棒と冷たい棒",
+    "mechanism": "冷たさによる痛みを抑えていた働きが弱まるという説"
+  },
+  "description": [
+    "どちらの棒も、それだけに触れれば危険な温度ではありません。それでも同時に触れると、焼けるような感覚が生じます。"
+  ],
+  "history": ["1896年にトゥーンベリが初めて示しました。[@craig-bushnell-1994]"],
+  "research": [
+    "1994年の研究は、冷たさに反応する2種類の神経細胞が、この刺激に異なる反応をすることを示しました。冷たさによる痛みを抑えていた働きが弱まり、隠れていた痛みが表れるという説を提案しています。[@craig-bushnell-1994]"
+  ],
+  "misconceptions": ["実際に高温のものに触れているわけではありません。"],
+  "relations": [
+    {
+      "targetId": "size-weight-illusion",
+      "type": "related",
+      "note": "どちらも、物に触れたり持ったりしたときの感覚が、実際とずれる錯覚。"
+    },
+    {
+      "targetId": "cutaneous-rabbit-illusion",
+      "type": "related",
+      "note": "どちらも皮膚の感覚の錯覚。サーマルグリル錯覚は温度と痛み、皮膚ウサギ錯覚は触れた場所を扱う。"
+    }
+  ],
+  "sources": ["craig-bushnell-1994"],
+  "lastReviewedAt": "2026-12-22"
+}

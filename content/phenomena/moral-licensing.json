@@ -1,0 +1,54 @@
+{
+  "id": "moral-licensing",
+  "slug": "moral-licensing",
+  "name": "モラル・ライセンシング",
+  "reading": "もらるらいせんしんぐ",
+  "englishName": "Moral licensing",
+  "aliases": [],
+  "summary": "良い行いをした後で、道徳的に問題のある行動をとりやすくなる現象。",
+  "experience": "寄付をした日は、少しくらい不親切でもよい気がする。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["decision-making", "self-perception", "replication-debate"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "メタ分析で小さめの効果が示されているが、発表された研究に偏りがある可能性も指摘されている。"
+  },
+  "profile": {
+    "subject": "良い行いの後の行動",
+    "mechanism": "良い行いが、その後の行動を許す理由になる"
+  },
+  "description": [
+    "良いことをしたという思いが、次の行動への「許可証」のように働くという考えです。"
+  ],
+  "examples": ["環境に良い買い物をした後、別の場面での無駄を気にしなくなる。"],
+  "research": [
+    "2015年のメタ分析は、91の研究、7397人の結果を統合し、効果の大きさをコーエンのdで0.31と推定しました。ただし、発表された研究は、未発表の研究より効果が大きい傾向がありました。確かな結論には、より多くの参加者が必要だとしています。[@blanken-2015]"
+  ],
+  "misconceptions": [
+    "良い行いをすると必ず悪い行いをするという意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "cognitive-dissonance",
+      "type": "contrast",
+      "note": "モラル・ライセンシングでは良い行いの後に反対の行動が許され、認知的不協和では行動と考えの食い違いを減らそうとする。",
+      "common": "前の行動が、その後の態度や行動に影響する",
+      "difference": "モラル・ライセンシングでは、一貫しない行動が起こりやすくなる"
+    },
+    {
+      "targetId": "foot-in-the-door",
+      "type": "contrast",
+      "note": "モラル・ライセンシングでは前の良い行いの後に反対の行動、フット・イン・ザ・ドアでは同じ方向の行動が起こりやすくなる。",
+      "common": "先の行動が次の行動を変える",
+      "difference": "フット・イン・ザ・ドアは、小さな頼みに応じた後、大きな頼みにも応じやすくなること"
+    },
+    {
+      "targetId": "publication-bias",
+      "type": "related",
+      "note": "発表された研究の方が効果が大きいという結果は、出版バイアスの可能性を示す。"
+    }
+  ],
+  "sources": ["blanken-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

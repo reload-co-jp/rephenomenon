@@ -1,0 +1,59 @@
+{
+  "id": "illusion-of-explanatory-depth",
+  "slug": "illusion-of-explanatory-depth",
+  "name": "説明深度の錯覚",
+  "reading": "せつめいしんどのさっかく",
+  "englishName": "Illusion of explanatory depth",
+  "aliases": [
+    {
+      "name": "知識の錯覚",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "物事の仕組みを、実際よりも深く理解していると思い込む現象。",
+  "experience": "ファスナーの仕組みを聞かれ、説明できないと気づく。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["judgment", "self-perception", "learning"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "道具や自然現象の仕組みの理解",
+    "mechanism": "見える部品を、仕組みの理解と取り違える"
+  },
+  "description": [
+    "使い慣れたものは、よく分かっているように感じます。しかし、順を追って説明しようとすると、分かっていない部分が次々に見つかります。"
+  ],
+  "examples": [
+    "自転車の絵を描こうとして、部品のつながりが分からなくなる。",
+    "水洗トイレが流れる仕組みを、子どもに説明できない。"
+  ],
+  "research": [
+    "2002年の12の研究は、人が複雑な現象を、実際よりずっと正確に深く理解していると感じることを示しました。この錯覚は、事実、手順、物語についての知識より、仕組みを説明する知識で強く見られました。部品が目に見えるものでは、特に起こりやすいとされます。[@rozenblit-keil-2002]"
+  ],
+  "relations": [
+    {
+      "targetId": "overconfidence-effect",
+      "type": "similar",
+      "note": "説明深度の錯覚は仕組みの理解、自信過剰は能力や判断全般の見積もりを扱う。",
+      "common": "自分の知識や能力を高く見積もる",
+      "difference": "説明深度の錯覚は、説明を求められると気づきやすい"
+    },
+    {
+      "targetId": "curse-of-knowledge",
+      "type": "contrast",
+      "note": "説明深度の錯覚は分かっていないことに気づかないこと、知識の呪いは相手が知らないことを想像しにくいことを指す。",
+      "common": "知っていることの見積もりを誤る",
+      "difference": "説明深度の錯覚は自分の知識、知識の呪いは相手の知識を見誤る"
+    },
+    {
+      "targetId": "google-effect",
+      "type": "related",
+      "note": "どちらも、自分の頭の中にある知識の範囲に関わる。"
+    }
+  ],
+  "sources": ["rozenblit-keil-2002"],
+  "lastReviewedAt": "2026-12-22"
+}

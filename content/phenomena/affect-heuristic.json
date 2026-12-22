@@ -1,0 +1,48 @@
+{
+  "id": "affect-heuristic",
+  "slug": "affect-heuristic",
+  "name": "感情ヒューリスティック",
+  "reading": "かんじょうひゅーりすてぃっく",
+  "englishName": "Affect heuristic",
+  "aliases": [],
+  "summary": "好き嫌いなどの感情を手がかりにして、物事の危険や利点を判断すること。",
+  "experience": "好きなものは、体にも良い気がしてくる。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "危険と利点の判断",
+    "mechanism": "対象への全体的な好悪"
+  },
+  "description": [
+    "現実には、利点の大きいものが危険も大きいことはよくあります。しかし人の判断では、利点が大きいと感じるものほど、危険は小さいと感じられる傾向があります。"
+  ],
+  "examples": ["嫌いな技術は、危険が大きく役に立たないと考える。"],
+  "research": [
+    "2000年の研究では、急いで判断させると、危険と利点の判断の逆の関係が強まりました。また、原子力などについて全体の印象を変える情報を与えると、危険と利点の判断も変わりました。著者らは、感情が判断の手がかりになっていると結論づけています。[@finucane-2000]"
+  ],
+  "misconceptions": [
+    "感情を使うことが、いつも誤りになるわけではありません。素早い判断に役立つ一方で、偏りも生じます。"
+  ],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "similar",
+      "note": "感情ヒューリスティックは対象への好悪、ハロー効果は目立つ特徴の印象が、他の判断に広がる。",
+      "common": "全体の印象が個々の評価を変える",
+      "difference": "感情ヒューリスティックは、主に危険と利点の判断で論じられる"
+    },
+    {
+      "targetId": "availability-heuristic",
+      "type": "similar",
+      "note": "感情ヒューリスティックは感情、利用可能性ヒューリスティックは思い出しやすさを手がかりに判断する。",
+      "common": "複雑な判断を、簡単な手がかりで行う",
+      "difference": "使う手がかりが、感情か思い出しやすさかで異なる"
+    }
+  ],
+  "sources": ["finucane-2000"],
+  "lastReviewedAt": "2026-12-22"
+}

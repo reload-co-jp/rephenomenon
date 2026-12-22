@@ -1,0 +1,51 @@
+{
+  "id": "phantom-limb",
+  "slug": "phantom-limb",
+  "name": "幻肢",
+  "reading": "げんし",
+  "englishName": "Phantom limb",
+  "aliases": [],
+  "summary": "切断などで失った手や足が、まだあるように感じられる現象。",
+  "experience": "ないはずの指先が、かゆい。",
+  "categories": ["neuroscience", "cognition"],
+  "tags": ["perception", "medicine"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established",
+    "note": "現象は広く確認されているが、仕組みは一つに定まっていない。"
+  },
+  "profile": {
+    "subject": "手足を失った人の身体感覚",
+    "mechanism": "脳の中の体の地図が変わることなど"
+  },
+  "description": [
+    "失った手足が、はっきりとした存在として感じられます。痛みを伴う場合は「幻肢痛」と呼ばれます。"
+  ],
+  "research": [
+    "1998年の総説は、手足を切断した人のほとんどが幻肢を体験するとしています。手足からの信号がなくなった後、脳の表面にある体の地図が変化することが、霊長類や人で示されており、幻肢との関係が検討されました。[@ramachandran-hirstein-1998]"
+  ],
+  "misconceptions": [
+    "気のせいや、現実を受け入れられないために起こるものではありません。"
+  ],
+  "limitations": [
+    "この項目は現象の説明であり、治療の助言ではありません。痛みがある場合は、医療機関への相談が必要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "rubber-hand-illusion",
+      "type": "similar",
+      "note": "幻肢は失った手足がまだあると感じること、ラバーハンド錯覚は作り物の手を自分の手のように感じることを指す。",
+      "common": "自分の体の感覚を脳が作り出していることを示す",
+      "difference": "幻肢は体の一部を失った後に生じ、ラバーハンド錯覚は実験で一時的に生じる"
+    },
+    {
+      "targetId": "phantom-vibration",
+      "type": "similar",
+      "note": "幻肢は失った手足、ファントム・バイブレーションは鳴っていない携帯電話の振動を感じる。",
+      "common": "実際にはないものの感覚が生じる",
+      "difference": "幻肢は、体を失ったことに伴う神経の変化が関わる"
+    }
+  ],
+  "sources": ["ramachandran-hirstein-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

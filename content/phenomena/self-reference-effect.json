@@ -1,0 +1,47 @@
+{
+  "id": "self-reference-effect",
+  "slug": "self-reference-effect",
+  "name": "自己参照効果",
+  "reading": "じこさんしょうこうか",
+  "englishName": "Self-reference effect",
+  "aliases": [
+    {
+      "name": "自己関連づけ効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分に関連づけて考えた情報は、他の方法で考えた情報よりも、よく覚えられる現象。",
+  "experience": "自分の体験に当てはめた話だけ、よく覚えている。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning", "self-perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "自分に関連づけた情報",
+    "mechanism": "自分についての豊富な知識が、情報の整理と結びつけを助ける"
+  },
+  "description": [
+    "「この言葉は自分に当てはまるか」と考えるだけでも、言葉の意味を考えるだけの場合より、記憶に残りやすくなります。"
+  ],
+  "examples": ["歴史の出来事を、自分ならどうするかと考えて覚える。"],
+  "research": [
+    "1997年のメタ分析は、自分に関連づける覚え方が、意味を考える覚え方や、他人に関連づける覚え方より優れた記憶につながることを確かめました。自分についての知識は、よく発達し頻繁に使われるため、情報の整理と結びつけを助けるとされます。[@symons-johnson-1997]"
+  ],
+  "relations": [
+    {
+      "targetId": "cocktail-party-effect",
+      "type": "related",
+      "note": "どちらも、自分に関わる情報が処理されやすいことに関わる。自己参照効果は記憶、カクテルパーティー効果は聞き取りを扱う。"
+    },
+    {
+      "targetId": "generation-effect",
+      "type": "related",
+      "note": "どちらも、学ぶときの頭の使い方によって記憶が良くなることを示す。"
+    }
+  ],
+  "sources": ["symons-johnson-1997"],
+  "lastReviewedAt": "2026-12-22"
+}

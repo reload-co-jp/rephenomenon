@@ -1,0 +1,54 @@
+{
+  "id": "disposition-effect",
+  "slug": "disposition-effect",
+  "name": "ディスポジション効果",
+  "reading": "でぃすぽじしょんこうか",
+  "englishName": "Disposition effect",
+  "aliases": [
+    {
+      "name": "気質効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "値上がりした投資は早く売り、値下がりした投資は長く持ち続ける傾向。",
+  "experience": "上がった株はすぐ売ったのに、下がった株は手放せない。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "投資で含み益や含み損のある資産",
+    "mechanism": "損失を確定させることへの抵抗など"
+  },
+  "description": [
+    "利益は早めに確定し、損失は戻るのを期待して先送りする、という売買の偏りです。"
+  ],
+  "examples": [
+    "「買った値段まで戻ったら売ろう」と、値下がりした株を持ち続ける。"
+  ],
+  "research": [
+    "1998年の研究では、証券会社の1万口座の取引記録が調べられました。投資家は値下がりした株より値上がりした株を売る傾向が強く、資産配分の調整や取引費用、その後の成績では説明できませんでした。課税される投資では、税引き後の利益を下げる行動でした。税金対策の売却は、12月に目立ちました。[@odean-1998]"
+  ],
+  "misconceptions": [
+    "値下がりした株は必ずすぐ売るべきだ、という教えではありません。買った値段にとらわれて判断が偏ることを指します。"
+  ],
+  "relations": [
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "損失回避は、ディスポジション効果の説明としてよく挙げられる。"
+    },
+    {
+      "targetId": "sunk-cost-effect",
+      "type": "similar",
+      "note": "ディスポジション効果は値下がりした投資、サンクコスト効果は戻らない費用をかけた物事をやめられなくなる。",
+      "common": "過去の支出にこだわり、手放しにくくなる",
+      "difference": "ディスポジション効果には、値上がりしたものを早く売る傾向も含まれる"
+    }
+  ],
+  "sources": ["odean-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

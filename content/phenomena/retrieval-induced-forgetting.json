@@ -1,0 +1,47 @@
+{
+  "id": "retrieval-induced-forgetting",
+  "slug": "retrieval-induced-forgetting",
+  "name": "検索誘導性忘却",
+  "reading": "けんさくゆうどうせいぼうきゃく",
+  "englishName": "Retrieval-induced forgetting",
+  "aliases": [],
+  "summary": "ある事柄を思い出すことで、関連する別の事柄が思い出しにくくなる現象。",
+  "experience": "いつもの店ばかり思い浮かび、他の店の名前が出てこない。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "現象は多くの研究で示されているが、抑制によるものかどうかには議論がある。"
+  },
+  "profile": {
+    "subject": "同じ種類に属する複数の記憶",
+    "mechanism": "競合する記憶が抑えられるという説など"
+  },
+  "description": [
+    "思い出すことは、その記憶を強めるだけではありません。同時に思い出さなかった関連する記憶を、弱めることがあります。"
+  ],
+  "examples": [
+    "試験の一部だけを繰り返し練習し、練習しなかった関連項目を忘れる。"
+  ],
+  "research": [
+    "1994年の実験では、果物などの分類ごとに単語を覚え、一部だけを思い出す練習をしました。すると、同じ分類の練習しなかった単語が、後で思い出しにくくなりました。[@anderson-1994]",
+    "2014年のメタ分析は、競合する記憶が抑えられるという説をおおむね支持しましたが、合わない結果もあるとしています。[@murayama-2014]"
+  ],
+  "relations": [
+    {
+      "targetId": "testing-effect",
+      "type": "contrast",
+      "note": "検索誘導性忘却は思い出さなかった関連項目が弱まること、テスト効果は思い出した項目が強まることを指す。",
+      "common": "思い出すこと自体が、後の記憶を変える",
+      "difference": "影響を受けるのが、関連する別の項目か、思い出した項目かで異なる"
+    },
+    {
+      "targetId": "tip-of-the-tongue",
+      "type": "related",
+      "note": "どちらも、記憶を引き出す過程での妨げに関わる。"
+    }
+  ],
+  "sources": ["anderson-1994", "murayama-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

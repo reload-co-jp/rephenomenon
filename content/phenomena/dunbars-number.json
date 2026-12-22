@@ -1,0 +1,49 @@
+{
+  "id": "dunbars-number",
+  "slug": "dunbars-number",
+  "name": "ダンバー数",
+  "reading": "だんばーすう",
+  "englishName": "Dunbar's number",
+  "aliases": [],
+  "summary": "人が安定した関係を保てる相手は約150人までだとする仮説上の数。",
+  "experience": "友達リストは500人でも、付き合いがあるのは一部だけ。",
+  "categories": ["sociology", "biology", "psychology"],
+  "tags": ["social-influence", "evolution", "data"],
+  "classification": ["academic-concept", "hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "脳の大きさから人の集団の大きさを一つの数で示すことには、統計的な批判がある。"
+  },
+  "profile": {
+    "subject": "人が保てる社会的な関係の数",
+    "mechanism": "脳の新皮質の大きさが、集団の大きさを限るという仮説"
+  },
+  "description": [
+    "霊長類の脳の新皮質の大きさと群れの大きさの関係を、人に当てはめて推定した数です。組織や交流サイトの設計の話題でよく引用されます。"
+  ],
+  "history": [
+    "人類学者・心理学者のロビン・ダンバーの1990年代の研究に由来します。"
+  ],
+  "research": [
+    "2021年の研究は、異なるデータと統計の方法で計算し直しました。平均の推定値は、方法によって69〜109人、または16〜42人となりました。95%の信頼できる範囲は、4〜520人、2〜336人と非常に広く、一つの数に決めることはできないと結論づけています。[@lindenfors-2021]"
+  ],
+  "misconceptions": [
+    "150人を超えると、集団が必ず崩れるという法則ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "strength-of-weak-ties",
+      "type": "contrast",
+      "note": "ダンバー数は保てる関係の数、弱い紐帯の強みは親しくない知人が持つ価値に注目する。",
+      "common": "人のつながりの広さを扱う",
+      "difference": "ダンバー数は上限、弱い紐帯の強みはつながりの役割を論じる"
+    },
+    {
+      "targetId": "small-world-phenomenon",
+      "type": "related",
+      "note": "どちらも、一人が持つつながりの数と、社会全体のつながりに関わる。"
+    }
+  ],
+  "sources": ["lindenfors-2021"],
+  "lastReviewedAt": "2026-12-22"
+}
