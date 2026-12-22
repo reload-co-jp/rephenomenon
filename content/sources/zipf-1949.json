@@ -1,8 +1,10 @@
 {
   "id": "zipf-1949",
   "type": "book",
-  "title": "Human Behavior and the Principle of Least Effort",
+  "title": "Human Behavior and the Principle of Least Effort: An Introduction to Human Ecology",
   "authors": ["George Kingsley Zipf"],
-  "publication": "Addison-Wesley",
-  "publishedAt": "1949"
+  "publication": "Addison-Wesley Press",
+  "publishedAt": "1949",
+  "url": "https://openlibrary.org/works/OL7424370W",
+  "accessedAt": "2026-12-22"
 }
