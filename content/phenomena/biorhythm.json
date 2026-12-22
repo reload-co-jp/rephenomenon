@@ -1,0 +1,46 @@
+{
+  "id": "biorhythm",
+  "slug": "biorhythm",
+  "name": "バイオリズム",
+  "reading": "ばいおりずむ",
+  "englishName": "Biorhythm theory",
+  "aliases": [],
+  "summary": "生まれた日から続く3つの周期が、体調や感情、知性を左右するとされる説。研究では否定されている。",
+  "experience": "「今日は要注意日」と出て、何となく慎重になる。",
+  "categories": ["biology", "psychology"],
+  "tags": ["doubtful", "judgment"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "134の研究を調べた総説で、理論は成り立たないと結論づけられた。"
+  },
+  "profile": {
+    "subject": "誕生日から計算する23日、28日、33日の周期",
+    "mechanism": "一生変わらない周期があるという主張に、根拠はない"
+  },
+  "description": [
+    "身体は23日、感情は28日、知性は33日の周期で波打つとされます。1960年代の終わりから広まり、手帳や占いで使われました。"
+  ],
+  "research": [
+    "1998年の総説は、134の研究を調べました。支持するとした35の研究には、方法や統計の誤りが見つかりました。残りの99の研究では、支持する結果がありませんでした。[@hines-1998]"
+  ],
+  "misconceptions": [
+    "約24時間の体内時計など、生物の体に実際にあるリズムとは、別のものです。"
+  ],
+  "relations": [
+    {
+      "targetId": "social-jetlag",
+      "type": "contrast",
+      "note": "バイオリズムは誕生日から計算する根拠のない周期、社会的時差ぼけは体内時計と生活時間のずれを指す。",
+      "common": "体のリズムと調子の関係を扱う",
+      "difference": "社会的時差ぼけは、実際に研究されている体内時計に基づく"
+    },
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "「好調」「注意」といった曖昧な説明は、どの日にも当てはまるように感じられる。"
+    }
+  ],
+  "sources": ["hines-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

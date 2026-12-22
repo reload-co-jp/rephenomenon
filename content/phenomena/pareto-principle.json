@@ -1,0 +1,68 @@
+{
+  "id": "pareto-principle",
+  "slug": "pareto-principle",
+  "name": "パレートの法則",
+  "reading": "ぱれーとのほうそく",
+  "englishName": "Pareto principle",
+  "aliases": [
+    {
+      "name": "80対20の法則",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "80:20の法則",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ばらつきの法則",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "80/20 rule",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "結果の大部分が、全体の一部の要因から生じるという経験則。「8割の結果は2割の原因から」と表される。",
+  "experience": "服はたくさんあるのに、着るのはいつも同じ数着。",
+  "categories": ["economics", "mathematics-statistics"],
+  "tags": ["statistics", "data", "work", "self-help"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "supported",
+    "note": "偏った分布は広く見られるが、「80対20」という数字は目安で、常に成り立つ法則ではない。"
+  },
+  "profile": {
+    "subject": "売上、資産、仕事の成果などの偏り",
+    "mechanism": "一部に大きく集中する分布になっている"
+  },
+  "description": [
+    "売上の8割は2割の商品から、というように使われます。大事なのは数字そのものより、「すべてが均等に効いているわけではない」という見方です。"
+  ],
+  "examples": [
+    "問い合わせの大半が、いくつかの同じ質問に集まる。",
+    "スマートフォンに多くのアプリを入れても、使うのは一部だけ。"
+  ],
+  "history": [
+    "名前は、所得や富の偏りを研究したイタリアの経済学者ヴィルフレド・パレートにちなみます。"
+  ],
+  "research": [
+    "都市の人口、地震の規模、個人の資産など、多くの量が、一部の非常に大きな値を含む「べき分布」に従うように見えることが知られています。この分布はパレート分布とも呼ばれます。[@newman-2005]"
+  ],
+  "misconceptions": [
+    "80と20を足すと100になるのは偶然です。原因の割合と結果の割合は別のもので、90対10になることも、70対40になることもあります。",
+    "残りの8割が不要だという意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "zipfs-law",
+      "type": "related",
+      "note": "どちらも一部に大きく偏る分布を扱う。ジップの法則は順位と出現回数、パレートの法則は原因と結果の割合に注目する。"
+    }
+  ],
+  "sources": ["newman-2005"],
+  "lastReviewedAt": "2026-12-22"
+}

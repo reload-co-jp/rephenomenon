@@ -1,0 +1,46 @@
+{
+  "id": "electromagnetic-hypersensitivity",
+  "slug": "electromagnetic-hypersensitivity",
+  "name": "電磁波過敏症",
+  "reading": "でんじはかびんしょう",
+  "englishName": "Electromagnetic hypersensitivity",
+  "aliases": [
+    {
+      "name": "電磁過敏症",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "電気製品などの電磁波で体調が悪くなるとされる状態。症状は実在するが、電磁波が原因とは確かめられていない。",
+  "experience": "基地局ができてから、頭痛が続いている気がする。",
+  "categories": ["psychology", "biology"],
+  "tags": ["doubtful", "medicine", "expectation"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "症状に苦しむ人がいることは確かだが、電磁波が原因だという証拠は、実験では得られていない。"
+  },
+  "profile": {
+    "subject": "電磁波を原因と感じる体の不調",
+    "mechanism": "悪い影響があるという予想が、症状を生むノセボ効果など"
+  },
+  "description": [
+    "頭痛、疲れ、皮膚の不快感などが訴えられます。つらさが本物であることと、原因が電磁波であることは、分けて考える必要があります。"
+  ],
+  "research": [
+    "2009年に発表された総説は、電磁波が出ているかどうかを参加者に知らせない46の実験、合わせて1175人の結果をまとめました。電磁波が症状を起こすという確かな証拠は見つかりませんでした。一方、急な症状にノセボ効果が関わることを支持する結果がありました。[@rubin-2010]"
+  ],
+  "misconceptions": ["「気のせい」や、うそだという意味ではありません。"],
+  "limitations": [
+    "この項目は診断や治療の助言ではありません。不調が続く場合は、別の病気が隠れていることもあるため、医療機関に相談してください。"
+  ],
+  "relations": [
+    {
+      "targetId": "nocebo-effect",
+      "type": "related",
+      "note": "有害だという予想が症状を引き起こすノセボ効果が、急な症状の説明として支持されている。"
+    }
+  ],
+  "sources": ["rubin-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

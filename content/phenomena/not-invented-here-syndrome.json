@@ -1,0 +1,54 @@
+{
+  "id": "not-invented-here-syndrome",
+  "slug": "not-invented-here-syndrome",
+  "name": "NIH症候群",
+  "reading": "えぬあいえいちしょうこうぐん",
+  "englishName": "Not-invented-here syndrome",
+  "aliases": [
+    {
+      "name": "自前主義",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "外部で生まれた知識や技術を、役に立つものでも、外部のものだという理由で低く評価する傾向。",
+  "experience": "他社の優れた部品があるのに、一から作り直す。",
+  "categories": ["psychology", "sociology", "economics"],
+  "tags": ["work", "judgment", "decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "組織の外から来た知識や技術",
+    "mechanism": "外部のものへの否定的な態度"
+  },
+  "description": [
+    "「ここで発明されたものではない」という英語の頭文字から名づけられました。"
+  ],
+  "examples": ["他の部署の作った仕組みを使わず、同じものを自分たちで作る。"],
+  "research": [
+    "2015年の総説は、この傾向を、外部から来た知識への否定的な態度と整理しました。組織に役立つ場合でも、知識が拒まれる可能性を論じています。よく引用される概念でありながら、原因や行動への影響は十分に分かっていなかったと指摘しています。[@antons-piller-2015]"
+  ],
+  "misconceptions": [
+    "自分たちで作ることが、いつも悪い判断だという意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "ikea-effect",
+      "type": "similar",
+      "note": "NIH症候群は外部のものを低く、イケア効果は自分が作ったものを高く評価する。",
+      "common": "自分たちで作ったかどうかが、評価を変える",
+      "difference": "NIH症候群は、主に組織での知識や技術の受け入れを扱う"
+    },
+    {
+      "targetId": "in-group-favoritism",
+      "type": "similar",
+      "note": "NIH症候群は知識や技術、内集団びいきは人への評価や扱いが、内か外かで変わる。",
+      "common": "内側のものを外側のものより好む",
+      "difference": "NIH症候群は、知識や技術の出どころに注目する"
+    }
+  ],
+  "sources": ["antons-piller-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

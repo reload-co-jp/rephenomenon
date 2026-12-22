@@ -1,0 +1,47 @@
+{
+  "id": "thanatosis",
+  "slug": "thanatosis",
+  "name": "擬死",
+  "reading": "ぎし",
+  "englishName": "Thanatosis",
+  "aliases": [
+    {
+      "name": "死んだふり",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "動物が、捕食者に襲われたときなどに、動かなくなる行動。",
+  "experience": "つついた虫が、ころりと転がって動かなくなる。",
+  "categories": ["biology", "behavior"],
+  "tags": ["evolution", "nature-observation"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "捕食者に捕まった獲物など",
+    "mechanism": "動かないことで、さらに攻撃されるのを防ぐ"
+  },
+  "description": [
+    "多くは、捕食者に触れられた後など、襲われる過程の終わりの方で見られます。"
+  ],
+  "examples": ["テントウムシを触ると、脚を縮めて落ちる。"],
+  "research": [
+    "2018年の総説は、捕食者がそれ以上攻撃するのを防ぎ、獲物を押さえ込む必要を感じにくくさせる働きがあると考えられるとしています。さまざまな動物で見られますが、どの動物に広がっているかは、まだ十分に分かっていません。[@humphreys-ruxton-2018]"
+  ],
+  "misconceptions": [
+    "「死んだふり」と呼ばれますが、動物が死をまねようと考えているとは限りません。同じ総説は、「持続性不動」という呼び方の方が適切だとしています。"
+  ],
+  "relations": [
+    {
+      "targetId": "batesian-mimicry",
+      "type": "similar",
+      "note": "擬死は動かないこと、ベイツ型擬態は有毒な生き物に似た見た目によって、捕食を避ける。",
+      "common": "捕食者の行動を変えて身を守る",
+      "difference": "擬死は襲われた後の行動、ベイツ型擬態は襲われる前から働く見た目の特徴"
+    }
+  ],
+  "sources": ["humphreys-ruxton-2018"],
+  "lastReviewedAt": "2026-12-22"
+}

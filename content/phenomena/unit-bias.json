@@ -1,0 +1,43 @@
+{
+  "id": "unit-bias",
+  "slug": "unit-bias",
+  "name": "ユニットバイアス",
+  "reading": "ゆにっとばいあす",
+  "englishName": "Unit bias",
+  "aliases": [],
+  "summary": "一つの単位を、ちょうどよい量だと感じる傾向。",
+  "experience": "袋が大きくても小さくても、一袋食べ終えたら満足。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["judgment", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "一皿、一袋、一個などの単位",
+    "mechanism": "一つ分を適切な量とみなす"
+  },
+  "description": [
+    "量そのものではなく、「一つ」という区切りを目安に、食べる量や使う量を決める傾向です。"
+  ],
+  "examples": ["大きな皿に盛られると、その一皿分を食べきる。"],
+  "research": [
+    "2006年の研究では、菓子を自由に取れるようにしました。一つの単位が大きいと、取る重さが大幅に増えました。大きなスプーンを添えた場合も、小さなスプーンの場合より多く消費されました。著者らは、小分けの容器が食べる量を抑える理由を説明できるとしています。[@geier-2006]"
+  ],
+  "relations": [
+    {
+      "targetId": "anchoring",
+      "type": "similar",
+      "note": "ユニットバイアスは一つ分の量、アンカリングは先に示された数値が判断の目安になる。",
+      "common": "与えられた目安に量の判断が引き寄せられる",
+      "difference": "ユニットバイアスは、数値ではなく「一つ」という区切りが基準になる"
+    },
+    {
+      "targetId": "default-effect",
+      "type": "related",
+      "note": "どちらも、提供する側の決めた形が、選ぶ人の行動を変える。"
+    }
+  ],
+  "sources": ["geier-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

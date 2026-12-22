@@ -1,0 +1,61 @@
+{
+  "id": "peter-principle",
+  "slug": "peter-principle",
+  "name": "ピーターの法則",
+  "reading": "ぴーたーのほうそく",
+  "englishName": "Peter principle",
+  "aliases": [
+    {
+      "name": "ピーターの原理",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "人は、能力を発揮できなくなる地位まで昇進し、そこにとどまりやすいという法則。",
+  "experience": "名選手だった監督が、教えるのは苦手だった。",
+  "categories": ["economics", "sociology"],
+  "tags": ["work", "judgment"],
+  "classification": ["academic-concept", "popular-term"],
+  "confidence": {
+    "level": "supported",
+    "note": "風刺として生まれたが、一部の職種では、一致する実証結果が得られている。"
+  },
+  "profile": {
+    "subject": "今の仕事の成績で決まる昇進",
+    "mechanism": "昇進先で必要な力が、今の仕事で必要な力と異なる"
+  },
+  "description": [
+    "優秀な営業担当者を管理職にすると、営業の力は使われず、人を育てる力が求められます。成績が良い間は昇進し、良くなくなった地位で止まる。これが繰り返されると、多くの地位が、その仕事に向かない人で埋まることになります。"
+  ],
+  "examples": ["技術力で選ばれた課長が、面談や調整に苦労している。"],
+  "history": [
+    "1969年、ローレンス・J・ピーターとレイモンド・ハルが、同名の本の中で、ユーモアを交えて提唱しました。"
+  ],
+  "research": [
+    "131社の営業職の記録を調べた2019年の研究では、企業が管理職に向くことを示す他の特徴より、現在の営業成績を優先して昇進させているという、法則に合う結果が得られました。[@benson-2019]"
+  ],
+  "misconceptions": [
+    "すべての管理職が無能だという意味ではありません。昇進の決め方の問題を指しています。"
+  ],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "今の仕事での優秀さから、管理職としての力まで高く見積もることには、ハロー効果が関わりうる。"
+    },
+    {
+      "targetId": "goodharts-law",
+      "type": "related",
+      "note": "どちらも、一つの成績を基準にした評価が、本来の目的とずれることを示す。"
+    },
+    {
+      "targetId": "dunning-kruger-effect",
+      "type": "confused-with",
+      "note": "ピーターの法則は組織の昇進の仕組み、ダニング＝クルーガー効果は個人の自己評価のずれについての主張である。",
+      "common": "能力と地位や自信が、一致しないことに関わる",
+      "difference": "ピーターの法則は昇進の決め方、ダニング＝クルーガー効果は能力の自己評価を扱う"
+    }
+  ],
+  "sources": ["benson-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

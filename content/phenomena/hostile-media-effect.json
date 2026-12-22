@@ -1,0 +1,57 @@
+{
+  "id": "hostile-media-effect",
+  "slug": "hostile-media-effect",
+  "name": "敵対的メディア認知",
+  "reading": "てきたいてきめでぃあにんち",
+  "englishName": "Hostile media effect",
+  "aliases": [
+    {
+      "name": "敵対的メディア効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Hostile media phenomenon",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "対立する立場の人が同じ報道を見て、どちらも自分たちに不利な内容だと感じる現象。",
+  "experience": "同じニュースに、両方の陣営が「偏向だ」と怒る。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["communication", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "対立する問題についての報道",
+    "mechanism": "何が公平かの基準と、内容の受け取り方が立場で異なる"
+  },
+  "description": [
+    "報道への不満は、内容の偏りだけでなく、見る側の立場からも生まれることを示します。"
+  ],
+  "examples": ["試合の実況が、どちらのファンにも相手びいきに聞こえる。"],
+  "research": [
+    "1985年の研究では、中東の事件を伝える同じテレビ報道を、イスラエル支持者とアラブ支持者に見せました。どちらも、報道は自分たちに不利に偏っていると評価しました。事件についての知識が多い人ほど、偏りを強く感じていました。[@vallone-1985]"
+  ],
+  "misconceptions": [
+    "報道に偏りが存在しないという意味ではありません。両方から批判されることは、報道が公平である証拠にもなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "contrast",
+      "note": "敵対的メディア認知では情報が自分に不利だと感じられ、確証バイアスでは自分の考えに合う情報が重視される。",
+      "common": "もとの立場によって、同じ情報の受け取り方が変わる",
+      "difference": "敵対的メディア認知は、中立的な情報が敵対的に見えることを指す"
+    },
+    {
+      "targetId": "third-person-effect",
+      "type": "related",
+      "note": "どちらもメディアの受け取り方に関わる。報道が中立の人を不利な方向へ動かすという予想は、両者に共通する。"
+    }
+  ],
+  "sources": ["vallone-1985"],
+  "lastReviewedAt": "2026-12-22"
+}

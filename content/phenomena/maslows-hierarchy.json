@@ -1,0 +1,63 @@
+{
+  "id": "maslows-hierarchy",
+  "slug": "maslows-hierarchy",
+  "name": "マズローの欲求段階説",
+  "reading": "まずろーのよっきゅうだんかいせつ",
+  "englishName": "Maslow's hierarchy of needs",
+  "aliases": [
+    {
+      "name": "欲求5段階説",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "自己実現理論",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "人の欲求は段階を成し、下から順に求めるとされる説。順番どおりに進むという裏づけは乏しい。",
+  "experience": "研修の資料に、必ずあの三角形が出てくる。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "doubtful", "work"],
+  "classification": ["hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "欲求の分類は影響力があるが、下から順に満たすという段階への裏づけは乏しい。"
+  },
+  "profile": {
+    "subject": "人の欲求と動機づけ",
+    "mechanism": "下の欲求が満たされると、上の欲求が現れるという説"
+  },
+  "description": [
+    "生理的欲求、安全、所属と愛、承認、自己実現の順に並べて説明されます。働く意欲や、商品の売り方の説明でも使われます。"
+  ],
+  "history": [
+    "心理学者アブラハム・マズローが1943年に発表しました。有名なピラミッド型の図は、マズロー自身が作ったものではないとされます。[@bridgman-2019]"
+  ],
+  "research": [
+    "2011年の、123か国の人々を対象とした研究では、欲求が満たされることは、世界の各地域で幸福感と関連していました。ただし、ある欲求が満たされることと幸福感の関連は、他の欲求が満たされているかどうかとは、ほぼ独立していました。[@tay-diener-2011]",
+    "2019年の論文も、この説は実証研究でほとんど支持されていないのに、人気が続いていると指摘しています。[@bridgman-2019]"
+  ],
+  "misconceptions": [
+    "下の段階が完全に満たされないと、上の欲求を持てないという意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "learning-pyramid",
+      "type": "similar",
+      "note": "マズローの欲求段階説は欲求、ラーニングピラミッドは学習方法について、三角形の図で広まっている。",
+      "common": "分かりやすい図で知られるが、図の通りの順序は裏づけられていない",
+      "difference": "マズローの欲求段階説は、もとになる学説がある"
+    },
+    {
+      "targetId": "yerkes-dodson-law",
+      "type": "similar",
+      "note": "マズローの欲求段階説は欲求、ヤーキーズ・ドットソンの法則は緊張について、元の発表とは異なる図や説明で広まった。",
+      "common": "心理学の古い研究が、研修などで単純な形で使われる",
+      "difference": "マズローの欲求段階説は、動機づけの分類についての説である"
+    }
+  ],
+  "sources": ["bridgman-2019", "tay-diener-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

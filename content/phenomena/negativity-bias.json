@@ -1,0 +1,56 @@
+{
+  "id": "negativity-bias",
+  "slug": "negativity-bias",
+  "name": "ネガティビティ・バイアス",
+  "reading": "ねがてぃびてぃばいあす",
+  "englishName": "Negativity bias",
+  "aliases": [
+    {
+      "name": "ネガティブ・バイアス",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "否定性バイアス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "良い出来事や情報より、悪い出来事や情報の方が、強い影響を与えやすい傾向。",
+  "experience": "10件の褒め言葉より、1件の批判が頭から離れない。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "attention", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "良い情報と悪い情報の受け取り方",
+    "mechanism": "危険を見逃さないことが生存に役立った、という説がある"
+  },
+  "description": [
+    "同じくらいの大きさでも、悪いことの方が目につき、長く心に残ります。人の印象、ニュース、人間関係など、幅広い場面で論じられています。"
+  ],
+  "examples": [
+    "楽しかった旅行なのに、最後の口げんかばかり思い出す。",
+    "評価の高い店でも、低評価の口コミを先に読む。"
+  ],
+  "research": [
+    "2001年のレビューは、日常の出来事、人間関係、学習などで、悪いことの影響が良いことを上回るという例を幅広く集めました。[@baumeister-2001]",
+    "同じ年の別の論文は、良いものと悪いものが混ざると全体が悪い方へ引かれることなどを挙げ、生まれつきの傾向と経験の両方に基づくと論じました。[@rozin-royzman-2001]"
+  ],
+  "misconceptions": [
+    "人が悲観的だという意味ではありません。将来の見通しでは、楽観に傾くこともあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "loss-aversion",
+      "type": "similar",
+      "note": "ネガティビティ・バイアスは悪い情報全般、損失回避は得と損の選択に注目する。",
+      "common": "悪い方が、良い方より強く影響する",
+      "difference": "ネガティビティ・バイアスは印象や記憶など広い範囲、損失回避は損得の評価を扱う"
+    }
+  ],
+  "sources": ["baumeister-2001", "rozin-royzman-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

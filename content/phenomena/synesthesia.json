@@ -1,0 +1,55 @@
+{
+  "id": "synesthesia",
+  "slug": "synesthesia",
+  "name": "共感覚",
+  "reading": "きょうかんかく",
+  "englishName": "Synesthesia",
+  "aliases": [
+    {
+      "name": "シナスタジア",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Synaesthesia",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "文字に色を感じるなど、ある刺激から、別の種類の感覚も自然に生じる現象。一部の人に見られる。",
+  "experience": "友人は「月曜日は赤、火曜日は青」だと言う。",
+  "categories": ["neuroscience", "cognition"],
+  "tags": ["perception", "vision", "light-and-sound"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "文字、数字、曜日、音などの刺激",
+    "mechanism": "本人が意図しなくても、決まった感覚が伴う"
+  },
+  "description": [
+    "「Aは赤」「ドの音は黄色」のように、普通は結びつかない感覚が一緒に現れます。組み合わせは人によって違い、本人の中では長い間変わりにくいことが特徴です。"
+  ],
+  "examples": [
+    "数字を見ると、それぞれに決まった色が浮かぶ。",
+    "曜日の並びに、いつも同じ色を感じる。"
+  ],
+  "research": [
+    "2006年の研究は、本人の申し出に頼らず、客観的な検査で割合を調べました。以前の推定よりはるかに多く、最も多いのは曜日に色を感じる型でした。文字や数字に色を感じる型は約1%で、男女の差はほとんど見られませんでした。[@simner-2006]"
+  ],
+  "misconceptions": [
+    "病気や、想像力が豊かなだけの比喩ではありません。「明るい音」のような表現が分かることとも区別されます。"
+  ],
+  "relations": [
+    {
+      "targetId": "bouba-kiki-effect",
+      "type": "contrast",
+      "note": "共感覚は一部の人に自然に生じる決まった感覚、ブーバ／キキ効果は多くの人に見られる音と形の結びつけの傾向である。",
+      "common": "異なる感覚が結びつく",
+      "difference": "共感覚では実際に別の感覚が生じ、ブーバ／キキ効果では合う組み合わせを選ぶ"
+    }
+  ],
+  "sources": ["simner-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

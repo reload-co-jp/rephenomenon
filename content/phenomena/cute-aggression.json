@@ -1,0 +1,37 @@
+{
+  "id": "cute-aggression",
+  "slug": "cute-aggression",
+  "name": "キュートアグレッション",
+  "reading": "きゅーとあぐれっしょん",
+  "englishName": "Cute aggression",
+  "aliases": [],
+  "summary": "かわいいものを見たときに、つねりたい、ぎゅっとしたいといった攻撃的な表現が出る現象。",
+  "experience": "赤ちゃんの頬を「食べちゃいたい」と思う。",
+  "categories": ["psychology", "neuroscience"],
+  "tags": ["everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "赤ちゃんや小動物などのかわいいもの",
+    "mechanism": "強すぎる感情を整えるという説"
+  },
+  "description": [
+    "傷つけたいという気持ちではなく、強い好意が、一見反対の表現になって表れるものです。"
+  ],
+  "examples": ["子犬を見て、歯を食いしばり、こぶしを握る。"],
+  "research": [
+    "2015年の研究は、うれし泣きのように、強い良い感情が、普段は悪い感情を表す形で表現されることを調べました。かわいいものへの反応でもこの現象が見られ、さまざまな場面で同じように反応する人がいました。こうした表現が感情を整える働きを持つという、初期の証拠も示しています。[@aragon-2015]"
+  ],
+  "misconceptions": ["実際に危害を加えたいという衝動とは異なります。"],
+  "relations": [
+    {
+      "targetId": "baby-schema",
+      "type": "related",
+      "note": "ベビースキーマは、かわいさを感じさせる特徴。キュートアグレッションは、かわいいと感じたときの反応の一つ。"
+    }
+  ],
+  "sources": ["aragon-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

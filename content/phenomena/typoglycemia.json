@@ -1,0 +1,63 @@
+{
+  "id": "typoglycemia",
+  "slug": "typoglycemia",
+  "name": "タイポグリセミア",
+  "reading": "たいぽぐりせみあ",
+  "englishName": "Typoglycemia",
+  "aliases": [
+    {
+      "name": "文字の入れ替え効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ケンブリッジ大学の文章",
+      "type": "popular-name",
+      "language": "ja"
+    }
+  ],
+  "summary": "単語の中の文字の順番が入れ替わっていても、文章がある程度読めてしまう現象。",
+  "experience": "「こんちには」と打ったのに、誰も気づかなかった。",
+  "categories": ["linguistics", "cognition"],
+  "tags": ["language", "internet"],
+  "classification": ["internet-origin", "empirical-effect"],
+  "confidence": {
+    "level": "supported",
+    "note": "ある程度読めることは確かだが、「順番は重要でない」という主張は誤り。"
+  },
+  "profile": {
+    "subject": "最初と最後以外の文字が入れ替わった単語",
+    "mechanism": "文脈や単語の形から、元の言葉を推測する"
+  },
+  "description": [
+    "「こんちには みさなん おんげき ですか」。間違っているのに、なんとなく読めます。「単語の最初と最後さえ合っていれば読める」という説明とともに、インターネットで広まりました。"
+  ],
+  "examples": ["何度も見直した資料の誤字に、印刷してから気づく。"],
+  "history": [
+    "広まった文章は「ケンブリッジ大学の研究による」としていましたが、そのような研究は行われていませんでした。[@rayner-2006]"
+  ],
+  "research": [
+    "2006年の研究は、文字の入れ替えには読みやすいものと読みにくいものがあり、入れ替えがあれば、ほぼ必ず読む負担が増えることを示しました。[@rayner-2006]"
+  ],
+  "misconceptions": [
+    "「文字の順番は重要ではない」わけではありません。入れ替わる位置や、単語の長さ、文脈によって、読みにくさは変わります。"
+  ],
+  "relations": [
+    {
+      "targetId": "change-blindness",
+      "type": "similar",
+      "note": "タイポグリセミアは文字の並び、変化盲は場面の変化について、違いに気づかないことがある。",
+      "common": "目の前の違いを見落とす",
+      "difference": "タイポグリセミアは予想による補い、変化盲は変化への注意の不足が関わる"
+    },
+    {
+      "targetId": "semantic-satiation",
+      "type": "contrast",
+      "note": "タイポグリセミアでは崩れた文字からも意味が分かり、意味飽和では正しい文字でも意味が感じにくくなる。",
+      "common": "文字と意味の結びつきに関わる",
+      "difference": "タイポグリセミアは意味を補い、意味飽和は意味が薄れる"
+    }
+  ],
+  "sources": ["rayner-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mehrabian-rule",
+  "slug": "mehrabian-rule",
+  "name": "メラビアンの法則",
+  "reading": "めらびあんのほうそく",
+  "englishName": "Mehrabian's rule",
+  "aliases": [
+    {
+      "name": "7-38-55のルール",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "印象は言葉7%、声38%、見た目55%で決まるとされる話。元の研究の誤った拡大解釈である。",
+  "experience": "研修で「話の内容は7%しか伝わらない」と教わった。",
+  "categories": ["psychology", "linguistics"],
+  "tags": ["doubtful", "communication", "work", "self-help"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "元の研究は限られた条件での感情の伝達を調べたもので、「見た目が9割」という解釈は誤り。"
+  },
+  "profile": {
+    "subject": "感情や好意が伝わる手がかり",
+    "mechanism": "言葉、声、表情が食い違うときの受け取り方"
+  },
+  "description": [
+    "「人は見た目が9割」といった話の根拠として、研修や自己啓発でよく紹介されます。しかし、説明や講演の内容が7%しか伝わらない、という研究ではありません。"
+  ],
+  "history": [
+    "1967年の、アルバート・メラビアンとスーザン・フェリスらの研究がもとになっています。[@mehrabian-ferris-1967]"
+  ],
+  "research": [
+    "1997年の論文は、この研究の広まり方を批判しました。元の研究には重要な限界があり、一般の会話での言葉と、言葉以外の重要さを、正確な数字の式で表すことはできないとしています。[@lapakko-1997]"
+  ],
+  "misconceptions": ["表情や声が大切ではない、という意味ではありません。"],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "どちらも、見た目の印象が人の評価に影響することに関わる。"
+    },
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "related",
+      "note": "具体的な数字が繰り返し紹介されることで、正しいと感じられやすくなる。"
+    }
+  ],
+  "sources": ["mehrabian-ferris-1967", "lapakko-1997"],
+  "lastReviewedAt": "2026-12-22"
+}

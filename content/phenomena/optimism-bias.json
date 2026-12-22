@@ -1,0 +1,71 @@
+{
+  "id": "optimism-bias",
+  "slug": "optimism-bias",
+  "name": "楽観バイアス",
+  "reading": "らっかんばいあす",
+  "englishName": "Optimism bias",
+  "aliases": [
+    {
+      "name": "楽観性バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "非現実的楽観主義",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Unrealistic optimism",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "良いことは自分に起こりやすく、悪いことは起こりにくいと見積もる傾向。",
+  "experience": "注意喚起を読みながら、自分は大丈夫だと思っている。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["judgment", "expectation", "probability"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分の将来に起こる出来事",
+    "mechanism": "自分に有利な要因に注目し、他人も同じ条件だと気づきにくい"
+  },
+  "description": [
+    "病気や事故の確率を聞いても、「自分は平均より安全だ」と感じがちです。前向きに行動する助けになる一方、備えを怠る原因にもなります。"
+  ],
+  "examples": [
+    "保険の案内を見ても、自分には必要ないと思う。",
+    "新しい仕事は、これまでよりうまくいくと信じて始める。"
+  ],
+  "mechanism": [
+    "自分の可能性を高める要因ばかりを思い浮かべ、他の人にも同じような要因があることを見落とす、という説明があります。[@weinstein-1980]"
+  ],
+  "history": [
+    "1980年、ニール・ワインスタインは258人の大学生に、42の出来事が自分に起こる見込みを同級生と比べさせました。良い出来事は平均より起こりやすく、悪い出来事は起こりにくいと評価されました。[@weinstein-1980]"
+  ],
+  "misconceptions": [
+    "いつも明るい性格を指す言葉ではありません。悲観的だと思っている人にも、特定の出来事では現れることがあります。"
+  ],
+  "limitations": [
+    "実際に危険の低い人が「自分は平均より安全」と答えるのは誤りではありません。集団全体の偏りから、個人の誤りを決めることはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "planning-fallacy",
+      "type": "similar",
+      "note": "楽観バイアスは将来の出来事全般、計画錯誤は作業に必要な時間などの見積もりに注目する。",
+      "common": "自分の将来を好都合に見積もる",
+      "difference": "楽観バイアスは出来事の起こりやすさ、計画錯誤は作業の時間や費用を対象とする"
+    },
+    {
+      "targetId": "normalcy-bias",
+      "type": "related",
+      "note": "どちらも危険を小さく見積もることにつながる。楽観バイアスは他人と比べた自分の見込み、正常性バイアスは異常の兆しの受け止め方に関わる。"
+    }
+  ],
+  "sources": ["weinstein-1980"],
+  "lastReviewedAt": "2026-12-22"
+}

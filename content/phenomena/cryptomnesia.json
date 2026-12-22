@@ -1,0 +1,60 @@
+{
+  "id": "cryptomnesia",
+  "slug": "cryptomnesia",
+  "name": "クリプトムネジア",
+  "reading": "くりぷとむねじあ",
+  "englishName": "Cryptomnesia",
+  "aliases": [
+    {
+      "name": "隠れた記憶",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "潜在記憶による盗用",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "以前に見聞きしたことを忘れ、自分で思いついた新しい考えだと思い込む現象。",
+  "experience": "会心のアイデアを話したら、「それ、先週私が言った」。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "人から得た考えの出どころ",
+    "mechanism": "内容は覚えているのに、どこで得たかを忘れる"
+  },
+  "description": [
+    "思いついた旋律が、昔聴いた曲とそっくりだった。盗むつもりはなくても、記憶の「中身」と「出どころ」は別々に失われるため、こうしたことが起こります。"
+  ],
+  "examples": [
+    "会議で出した案が、前回の資料に載っていた。",
+    "自分で考えた冗談が、テレビで聞いたものだった。"
+  ],
+  "history": [
+    "1989年、アラン・ブラウンとダナ・マーフィーは、数人で順番に例を挙げさせた後、自分の答えだけを書き出させました。注意されていても、他の人の答えが混ざりました。直前に答えた人のものが混ざりやすい傾向もありました。[@brown-murphy-1989]"
+  ],
+  "misconceptions": [
+    "意図的な盗用の言い訳に使える言葉ではありません。無意識でも、著作権などの問題は別に判断されます。"
+  ],
+  "relations": [
+    {
+      "targetId": "deja-vu",
+      "type": "contrast",
+      "note": "クリプトムネジアは見聞きしたものを新しいと感じ、デジャビュは新しいものを見聞きしたと感じる。",
+      "common": "覚えがあるという感覚と、実際の経験が食い違う",
+      "difference": "クリプトムネジアは覚えがあるはずのものに気づかず、デジャビュは覚えがないはずのものに見覚えを感じる"
+    },
+    {
+      "targetId": "false-memory",
+      "type": "related",
+      "note": "どちらも記憶の出どころを取り違えることに関わる。"
+    }
+  ],
+  "sources": ["brown-murphy-1989"],
+  "lastReviewedAt": "2026-12-22"
+}

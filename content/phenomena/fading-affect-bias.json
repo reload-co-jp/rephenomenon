@@ -1,0 +1,46 @@
+{
+  "id": "fading-affect-bias",
+  "slug": "fading-affect-bias",
+  "name": "フェーディング・アフェクト・バイアス",
+  "reading": "ふぇーでぃんぐあふぇくとばいあす",
+  "englishName": "Fading affect bias",
+  "aliases": [],
+  "summary": "嫌な出来事に伴う感情は、楽しい出来事に伴う感情よりも、早く薄れていく傾向。",
+  "experience": "つらかった合宿も、今ではいい思い出。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["memory", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分の体験に伴う感情",
+    "mechanism": "嫌な感情の方が、時間とともに速く弱まる"
+  },
+  "description": [
+    "出来事そのものを忘れるのではなく、思い出したときの感情の強さが変わることを指します。"
+  ],
+  "examples": ["失敗した当時は落ち込んだのに、今は笑って話せる。"],
+  "research": [
+    "2003年の論文は、人が過去を良い方向に思い出しがちな理由として、日常の出来事の多くが初めから楽しいと受け取られることと、嫌な感情の方が早く薄れることの2つを挙げました。軽い抑うつがある人では、この偏りが弱まることも示しています。[@walker-2003]"
+  ],
+  "misconceptions": [
+    "つらい体験は放っておけば必ず楽になる、という意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "negativity-bias",
+      "type": "contrast",
+      "note": "フェーディング・アフェクト・バイアスは時間がたつと嫌な感情が早く薄れること、ネガティビティ・バイアスは悪い情報が強く影響することを指す。",
+      "common": "良い出来事と悪い出来事で、心への影響が異なる",
+      "difference": "研究者は、フェーディング・アフェクト・バイアスを「悪いものは良いものより強い」という主張の重要な例外としている"
+    },
+    {
+      "targetId": "peak-end-rule",
+      "type": "related",
+      "note": "どちらも、体験の感情が後からどう思い出されるかに関わる。"
+    }
+  ],
+  "sources": ["walker-2003"],
+  "lastReviewedAt": "2026-12-22"
+}

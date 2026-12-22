@@ -1,0 +1,47 @@
+{
+  "id": "subliminal-effect",
+  "slug": "subliminal-effect",
+  "name": "サブリミナル効果",
+  "reading": "さぶりみなるこうか",
+  "englishName": "Subliminal effect",
+  "aliases": [],
+  "summary": "気づかないほど短い刺激が、判断や行動に影響するとされる現象。人を自由に操れるという主張に裏づけはない。",
+  "experience": "一瞬の映像で買わされる、という話を信じていた。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["doubtful", "perception", "money"],
+  "classification": ["academic-concept", "popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "限られた条件での小さな影響は報告されているが、人を思い通りに操れるという話は、作り話の実験から広まった。"
+  },
+  "profile": {
+    "subject": "意識できない短い映像や音",
+    "mechanism": "先に受けた情報が、その後の処理に影響する"
+  },
+  "description": [
+    "意識できない刺激が心の働きに影響することと、広告で人を思い通りに動かせることは、別の主張です。有名なのは後者ですが、根拠が弱いのも後者です。"
+  ],
+  "history": [
+    "1957年、市場調査業のジェームズ・ヴィカリーが、映画館で「コーラを飲め」「ポップコーンを食べろ」と一瞬映し、売り上げを増やしたと発表しました。しかし再現できず、1962年に、実験は「宣伝のための仕掛け」だったと認めました。[@wikipedia-vicary]"
+  ],
+  "research": [
+    "2006年の2つの実験では、飲み物の商品名を気づかないほど短く見せると、その商品を選ぶ人が増えました。ただし、効果が見られたのは、のどが渇いていた人だけでした。[@karremans-2006]"
+  ],
+  "misconceptions": [
+    "欲しくないものまで買わせる力が示されたわけではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "priming-effect",
+      "type": "broader",
+      "note": "気づかないほど短い刺激による影響は、先に受けた情報が後の処理に影響するプライミング効果の一種として研究される。"
+    },
+    {
+      "targetId": "third-person-effect",
+      "type": "related",
+      "note": "どちらもメディアの影響に関わる。他人は広告に操られやすいという思い込みが、サブリミナル効果の話を広めやすくする可能性がある。"
+    }
+  ],
+  "sources": ["wikipedia-vicary", "karremans-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

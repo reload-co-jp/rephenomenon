@@ -1,0 +1,43 @@
+{
+  "id": "mozart-effect",
+  "slug": "mozart-effect",
+  "name": "モーツァルト効果",
+  "reading": "もーつぁるとこうか",
+  "englishName": "Mozart effect",
+  "aliases": [],
+  "summary": "モーツァルトの曲を聴くと、頭がよくなるとされた説。特別な効果は、その後の研究で否定的に見られている。",
+  "experience": "胎教によいと聞き、クラシックを流している。",
+  "categories": ["psychology", "neuroscience"],
+  "tags": ["learning", "light-and-sound", "replication-debate"],
+  "classification": ["debated", "popular-term"],
+  "confidence": {
+    "level": "contested",
+    "note": "モーツァルトの曲に特別な効果があるという主張は支持されていない。"
+  },
+  "profile": {
+    "subject": "音楽を聴いた後の課題の成績",
+    "mechanism": "気分や覚醒の高まりで説明できると考えられている"
+  },
+  "description": [
+    "「聴くだけで頭がよくなる」という話は世界中に広まりました。もとになったのは、大学生が曲を聴いた直後の、空間を扱う課題の成績を調べた短い論文です。知能全般が高まると示したものではありません。"
+  ],
+  "examples": ["知育のために、モーツァルトの曲集を買う。"],
+  "history": [
+    "1993年、フランシス・ラウシャーらが『ネイチャー』に、モーツァルトのソナタを聴いた後の空間課題の成績について報告しました。[@rauscher-1993]"
+  ],
+  "research": [
+    "約40の研究をまとめた2010年のメタ分析では、何も聴かない場合に比べた小さな差は、他の音楽でも同じくらい見られました。著者らは、モーツァルト特有の効果を示す証拠はほとんどないと結論づけています。[@pietschnig-2010]"
+  ],
+  "misconceptions": [
+    "乳幼児に聴かせると知能が上がるという主張は、元の研究からは導けません。"
+  ],
+  "relations": [
+    {
+      "targetId": "placebo-effect",
+      "type": "related",
+      "note": "効果があるという期待が結果に影響しうるため、比べ方を工夫しなければ、モーツァルト効果のような主張は確かめられない。"
+    }
+  ],
+  "sources": ["rauscher-1993", "pietschnig-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

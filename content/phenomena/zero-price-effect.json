@@ -1,0 +1,47 @@
+{
+  "id": "zero-price-effect",
+  "slug": "zero-price-effect",
+  "name": "ゼロ価格効果",
+  "reading": "ぜろかかくこうか",
+  "englishName": "Zero-price effect",
+  "aliases": [],
+  "summary": "価格が無料になると、値引き額の違い以上に、その商品が魅力的に感じられる現象。",
+  "experience": "いらないはずの無料の品を、つい持ち帰る。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "無料の商品と有料の商品の比較",
+    "mechanism": "無料であることが生む良い感情"
+  },
+  "description": [
+    "10円の差は同じでも、15円から5円になる場合と、10円から0円になる場合では、反応が大きく違うことがあります。"
+  ],
+  "examples": [
+    "送料無料にするため、必要のないものを買い足す。",
+    "無料の品をもらうため、長い列に並ぶ。"
+  ],
+  "research": [
+    "2007年の研究では、2つの商品の価格差を保ったまま、安い方を無料にしました。すると、安い方を選ぶ人が大幅に増え、高い方を選ぶ人は大幅に減りました。無料は費用を減らすだけでなく、利点を増やすかのように働きます。説明としては、感情の働きが最も有力とされました。[@shampanier-2007]"
+  ],
+  "misconceptions": [
+    "無料の品にも、時間や手間などの費用がかかることがあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "left-digit-effect",
+      "type": "related",
+      "note": "どちらも、わずかな価格の違いが金額以上の印象の差を生むことを示す。"
+    },
+    {
+      "targetId": "anchoring",
+      "type": "related",
+      "note": "どちらも価格の判断に関わる。ゼロ価格効果は無料という特別な価格、アンカリングは先に見た数字の影響を扱う。"
+    }
+  ],
+  "sources": ["shampanier-2007"],
+  "lastReviewedAt": "2026-12-22"
+}

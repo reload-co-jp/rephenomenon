@@ -1,0 +1,58 @@
+{
+  "id": "earworm",
+  "slug": "earworm",
+  "name": "イヤーワーム",
+  "reading": "いやーわーむ",
+  "englishName": "Earworm",
+  "aliases": [
+    {
+      "name": "ディラン効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Involuntary musical imagery",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "曲の一部が、意図せず頭の中で繰り返し流れ続ける現象。",
+  "experience": "スーパーの店内放送の歌が、寝る前まで回っている。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "light-and-sound", "everyday"],
+  "classification": ["empirical-effect", "popular-term"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "意図せず浮かぶ音楽",
+    "mechanism": "最近聴いたことや、記憶の連想が引き金になる"
+  },
+  "description": [
+    "ドイツ語の「耳の虫」という言葉に由来します。好きな曲とは限らず、たまたま耳にした短い部分が何度も再生されます。"
+  ],
+  "examples": [
+    "試験中に、CMソングが頭を離れない。",
+    "誰かの鼻歌がうつり、自分も一日中同じ曲が回る。"
+  ],
+  "research": [
+    "2017年、3,000人への調査で名前の挙がった曲を分析した研究では、ヒットした曲や、最近ヒットチャートに入った曲ほど多く挙げられました。ありふれた旋律の輪郭を持つ傾向も見られました。[@jakubowski-2017]"
+  ],
+  "misconceptions": [
+    "耳に異常があるわけではありません。実際に外から音が聞こえるように感じる幻聴とも異なります。"
+  ],
+  "relations": [
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "related",
+      "note": "どちらも繰り返し聴いた曲に関わる。イヤーワームは頭の中での繰り返し、単純接触効果は好ましさの変化を指す。"
+    },
+    {
+      "targetId": "zeigarnik-effect",
+      "type": "related",
+      "note": "途中で止まった曲ほど頭に残るという説明に、ツァイガルニク効果が引かれることがある。"
+    }
+  ],
+  "sources": ["jakubowski-2017"],
+  "lastReviewedAt": "2026-12-22"
+}

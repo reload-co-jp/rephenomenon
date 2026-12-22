@@ -1,0 +1,44 @@
+{
+  "id": "fresh-start-effect",
+  "slug": "fresh-start-effect",
+  "name": "フレッシュスタート効果",
+  "reading": "ふれっしゅすたーとこうか",
+  "englishName": "Fresh start effect",
+  "aliases": [],
+  "summary": "新年や週の初め、誕生日などの節目の直後に、目標へ取り組みやすくなる現象。",
+  "experience": "「月曜から始めよう」と思う。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["everyday", "work", "self-perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "時間の節目と目標への取り組み",
+    "mechanism": "節目が、過去の失敗と今の自分を区切る"
+  },
+  "description": [
+    "暦や人生の節目を境に、新しい期間が始まったと感じ、心機一転して目標に向かう現象です。"
+  ],
+  "examples": ["新年度に合わせて、新しい手帳で勉強の計画を立てる。"],
+  "research": [
+    "2014年の研究では、週、月、年、学期の初めや誕生日、祝日などの節目の後に、「ダイエット」の検索、運動施設の利用、目標を達成する約束の登録が増えていました。著者らは、節目が過去の不完全さを前の期間に置き、大きな視点で生活を考えさせるためだと提案しています。[@dai-2014]"
+  ],
+  "misconceptions": [
+    "始めやすくなることを示した研究で、長く続くことを保証するものではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "mental-accounting",
+      "type": "related",
+      "note": "節目が時間を新しい区切りに分けるという説明は、お金を費目に分ける心の会計の考え方を時間に当てはめたもの。"
+    },
+    {
+      "targetId": "present-bias",
+      "type": "related",
+      "note": "どちらも目標を先送りすることに関わる。フレッシュスタート効果は、取り組み始めるきっかけとなる。"
+    }
+  ],
+  "sources": ["dai-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

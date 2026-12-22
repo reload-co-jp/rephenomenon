@@ -1,0 +1,51 @@
+{
+  "id": "neuro-linguistic-programming",
+  "slug": "neuro-linguistic-programming",
+  "name": "NLP（神経言語プログラミング）",
+  "reading": "えぬえるぴー",
+  "englishName": "Neuro-linguistic programming",
+  "aliases": [
+    {
+      "name": "神経言語プログラミング",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "言葉やしぐさの使い方で、考え方や行動を変えられるとされる技法。科学的な裏づけは乏しい。",
+  "experience": "「右上を見たら、うそをついている」と講座で習った。",
+  "categories": ["psychology", "linguistics"],
+  "tags": ["self-help", "doubtful", "communication"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "人気はあるが、効果や主張を支える証拠は乏しい。"
+  },
+  "profile": {
+    "subject": "会話、自己変革、相手の心の読み取り",
+    "mechanism": "目の動きなどに、思考の型が表れるという主張"
+  },
+  "description": [
+    "1970年代の米国で始まり、営業、対人関係、自己啓発の講座で広まりました。名前に「神経」とありますが、神経科学の標準的な理論ではありません。"
+  ],
+  "research": [
+    "2012年の研究は、目の動きでうそを見分けられるという主張を調べました。うそをついた人の目の動きは、主張された型と合いませんでした。見分け方を教えても、うそを見抜く成績は上がりませんでした。[@wiseman-2012]",
+    "同じ年の総説は、健康についての効果を調べた10の実験研究をまとめ、改善を示す証拠はほとんどないとしました。ただし、効果がないと確かめられたのではなく、研究の量と質が不足しているためだとしています。[@sturt-2012]"
+  ],
+  "misconceptions": [
+    "会話の工夫がすべて無意味なのではありません。特定の技法についての、強い主張に裏づけがないということです。"
+  ],
+  "relations": [
+    {
+      "targetId": "chameleon-effect",
+      "type": "related",
+      "note": "相手の動作に合わせる技法は、NLPでもよく紹介される。カメレオン効果は、無意識に起こる模倣を調べた研究に基づく。"
+    },
+    {
+      "targetId": "illusion-of-transparency",
+      "type": "related",
+      "note": "どちらも、相手の内面を読み取れるという思い込みに関わる。透明性の錯覚では、自分の内面が見抜かれていると感じる。"
+    }
+  ],
+  "sources": ["wiseman-2012", "sturt-2012"],
+  "lastReviewedAt": "2026-12-22"
+}

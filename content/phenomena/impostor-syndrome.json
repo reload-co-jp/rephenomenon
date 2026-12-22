@@ -1,0 +1,60 @@
+{
+  "id": "impostor-syndrome",
+  "slug": "impostor-syndrome",
+  "name": "インポスター症候群",
+  "reading": "いんぽすたーしょうこうぐん",
+  "englishName": "Impostor syndrome",
+  "aliases": [
+    {
+      "name": "インポスター現象",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "詐欺師症候群",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "実績があっても自分の力だと思えず、周りをだましているように感じる傾向。",
+  "experience": "昇進したのに、「いつか実力がばれる」と不安になる。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "self-perception", "work"],
+  "classification": ["academic-concept", "popular-term"],
+  "confidence": {
+    "level": "supported",
+    "note": "多くの研究があるが、割合の報告には大きな幅がある。正式な病名ではない。"
+  },
+  "profile": {
+    "subject": "成功や評価の受け止め方",
+    "mechanism": "成功を運や周りの助けのためと考え、実力と認めにくい"
+  },
+  "description": [
+    "「症候群」と呼ばれますが、正式な診断名ではありません。自己啓発では、自信を持てば解決すると説明されることもあります。"
+  ],
+  "research": [
+    "2020年に発表された総説は、62の研究、1万4161人をまとめました。当てはまる人の割合は、質問や基準によって9%から82%まで大きく異なりました。男性にも女性にも、幅広い年齢で見られました。抑うつや不安を伴うことが多く、対処法の効果を調べた研究は見つかりませんでした。[@bravata-2020]"
+  ],
+  "misconceptions": ["女性だけに起こるものではありません。"],
+  "limitations": [
+    "気持ちのつらさが続く場合は、自己啓発の方法だけに頼らず、専門家に相談してください。"
+  ],
+  "relations": [
+    {
+      "targetId": "dunning-kruger-effect",
+      "type": "contrast",
+      "note": "インポスター症候群は実績のある人が自分を低く見ること、ダニング＝クルーガー効果は能力の低い人が自分を高く見積もることを指す。",
+      "common": "自己評価と実際の能力がずれる",
+      "difference": "ずれの方向が反対になる"
+    },
+    {
+      "targetId": "self-serving-bias",
+      "type": "contrast",
+      "note": "インポスター症候群では成功を自分の力と認めにくく、自己奉仕バイアスでは成功を自分の力によると考える。",
+      "common": "成功の原因の捉え方に関わる",
+      "difference": "成功の理由を、自分の外に求めるか内に求めるかが反対になる"
+    }
+  ],
+  "sources": ["bravata-2020"],
+  "lastReviewedAt": "2026-12-22"
+}

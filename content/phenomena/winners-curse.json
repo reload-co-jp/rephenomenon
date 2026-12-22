@@ -1,0 +1,56 @@
+{
+  "id": "winners-curse",
+  "slug": "winners-curse",
+  "name": "勝者の呪い",
+  "reading": "しょうしゃののろい",
+  "englishName": "Winner's curse",
+  "aliases": [
+    {
+      "name": "勝者の災い",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "競売で勝った人が、品物の実際の価値より高い値をつけてしまい、損をしやすい現象。",
+  "experience": "競り勝った瞬間、「高すぎたかも」と青ざめた。",
+  "categories": ["economics"],
+  "tags": ["money", "judgment", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "価値がはっきりしない品物の競売",
+    "mechanism": "価値を最も高く見積もった人が、落札する"
+  },
+  "description": [
+    "硬貨の入った瓶を競売にかけます。中身の価値はだれにとっても同じですが、正確には分かりません。見積もりの平均が正しくても、勝つのは最も高く見積もった人です。つまり、勝ったこと自体が「見積もりが高すぎた」ことの手がかりになります。"
+  ],
+  "examples": [
+    "ネットの競売で熱くなり、新品より高い値で落札する。",
+    "企業の買収合戦に勝ったが、期待した利益が出ない。"
+  ],
+  "research": [
+    "1988年、リチャード・セイラーは、瓶に入れた硬貨の競売では、平均の入札額は中身より低いのに、落札額は中身を上回ることが多いと紹介し、市場での証拠とともに論じました。[@thaler-1988]"
+  ],
+  "conditions": [
+    "品物の価値が誰にとってもほぼ同じで、正確には分からないこと。入札する人が多いほど起こりやすい。"
+  ],
+  "misconceptions": [
+    "競売に勝てば必ず損をするわけではありません。自分だけの思い入れがある品物なら、高く払っても損とは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "regression-toward-the-mean",
+      "type": "related",
+      "note": "どちらも、最も大きな値を選ぶと、そこに上振れした誤差が含まれやすいことに関わる。"
+    },
+    {
+      "targetId": "sunk-cost-effect",
+      "type": "related",
+      "note": "どちらも競り合いで払いすぎる理由として挙げられる。勝者の呪いは価値の見積もり、サンクコスト効果はすでに費やしたものへのこだわりによる。"
+    }
+  ],
+  "sources": ["thaler-1988"],
+  "lastReviewedAt": "2026-12-22"
+}

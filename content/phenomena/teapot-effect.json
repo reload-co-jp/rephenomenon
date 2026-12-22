@@ -1,0 +1,43 @@
+{
+  "id": "teapot-effect",
+  "slug": "teapot-effect",
+  "name": "ティーポット効果",
+  "reading": "てぃーぽっとこうか",
+  "englishName": "Teapot effect",
+  "aliases": [],
+  "summary": "注いだ液体が、注ぎ口から離れず、容器の外側を伝って垂れる現象。",
+  "experience": "お茶をゆっくり注ぐと、急須の底まで垂れてくる。",
+  "categories": ["physics"],
+  "tags": ["everyday", "nature-observation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "容器の縁を越えて流れる液体",
+    "mechanism": "流れの速さ、縁の形、表面のぬれやすさ"
+  },
+  "description": [
+    "速く勢いよく注ぐと液体は縁から離れますが、ゆっくり注ぐと縁に沿って回り込みやすくなります。"
+  ],
+  "examples": ["計量カップから少しずつ注ぐと、外側を伝ってこぼれる。"],
+  "research": [
+    "2010年の研究は、表面のぬれやすさが、液体が離れるかどうかを決める重要な要素であることを示しました。水を強くはじく表面では、垂れる現象が完全に抑えられました。流れの速さや縁の曲がり方の影響も説明しています。[@duez-2010]"
+  ],
+  "relations": [
+    {
+      "targetId": "cheerios-effect",
+      "type": "related",
+      "note": "どちらも、液体と物体の表面が接する場所の働きで起こる身近な現象。"
+    },
+    {
+      "targetId": "leidenfrost-effect",
+      "type": "contrast",
+      "note": "ティーポット効果では液体が表面に沿って流れ、ライデンフロスト効果では蒸気の膜で液体が表面から浮く。",
+      "common": "液体と固体の表面の関わり方で、液体の動きが変わる",
+      "difference": "ライデンフロスト効果は、沸点よりずっと高温の表面で起こる"
+    }
+  ],
+  "sources": ["duez-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

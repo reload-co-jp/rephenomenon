@@ -1,0 +1,53 @@
+{
+  "id": "sleep-learning",
+  "slug": "sleep-learning",
+  "name": "睡眠学習",
+  "reading": "すいみんがくしゅう",
+  "englishName": "Sleep learning",
+  "aliases": [
+    {
+      "name": "ヒプノペディア",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "眠っている間に音声を聞くと、新しい内容を覚えられるとされる方法。実用的な効果は確かめられていない。",
+  "experience": "枕元で英単語を流して寝たが、朝には何も覚えていない。",
+  "categories": ["neuroscience", "psychology"],
+  "tags": ["self-help", "doubtful", "learning", "memory"],
+  "classification": ["popular-term", "hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "眠りながら教材を覚えられるという宣伝は支持されないが、限られた条件での学習の研究は続いている。"
+  },
+  "profile": {
+    "subject": "睡眠中に聞かせた情報の記憶",
+    "mechanism": "覚えたように見える場合、実は目が覚めていた可能性がある"
+  },
+  "description": [
+    "外国語や暗記の教材として、昔から宣伝されてきました。眠ることで、起きている間に学んだ記憶が定着することとは、別の話です。"
+  ],
+  "research": [
+    "1956年の研究では、21人に、眠っている間に音声を聞かせました。思い出せる可能性は、脳波に目覚めているときの波が多いほど高くなりました。[@simon-emmons-1956]",
+    "2019年の研究では、深い眠りの脳波の特定の瞬間に、作り物の単語とその意味を聞かせました。タイミングが合うと、目覚めた後にも関連づけの跡が残る可能性が高まりました。[@zust-2019]"
+  ],
+  "misconceptions": [
+    "2019年の結果は、市販の音声教材を流して寝れば単語が覚えられるという証拠ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "spacing-effect",
+      "type": "contrast",
+      "note": "睡眠学習の効果は確かめられていないが、間隔を空けて学ぶ分散効果は多くの研究で支持されている。",
+      "common": "楽に、長く覚える方法として関心を集める",
+      "difference": "分散効果は、起きている間の学習の間隔を扱う"
+    },
+    {
+      "targetId": "tetris-effect",
+      "type": "related",
+      "note": "どちらも、睡眠と学習や記憶の関係を扱う。テトリス効果は、起きている間の体験が寝入りばなに表れる現象。"
+    }
+  ],
+  "sources": ["simon-emmons-1956", "zust-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

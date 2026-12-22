@@ -1,0 +1,53 @@
+{
+  "id": "butterfly-effect",
+  "slug": "butterfly-effect",
+  "name": "バタフライ効果",
+  "reading": "ばたふらいこうか",
+  "englishName": "Butterfly effect",
+  "aliases": [
+    {
+      "name": "バタフライエフェクト",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "初期値鋭敏性",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "最初のごくわずかな違いが、時間とともに大きく広がり、まったく異なる結果につながる現象。",
+  "experience": "天気予報は、来週の分になると急に頼りなくなる。",
+  "categories": ["physics", "mathematics-statistics", "nature"],
+  "tags": ["nature-observation", "probability"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "天気など、規則に従うのに複雑に変わるもの",
+    "mechanism": "小さな差が、時間とともに拡大していく"
+  },
+  "description": [
+    "「ブラジルのチョウの羽ばたきが、テキサスで竜巻を起こすか」という問いで知られます。規則が完全に分かっていても、出発点をわずかな誤差もなく測ることはできないため、遠い将来を予測できない場合があるのです。"
+  ],
+  "examples": ["ほぼ同じ位置から落とした木の葉が、まったく違う場所に着く。"],
+  "history": [
+    "1963年、気象学者エドワード・ローレンツが、対流を簡略化した方程式をコンピューターで解き、わずかに異なる初期状態が、大きく異なる状態へ変わりうることを示しました。論文では、非常に長期の天気予報が可能かどうかも論じられています。[@lorenz-1963]"
+  ],
+  "misconceptions": [
+    "「小さな行動が必ず大きな結果を生む」という教訓ではありません。どの小さな差が何を起こすのかを、予測できないことが要点です。",
+    "偶然に左右されるという意味でもありません。規則だけで決まるものにも起こります。"
+  ],
+  "relations": [
+    {
+      "targetId": "brownian-motion",
+      "type": "contrast",
+      "note": "バタフライ効果は決まった規則に従う運動でも予測が難しくなること、ブラウン運動は多数の分子の衝突による不規則な動きを扱う。",
+      "common": "細かな将来の動きを予測できない",
+      "difference": "バタフライ効果は初期の誤差の拡大、ブラウン運動は無数の衝突による揺らぎが原因になる"
+    }
+  ],
+  "sources": ["lorenz-1963"],
+  "lastReviewedAt": "2026-12-22"
+}

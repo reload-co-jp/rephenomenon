@@ -1,0 +1,53 @@
+{
+  "id": "mental-contrasting",
+  "slug": "mental-contrasting",
+  "name": "メンタル・コントラスティング",
+  "reading": "めんたるこんとらすてぃんぐ",
+  "englishName": "Mental contrasting",
+  "aliases": [
+    {
+      "name": "心的対比",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "望む未来と、それを妨げる現実の障害を続けて考え、目標の達成につなげる方法。",
+  "experience": "運動した後の爽快さと、「疲れて面倒」という自分を並べてみる。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["self-help", "decision-making", "learning"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported",
+    "note": "もし・ならの計画と組み合わせた方法の効果は、小から中程度とされる。"
+  },
+  "profile": {
+    "subject": "目標と、その達成を妨げる障害",
+    "mechanism": "障害を見定め、対処と結びつける"
+  },
+  "description": [
+    "「もし障害が起きたら、こうする」という計画と組み合わせた方法が、よく研究されています。英語の頭文字から「WOOP」とも呼ばれます。"
+  ],
+  "examples": ["「帰宅して疲れていたら、まず靴だけ履く」と決めておく。"],
+  "research": [
+    "2021年のメタ分析は、21の研究、1万5907人の結果をまとめました。もし・ならの計画と組み合わせた方法は、目標の達成に、小から中程度の効果（g=0.336）がありました。人とのやり取りで行う方が、文書で行うより大きな効果でした。ただし、発表の偏りのため、実際の効果はもっと小さい可能性があるとしています。[@wang-2021]"
+  ],
+  "misconceptions": [
+    "願えばかなうという方法ではありません。障害と行動を具体的に考えることが重要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "positive-fantasy-effect",
+      "type": "contrast",
+      "note": "メンタル・コントラスティングは障害も考えることで行動につなげ、ポジティブな空想の逆効果は良い未来だけの空想が努力を減らすことを指す。",
+      "common": "望む未来を思い描く",
+      "difference": "メンタル・コントラスティングでは、続けて現実の障害を考える"
+    },
+    {
+      "targetId": "fresh-start-effect",
+      "type": "related",
+      "note": "どちらも、目標に取り組む行動を促すことに関わる。"
+    }
+  ],
+  "sources": ["wang-2021"],
+  "lastReviewedAt": "2026-12-22"
+}

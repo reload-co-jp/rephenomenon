@@ -1,0 +1,51 @@
+{
+  "id": "phantom-traffic-jam",
+  "slug": "phantom-traffic-jam",
+  "name": "自然渋滞",
+  "reading": "しぜんじゅうたい",
+  "englishName": "Phantom traffic jam",
+  "aliases": [
+    {
+      "name": "幽霊渋滞",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "事故や工事などの原因がなくても、車の数が一定以上に増えると自然に起こる渋滞。",
+  "experience": "渋滞を抜けたのに、事故も工事も見当たらない。",
+  "categories": ["physics", "mathematics-statistics"],
+  "tags": ["everyday", "nature-observation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "車の密度が高い道路",
+    "mechanism": "小さな速度の揺らぎが、後ろの車へ増幅して伝わる"
+  },
+  "description": [
+    "前の車が少し減速すると、次の車はそれより強くブレーキを踏みます。これが後ろへ伝わるうちに大きくなり、やがて止まる車が出ます。"
+  ],
+  "research": [
+    "2008年の実験では、円形の道路に車を並べ、同じ速さで走ってもらいました。道幅が狭まるなどの原因がなくても、わずかな揺らぎが大きくなり、車の固まりができました。固まりは、高速道路の渋滞と同じ速さで後ろへ進みました。密度が限度を超えると、流れが不安定になるためです。[@sugiyama-2008]"
+  ],
+  "misconceptions": [
+    "下手な運転をする一人の人が、必ず原因になっているわけではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "braess-paradox",
+      "type": "similar",
+      "note": "自然渋滞は車の密度、ブライスのパラドックスは道の追加と経路の選び方から、交通の流れが悪くなる。",
+      "common": "一人ひとりの普通の行動から、全体の混雑が生まれる",
+      "difference": "自然渋滞は一本の道でも起こり、ブライスのパラドックスは道路網で起こる"
+    },
+    {
+      "targetId": "butterfly-effect",
+      "type": "related",
+      "note": "どちらも、ごく小さな揺らぎが大きくなることに関わる。"
+    }
+  ],
+  "sources": ["sugiyama-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

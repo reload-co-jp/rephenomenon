@@ -1,0 +1,9 @@
+{
+  "id": "christakis-fowler-2010",
+  "type": "paper",
+  "title": "Social Network Sensors for Early Detection of Contagious Outbreaks",
+  "authors": ["Nicholas A. Christakis", "James H. Fowler"],
+  "publication": "PLoS ONE",
+  "publishedAt": "2010",
+  "doi": "10.1371/journal.pone.0012948"
+}

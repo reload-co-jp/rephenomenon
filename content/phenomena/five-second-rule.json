@@ -1,0 +1,45 @@
+{
+  "id": "five-second-rule",
+  "slug": "five-second-rule",
+  "name": "5秒ルール",
+  "reading": "ごびょうるーる",
+  "englishName": "Five-second rule",
+  "aliases": [
+    {
+      "name": "3秒ルール",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "床に落とした食べ物も、すぐ拾えば安全だとされる俗説。実験では否定されている。",
+  "experience": "「まだ3秒だから大丈夫」と、拾って食べる。",
+  "categories": ["biology", "behavior"],
+  "tags": ["doubtful", "everyday"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "接触した瞬間から細菌が移ることが、実験で示されている。"
+  },
+  "profile": {
+    "subject": "床に落ちた食べ物への細菌の移動",
+    "mechanism": "細菌は1秒未満でも移る"
+  },
+  "description": [
+    "日本では「3秒ルール」とも呼ばれます。秒数には、科学的な根拠はありません。"
+  ],
+  "research": [
+    "2016年の研究では、4種類の床材、4種類の食べ物、4種類の接触時間を組み合わせて調べました。接触が長いほど、移る細菌は増えました。しかし、1秒未満でも移り、食べ物や床の種類も、時間と同じか、それ以上に重要でした。[@miranda-schaffner-2016]"
+  ],
+  "misconceptions": [
+    "時間がまったく関係ないわけではありません。ただし、短ければ安全とは言えません。"
+  ],
+  "relations": [
+    {
+      "targetId": "optimism-bias",
+      "type": "related",
+      "note": "これくらいなら大丈夫だろうという楽観的な見積もりが、俗説を都合よく使う理由になりうる。"
+    }
+  ],
+  "sources": ["miranda-schaffner-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

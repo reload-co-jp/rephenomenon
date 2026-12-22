@@ -1,0 +1,60 @@
+{
+  "id": "status-quo-bias",
+  "slug": "status-quo-bias",
+  "name": "現状維持バイアス",
+  "reading": "げんじょういじばいあす",
+  "englishName": "Status quo bias",
+  "aliases": [
+    {
+      "name": "現状維持の偏り",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "変えた方がよい可能性があっても、今の状態を選び続けやすい傾向。",
+  "experience": "もっと安い料金プランがあると知りつつ、変えていない。",
+  "categories": ["economics", "psychology"],
+  "tags": ["decision-making", "money"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "今の状態と変更案の選択",
+    "mechanism": "変更で失うものが、得るものより大きく感じられる"
+  },
+  "description": [
+    "新しい案が「現状」として示されるか、「変更」として示されるかによって、選ばれやすさが変わります。何もしないことも一つの選択ですが、そう意識されにくいものです。"
+  ],
+  "examples": [
+    "毎年同じ保険を、見直さずに更新する。",
+    "不便な社内の仕組みが、「前からこうだから」という理由で残る。"
+  ],
+  "history": [
+    "1988年、ウィリアム・サミュエルソンとリチャード・ゼックハウザーが、実験や、健康保険などの実際の選択をもとに論じました。[@samuelson-zeckhauser-1988]"
+  ],
+  "misconceptions": [
+    "変えないことが常に不合理だという意味ではありません。変更の手間や危険を考え、現状を選ぶことが妥当な場合もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "default-effect",
+      "type": "similar",
+      "note": "現状維持バイアスは今の状態、デフォルト効果はあらかじめ設定された選択肢が選ばれやすいことを指す。",
+      "common": "何もしない場合の結果が選ばれやすい",
+      "difference": "現状維持バイアスは自分の現在の状態、デフォルト効果は他者が決めた初期設定にも当てはまる"
+    },
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "変更で失うものを大きく感じる損失回避が、現状維持バイアスの説明の一つとされる。"
+    },
+    {
+      "targetId": "endowment-effect",
+      "type": "related",
+      "note": "どちらも現在の状態からの変化を避ける傾向として、損失回避と結びつけて論じられる。"
+    }
+  ],
+  "sources": ["samuelson-zeckhauser-1988"],
+  "lastReviewedAt": "2026-12-22"
+}

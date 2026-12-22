@@ -1,0 +1,58 @@
+{
+  "id": "growth-mindset",
+  "slug": "growth-mindset",
+  "name": "グロースマインドセット",
+  "reading": "ぐろーすまいんどせっと",
+  "englishName": "Growth mindset",
+  "aliases": [
+    {
+      "name": "成長マインドセット",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "しなやかマインドセット",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "能力は努力などで伸ばせるという考え方。成績への効果は、全体では小さいとされる。",
+  "experience": "「苦手」を「まだできない」と言い換えてみた。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "doubtful", "learning", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "条件によって小さな効果が見られるが、全体の効果は弱い。"
+  },
+  "profile": {
+    "subject": "能力についての考え方と、学習や成績",
+    "mechanism": "失敗を学ぶ機会と捉え、取り組み方が変わるという説"
+  },
+  "description": [
+    "能力は生まれつき決まっているという「固定マインドセット」と対比されます。キャロル・ドゥエックの研究と著書で、広く知られるようになりました。"
+  ],
+  "research": [
+    "2018年の2つのメタ分析では、考え方と成績の関係も、考え方を変える取り組みの効果も、全体として弱いものでした。ただし、経済的に恵まれない生徒や、学業で困難を抱える生徒には、役立つ可能性があるとしています。[@sisk-2018]",
+    "2019年の米国の全国調査では、1時間に満たないオンラインの取り組みで、成績の低い生徒の成績が改善しました。効果は、学校の仲間の間の規範が取り組みの内容と合っている場合に見られました。[@yeager-2019]"
+  ],
+  "misconceptions": [
+    "考え方さえ変えれば何でもできる、という意味ではありません。成績が悪いことを、本人の考え方だけのせいにすることもできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "grit",
+      "type": "similar",
+      "note": "グロースマインドセットは能力が伸びるという考え方、グリットは長く努力を続ける性質に注目する。",
+      "common": "努力と成果の関係を扱い、教育や自己啓発で広まった",
+      "difference": "グロースマインドセットは信念、グリットは性格の特徴として研究される"
+    },
+    {
+      "targetId": "pygmalion-effect",
+      "type": "related",
+      "note": "どちらも、能力についての考え方が学習に影響することを扱う。ピグマリオン効果では、教師など他者の期待が中心となる。"
+    }
+  ],
+  "sources": ["sisk-2018", "yeager-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

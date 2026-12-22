@@ -1,0 +1,58 @@
+{
+  "id": "motion-aftereffect",
+  "slug": "motion-aftereffect",
+  "name": "運動残効",
+  "reading": "うんどうざんこう",
+  "englishName": "Motion aftereffect",
+  "aliases": [
+    {
+      "name": "滝の錯視",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Waterfall illusion",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "一方向に動くものをしばらく見た後、止まっているものが逆方向に動いて見える現象。",
+  "experience": "滝を眺めた後、横の岩がゆっくり昇っていった。",
+  "categories": ["cognition", "neuroscience"],
+  "tags": ["vision", "illusion", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "動きを見続けた後の静止したもの",
+    "mechanism": "動きの方向に反応する細胞が順応し、反応のつり合いが変わる"
+  },
+  "description": [
+    "流れ落ちる滝を1分ほど見つめ、横の岩に目を移すと、岩が上へ動いているように見えます。位置は変わらないのに動いて見えるという、奇妙な感覚です。"
+  ],
+  "examples": [
+    "映画のエンドロールを見終えると、画面が下へ沈むように感じる。",
+    "電車の窓から景色を眺めた後、停車しても景色が動いて見える。"
+  ],
+  "mechanism": [
+    "視覚野の、特定の方向の動きに反応する細胞が順応し、反応が弱まります。その結果、反対方向の信号が優位になり、逆向きの動きが見えると考えられています。[@anstis-1998]"
+  ],
+  "research": [
+    "神経が単に疲れるのではなく、誤りの修正や、情報を効率よく表すための調整だという見方が有力とされています。[@anstis-1998]"
+  ],
+  "misconceptions": [
+    "目の異常ではありません。多くの人に起こり、短い時間で消えます。"
+  ],
+  "relations": [
+    {
+      "targetId": "semantic-satiation",
+      "type": "similar",
+      "note": "運動残効は動き、意味飽和は言葉について、同じ刺激を受け続けた後に感じ方が変わる。",
+      "common": "続けて受けた刺激で、感じ方が一時的に変わる",
+      "difference": "運動残効では逆向きの動きが見え、意味飽和では言葉の意味が感じにくくなる"
+    }
+  ],
+  "sources": ["anstis-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

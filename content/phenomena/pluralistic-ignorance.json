@@ -1,0 +1,60 @@
+{
+  "id": "pluralistic-ignorance",
+  "slug": "pluralistic-ignorance",
+  "name": "多元的無知",
+  "reading": "たげんてきむち",
+  "englishName": "Pluralistic ignorance",
+  "aliases": [
+    {
+      "name": "集合的無知",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "多くの人が内心では賛成していないのに、周りは賛成していると互いに思い込んでいる状態。",
+  "experience": "誰も帰りたいと言わないまま、全員が残業していた。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["social-influence", "communication"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "集団の規範についての推測",
+    "mechanism": "表に出た行動を、他の人の本心だと受け取る"
+  },
+  "description": [
+    "「質問はありますか」と聞かれて誰も手を挙げないと、分からないのは自分だけだと思います。全員がそう思って黙っていれば、誤解は解けません。"
+  ],
+  "examples": [
+    "誰も楽しんでいない恒例行事が、毎年続く。",
+    "会議の結論に疑問があるが、皆が納得しているようなので黙る。"
+  ],
+  "research": [
+    "1993年の研究では、大学生は、自分が学内の飲酒の習慣に感じる居心地の悪さは、平均的な学生より大きいと思い込んでいました。男子学生には、その誤って推測した「みんなの意見」に自分の態度を近づける変化も見られました。[@prentice-miller-1993]"
+  ],
+  "misconceptions": [
+    "「みんなが物事を知らない」という意味ではありません。互いの本心を誤解していることを指します。"
+  ],
+  "relations": [
+    {
+      "targetId": "bystander-effect",
+      "type": "related",
+      "note": "緊急時に互いの落ち着いた様子を見て「大丈夫なのだ」と誤解する多元的無知は、傍観者効果の説明の一つとされる。"
+    },
+    {
+      "targetId": "false-consensus-effect",
+      "type": "contrast",
+      "note": "多元的無知は自分だけが違うと思い、偽の合意効果は自分と同じ人が多いと思う。",
+      "common": "他の人の考えを誤って推測する",
+      "difference": "多元的無知は自分を少数派だと、偽の合意効果は自分の考えが広く共有されていると見積もる"
+    },
+    {
+      "targetId": "conformity",
+      "type": "cause-effect",
+      "note": "多元的無知によって誤って推測された多数派の意見に、人々が同調することがある。"
+    }
+  ],
+  "sources": ["prentice-miller-1993"],
+  "lastReviewedAt": "2026-12-22"
+}

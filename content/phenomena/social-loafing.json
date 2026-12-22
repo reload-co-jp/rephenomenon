@@ -1,0 +1,68 @@
+{
+  "id": "social-loafing",
+  "slug": "social-loafing",
+  "name": "社会的手抜き",
+  "reading": "しゃかいてきてぬき",
+  "englishName": "Social loafing",
+  "aliases": [
+    {
+      "name": "リンゲルマン効果",
+      "type": "synonym",
+      "language": "ja",
+      "note": "綱引きなどで、人数が増えるほど一人当たりの力が下がる現象。動きがそろわないことによる低下も含む。"
+    },
+    {
+      "name": "Ringelmann effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "集団で一緒に作業するとき、一人で行うときより、一人ひとりの努力が減りやすい現象。",
+  "experience": "大人数の合唱で、口だけ動かしている。",
+  "categories": ["psychology", "behavior", "sociology"],
+  "tags": ["social-influence", "work"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "成果をまとめて評価される共同作業",
+    "mechanism": "自分の貢献が見えにくく、努力と結果のつながりが弱まる"
+  },
+  "description": [
+    "人数が2倍になっても、成果が2倍になるとは限りません。息が合わないことに加え、「誰かがやってくれる」「自分の分は分からない」と感じて、力を抜いてしまうことがあるためです。本人が手抜きを自覚しているとは限りません。"
+  ],
+  "examples": [
+    "全員に宛てた確認依頼を、誰も細かく読んでいない。",
+    "グループ課題で、分担を決めないまま一人に作業が偏る。"
+  ],
+  "history": [
+    "1979年、ビブ・ラタネらは、拍手や大声を出す課題で、集団の中では一人ひとりの努力が大きく減ることを示し、社会的手抜きと呼びました。息が合わないことによる低下とは別に生じていました。[@latane-1979]"
+  ],
+  "research": [
+    "78の研究をまとめた1993年のメタ分析でも、幅広い課題と人々で確認されました。個人の貢献が評価されるか、課題に意味を感じるか、仲間がどれだけ働くと思うかなどによって、大きさが変わりました。[@karau-williams-1993]"
+  ],
+  "conditions": [
+    "個人の貢献が見えず、課題に意味を感じにくいときに起こりやすい。[@karau-williams-1993]"
+  ],
+  "misconceptions": [
+    "怠け者だけに起こる、性格の問題ではありません。作業の分け方や評価のしかたによって変わります。",
+    "集団での作業が、いつも非効率だという意味でもありません。一人ではできない仕事や、仲間がいることで力が出る場面もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "bystander-effect",
+      "type": "similar",
+      "note": "社会的手抜きは共同作業での努力、傍観者効果は緊急時の援助に注目する。どちらも責任が分散することで説明される。",
+      "common": "周囲に人がいることで、一人ひとりの行動が減る",
+      "difference": "社会的手抜きは共同作業の努力量、傍観者効果は助けるかどうかの行動を扱う"
+    },
+    {
+      "targetId": "goodharts-law",
+      "type": "related",
+      "note": "社会的手抜きを防ぐために個人の成果を数値で測ると、グッドハートの法則が示すように、数値だけを追う行動を招くことがある。"
+    }
+  ],
+  "sources": ["latane-1979", "karau-williams-1993"],
+  "lastReviewedAt": "2026-12-22"
+}

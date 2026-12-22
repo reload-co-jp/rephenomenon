@@ -1,0 +1,42 @@
+{
+  "id": "house-money-effect",
+  "slug": "house-money-effect",
+  "name": "ハウスマネー効果",
+  "reading": "はうすまねーこうか",
+  "englishName": "House money effect",
+  "aliases": [],
+  "summary": "先に利益を得ていると、危険のある賭けや投資に手を出しやすくなる現象。",
+  "experience": "当たった分だと思うと、次の賭けが大胆になる。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "利益を得た直後の、危険のある選択",
+    "mechanism": "得たばかりの利益を、自分の元手とは別のものとして扱う"
+  },
+  "description": [
+    "「ハウスマネー」は、賭博場のお金を意味します。勝って得たお金を自分のお金と感じにくく、失ってもよいもののように使うことを表します。"
+  ],
+  "examples": ["くじの当選金で、さらにくじを買う。"],
+  "research": [
+    "1990年の研究は、実際のお金を使った実験で、先に利益があると危険を求めやすくなるハウスマネー効果を示しました。一方、損をした後は、損をちょうど取り戻せる選択肢が特に魅力的になる「ブレークイーブン効果」も報告しています。[@thaler-johnson-1990]"
+  ],
+  "misconceptions": ["勝って得たお金も、手に入った時点で自分のお金です。"],
+  "relations": [
+    {
+      "targetId": "mental-accounting",
+      "type": "broader",
+      "note": "ハウスマネー効果は、得たお金を元手とは別に扱うという、心の会計の一例とされる。"
+    },
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "どちらも損得の感じ方と選択に関わる。ハウスマネー効果では、直前の利益によって損失への抵抗が弱まる。"
+    }
+  ],
+  "sources": ["thaler-johnson-1990"],
+  "lastReviewedAt": "2026-12-22"
+}

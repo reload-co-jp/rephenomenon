@@ -1,0 +1,56 @@
+{
+  "id": "left-digit-effect",
+  "slug": "left-digit-effect",
+  "name": "左桁効果",
+  "reading": "ひだりけたこうか",
+  "englishName": "Left-digit effect",
+  "aliases": [
+    {
+      "name": "端数価格効果",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "Charm pricing",
+      "type": "english-name",
+      "language": "en",
+      "note": "端数のある価格をつける手法を指す。"
+    }
+  ],
+  "summary": "一番左の数字が変わると、わずかな差でも、価格や数量が大きく違って感じられる現象。",
+  "experience": "1,980円だと「千円台」、2,000円だと「二千円」。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "価格などの、複数の桁の数字",
+    "mechanism": "左から読み、最初の数字の印象に引きずられる"
+  },
+  "description": [
+    "1,980円と2,000円の差は20円です。それでも前者は「千円台」に見え、ずっと安く感じられます。端数のある価格がよく使われる理由の一つとされています。"
+  ],
+  "examples": [
+    "走行距離が9万9千kmの中古車が、10万kmの車よりずっと新しく感じる。",
+    "体重が59.8kgだと安心し、60.1kgだと焦る。"
+  ],
+  "research": [
+    "2005年の五つの実験では、9で終わる価格が安く感じられるのは、2.99ドルと3.00ドルのように、一番左の数字が変わる場合に限られました。比べる価格が近いほど起こりやすく、価格以外の数字でも見られました。[@thomas-morwitz-2005]"
+  ],
+  "misconceptions": [
+    "端数をつければ必ず安く見えるわけではありません。3.59ドルと3.60ドルのように左の数字が同じなら、この効果は期待できません。"
+  ],
+  "relations": [
+    {
+      "targetId": "anchoring",
+      "type": "similar",
+      "note": "左桁効果は一つの数の最初の桁、アンカリングは先に示された別の数値などに引きずられる。",
+      "common": "最初に目に入った数字が、判断に影響する",
+      "difference": "左桁効果は数字の読み方、アンカリングは判断の基準に関わる"
+    }
+  ],
+  "sources": ["thomas-morwitz-2005"],
+  "lastReviewedAt": "2026-12-22"
+}

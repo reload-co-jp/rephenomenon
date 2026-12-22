@@ -1,0 +1,60 @@
+{
+  "id": "group-polarization",
+  "slug": "group-polarization",
+  "name": "集団極性化",
+  "reading": "しゅうだんきょくせいか",
+  "englishName": "Group polarization",
+  "aliases": [
+    {
+      "name": "集団分極化",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "グループ・ポーラリゼーション",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "似た傾向の人が話し合うと、意見が話し合う前より極端な方向へ動きやすい現象。",
+  "experience": "慎重派ばかりの会議で、最後は「全部中止」になった。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["social-influence", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "話し合いによる意見の変化",
+    "mechanism": "同じ方向の意見や、周囲との比較が積み重なる"
+  },
+  "description": [
+    "話し合えば中間の意見に落ち着くと思いがちですが、もともと同じ方向を向いた集団では、その傾向がさらに強まることがあります。慎重な方向にも、大胆な方向にも進みます。"
+  ],
+  "examples": [
+    "新規事業に前向きな人だけで話し、大きすぎる投資を決める。",
+    "同じ不満を持つ人が集まり、怒りが強まっていく。"
+  ],
+  "history": [
+    "1976年、デイヴィッド・マイヤーズとヘルムート・ラムが、それまでの研究を「集団極性化」として整理しました。[@myers-lamm-1976]"
+  ],
+  "misconceptions": [
+    "集団が二つに割れることを指す言葉ではありません。一つの集団の意見が、もとの傾向の方向へ強まる現象です。"
+  ],
+  "relations": [
+    {
+      "targetId": "echo-chamber",
+      "type": "related",
+      "note": "似た意見が集まるエコーチェンバーで意見が極端になる仕組みの一つとして、集団極性化が挙げられる。"
+    },
+    {
+      "targetId": "groupthink",
+      "type": "similar",
+      "note": "集団極性化は意見の方向が強まること、集団思考は合意を優先して検討が不十分になることを指す。",
+      "common": "集団での話し合いが、偏った判断につながる",
+      "difference": "集団極性化は意見の変化、集団思考は決め方の失敗に注目する"
+    }
+  ],
+  "sources": ["myers-lamm-1976"],
+  "lastReviewedAt": "2026-12-22"
+}

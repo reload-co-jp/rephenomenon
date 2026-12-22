@@ -1,0 +1,55 @@
+{
+  "id": "impact-bias",
+  "slug": "impact-bias",
+  "name": "インパクト・バイアス",
+  "reading": "いんぱくとばいあす",
+  "englishName": "Impact bias",
+  "aliases": [
+    {
+      "name": "衝撃バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "感情予測の誤り",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "将来の出来事が自分の気持ちに与える影響を、実際より強く、長く続くと予想する傾向。",
+  "experience": "落ちたら立ち直れないと思ったが、翌週には笑っていた。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "expectation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "将来の感情の予測",
+    "mechanism": "その出来事だけに注目し、慣れや他の出来事を見落とす"
+  },
+  "description": [
+    "合格すればずっと幸せ、失恋すれば当分は立ち直れない。そう想像しても、実際の気持ちは思ったより早く日常に戻ることがあります。"
+  ],
+  "examples": [
+    "新しい車を買えば毎日楽しいはずだったが、1か月で慣れた。",
+    "転勤を恐れていたのに、新しい町にもすぐなじんだ。"
+  ],
+  "mechanism": [
+    "その出来事以外のことにも気持ちが左右されることを忘れやすいこと、つらい出来事にも意味づけをして回復していくことを予想できないことが挙げられます。[@wilson-gilbert-2005]"
+  ],
+  "misconceptions": [
+    "人は悲しみから必ず早く回復する、という意味ではありません。つらさが続いている人に「すぐ慣れる」と言う根拠にはなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "hedonic-treadmill",
+      "type": "similar",
+      "note": "インパクト・バイアスは感情の予測の誤り、快楽順応は実際の気持ちの変化を指す。",
+      "common": "喜びや悲しみが時間とともに薄れることに関わる",
+      "difference": "インパクト・バイアスは将来の予想、快楽順応は起こった後の慣れを扱う"
+    }
+  ],
+  "sources": ["wilson-gilbert-2005"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "structural-coloration",
+  "slug": "structural-coloration",
+  "name": "構造色",
+  "reading": "こうぞうしょく",
+  "englishName": "Structural coloration",
+  "aliases": [],
+  "summary": "色素ではなく、光の波長ほどの細かな構造が光に作用して生まれる色。",
+  "experience": "CDの裏やシャボン玉が、見る角度で虹色に変わる。",
+  "categories": ["physics", "biology", "nature"],
+  "tags": ["light-and-sound", "nature-observation"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "生物の羽や鱗、薄い膜など",
+    "mechanism": "光の干渉、回折、散乱など"
+  },
+  "description": [
+    "色素は、特定の色の光を吸収して色を作ります。構造色では、細かな構造によって特定の色の光が強め合うなどして、色が見えます。"
+  ],
+  "examples": ["モルフォチョウの青い羽", "クジャクの羽", "シャボン玉の虹色"],
+  "research": [
+    "2008年の総説は、薄い層での干渉、回折格子、光の散乱、フォトニック結晶などを主な仕組みに挙げています。自然界ではこれらが組み合わさり、色素とも協力して、鮮やかさを高めたり抑えたりします。[@kinoshita-2008]"
+  ],
+  "misconceptions": [
+    "見る角度で必ず色が変わるわけではありません。構造の不規則さによって、どの角度からも似た色に見えるものもあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "rayleigh-scattering",
+      "type": "similar",
+      "note": "構造色は細かな構造による干渉や回折、レイリー散乱は光の波長より小さな粒による散乱で色が生まれる。",
+      "common": "色素がなくても、光と物質の関わりで色が見える",
+      "difference": "レイリー散乱は、空の青さの原因として知られる"
+    }
+  ],
+  "sources": ["kinoshita-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

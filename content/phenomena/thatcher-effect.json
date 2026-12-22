@@ -1,0 +1,55 @@
+{
+  "id": "thatcher-effect",
+  "slug": "thatcher-effect",
+  "name": "サッチャー錯視",
+  "reading": "さっちゃーさくし",
+  "englishName": "Thatcher effect",
+  "aliases": [
+    {
+      "name": "サッチャー効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Thatcher illusion",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "上下逆さの顔では、目や口だけを反転させる加工をしても、その異様さに気づきにくい現象。",
+  "experience": "逆さの写真は普通だったのに、戻したら怖い顔だった。",
+  "categories": ["cognition"],
+  "tags": ["vision", "illusion", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "上下逆さに示された顔",
+    "mechanism": "逆さの顔では、部分どうしの位置関係を捉えにくい"
+  },
+  "description": [
+    "顔写真の目と口だけを上下反転させ、写真全体を逆さにします。すると、少し不思議な顔に見える程度です。ところが正しい向きに戻すと、ひどく不気味な顔が現れます。"
+  ],
+  "examples": ["友人の写真を逆さにすると、笑顔かどうかさえ分かりにくい。"],
+  "history": [
+    "1980年、ピーター・トンプソンが、当時の英国首相マーガレット・サッチャーの写真を使って報告しました。[@thompson-1980]"
+  ],
+  "misconceptions": ["特定の人物の顔だけで起こる現象ではありません。"],
+  "relations": [
+    {
+      "targetId": "pareidolia",
+      "type": "related",
+      "note": "どちらも人の顔の見え方に関わる。サッチャー錯視は顔の異変に気づきにくいこと、パレイドリアは顔ではないものに顔を見ることを指す。"
+    },
+    {
+      "targetId": "change-blindness",
+      "type": "similar",
+      "note": "サッチャー錯視は逆さの顔、変化盲は場面の変化について、大きな違いを見落とす。",
+      "common": "明らかな違いが目の前にあっても気づかない",
+      "difference": "サッチャー錯視は顔の向き、変化盲は変化への注意の向け方が鍵になる"
+    }
+  ],
+  "sources": ["thompson-1980"],
+  "lastReviewedAt": "2026-12-22"
+}

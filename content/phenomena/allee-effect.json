@@ -1,0 +1,51 @@
+{
+  "id": "allee-effect",
+  "slug": "allee-effect",
+  "name": "アリー効果",
+  "reading": "ありーこうか",
+  "englishName": "Allee effect",
+  "aliases": [
+    {
+      "name": "アレー効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "生き物の数が少なくなりすぎると、かえって増えにくくなり、絶滅しやすくなる現象。",
+  "experience": "花がまばらになった野原には、虫もあまり来ない。",
+  "categories": ["biology", "nature"],
+  "tags": ["nature-observation", "evolution"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "数の少ない生き物の集団",
+    "mechanism": "相手探しや共同の防御など、数がいて成り立つ働きが弱まる"
+  },
+  "description": [
+    "数が減れば、餌や場所を取り合わずにすみ、1匹あたりの条件はよくなるはずです。ところが少なすぎると、繁殖相手に出会えない、群れで身を守れないといった問題が生じます。"
+  ],
+  "examples": [
+    "広い海で仲間がまばらになり、繁殖相手を見つけにくくなる。",
+    "花粉を運ぶ虫が、数の少ない花を訪れにくくなる。"
+  ],
+  "history": [
+    "動物の集団について研究した生態学者ウォーダー・クライド・アリーの名に由来します。"
+  ],
+  "research": [
+    "1999年のレビューは、集団の密度と増え方の間に正の関係が生じるこの現象が、多くの動植物に影響している可能性があり、小さな集団の絶滅を考えるうえで重要だと述べています。[@courchamp-1999]"
+  ],
+  "misconceptions": [
+    "数が減ったら必ず絶滅するという意味ではありません。効果の強さは種や環境によって異なります。"
+  ],
+  "relations": [
+    {
+      "targetId": "tragedy-of-the-commons",
+      "type": "related",
+      "note": "乱獲などで数が減った生き物では、アリー効果によって、利用をやめた後も回復しにくくなることがある。"
+    }
+  ],
+  "sources": ["courchamp-1999"],
+  "lastReviewedAt": "2026-12-22"
+}

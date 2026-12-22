@@ -1,0 +1,9 @@
+{
+  "id": "lorenz-1963",
+  "type": "paper",
+  "title": "Deterministic Nonperiodic Flow",
+  "authors": ["Edward N. Lorenz"],
+  "publication": "Journal of the Atmospheric Sciences",
+  "publishedAt": "1963",
+  "doi": "10.1175/1520-0469(1963)020<0130:dnf>2.0.co;2"
+}

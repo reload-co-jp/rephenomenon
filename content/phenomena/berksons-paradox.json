@@ -1,0 +1,62 @@
+{
+  "id": "berksons-paradox",
+  "slug": "berksons-paradox",
+  "name": "バークソンのパラドックス",
+  "reading": "ばーくそんのぱらどっくす",
+  "englishName": "Berkson's paradox",
+  "aliases": [
+    {
+      "name": "バークソン・バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Berkson's bias",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "対象がある基準で選ばれているために、本来は無関係な二つの性質の間に、関係があるように見えてしまう現象。",
+  "experience": "おいしい店ほど接客が悪い。そんな気がしていた。",
+  "categories": ["mathematics-statistics"],
+  "tags": ["statistics", "data"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "基準で選ばれた集団のデータ",
+    "mechanism": "どちらか一方があれば選ばれるため、一方がない人はもう一方を持つ"
+  },
+  "description": [
+    "味と接客に、本来は何の関係もないとします。ただし、どちらも悪い店はつぶれるか、自分が二度と行きません。残った店だけを見ると、接客の悪い店は味が良く、味の悪い店は接客が良い、という関係が現れます。"
+  ],
+  "examples": [
+    "学力か運動能力のどちらかで入学できる学校では、勉強の得意な人ほど運動が苦手に見える。",
+    "人気の本を原作とする映画は、原作が良いほど映画が悪く感じられる。"
+  ],
+  "history": [
+    "1946年、統計学者ジョゼフ・バークソンが、病院の患者のデータから病気どうしの関係を調べることの限界を指摘しました。[@berkson-1946]"
+  ],
+  "misconceptions": [
+    "どんな関係も見せかけだという意味ではありません。データに含まれる対象が、どう選ばれたのかを確かめることが必要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "simpsons-paradox",
+      "type": "similar",
+      "note": "バークソンのパラドックスは対象の選ばれ方、シンプソンのパラドックスは異なるグループの合算によって、見かけの関係が変わる。",
+      "common": "データの扱い方で、本来と異なる関係が現れる",
+      "difference": "バークソンのパラドックスは選ばれた集団だけを見ること、シンプソンのパラドックスはグループをまとめることで生じる"
+    },
+    {
+      "targetId": "survivorship-bias",
+      "type": "similar",
+      "note": "バークソンのパラドックスは選ばれた集団の中での見かけの関係、生存者バイアスは残ったものだけから誤った結論を出すことを指す。",
+      "common": "一部だけが選ばれたデータから、誤解が生じる",
+      "difference": "バークソンのパラドックスは二つの性質の関係、生存者バイアスは脱落例の見落としに注目する"
+    }
+  ],
+  "sources": ["berkson-1946"],
+  "lastReviewedAt": "2026-12-22"
+}

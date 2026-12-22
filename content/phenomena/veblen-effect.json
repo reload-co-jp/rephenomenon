@@ -1,0 +1,62 @@
+{
+  "id": "veblen-effect",
+  "slug": "veblen-effect",
+  "name": "ヴェブレン効果",
+  "reading": "うぇぶれんこうか",
+  "englishName": "Veblen effect",
+  "aliases": [
+    {
+      "name": "ウェブレン効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "顕示的消費",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "値段が高いこと自体が魅力となり、価格が上がるほど欲しくなる現象。",
+  "experience": "安売りされたら、急に欲しくなくなった。",
+  "categories": ["economics", "sociology"],
+  "tags": ["money", "social-influence"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "地位や豊かさを示す商品",
+    "mechanism": "高い物を持てることを、他の人に示せる"
+  },
+  "description": [
+    "普通は値段が下がるほど、買う人は増えます。ところが、高級品では「高いから価値がある」と受け取られることがあります。値下げすれば、その魅力の一部が失われます。"
+  ],
+  "examples": [
+    "機能は同じでも、高級ブランドの時計を選ぶ。",
+    "特別な日の贈り物に、あえて高い方を選ぶ。"
+  ],
+  "history": [
+    "名前は、19世紀末に、豊かさを見せつけるための消費を論じた経済学者ソースティン・ヴェブレンにちなみます。1950年、ハーヴェイ・ライベンシュタインが、バンドワゴン効果、スノッブ効果とともに、需要の理論の中で整理しました。[@leibenstein-1950]"
+  ],
+  "misconceptions": [
+    "高級品を買う理由が、すべて見栄だという意味ではありません。品質や好みで選ぶ人もいます。"
+  ],
+  "relations": [
+    {
+      "targetId": "bandwagon-effect",
+      "type": "similar",
+      "note": "ヴェブレン効果は価格の高さ、バンドワゴン効果は買っている人の多さによって、商品の魅力が増す。",
+      "common": "商品の機能以外の、社会的な意味が需要を左右する",
+      "difference": "ヴェブレン効果は高価であること、バンドワゴン効果は人気があることに引かれる"
+    },
+    {
+      "targetId": "snob-effect",
+      "type": "similar",
+      "note": "ヴェブレン効果は高い価格、スノッブ効果は持っている人の少なさに魅力を感じる。",
+      "common": "他の人との違いを示す消費に関わる",
+      "difference": "ヴェブレン効果は値段、スノッブ効果は希少さが鍵になる"
+    }
+  ],
+  "sources": ["leibenstein-1950"],
+  "lastReviewedAt": "2026-12-22"
+}

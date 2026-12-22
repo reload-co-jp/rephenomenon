@@ -1,0 +1,62 @@
+{
+  "id": "backfire-effect",
+  "slug": "backfire-effect",
+  "name": "バックファイア効果",
+  "reading": "ばっくふぁいあこうか",
+  "englishName": "Backfire effect",
+  "aliases": [
+    {
+      "name": "逆火効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "誤りを訂正する情報を示すと、かえって元の誤った信念が強まるとされる現象。実際にはまれだと考えられている。",
+  "experience": "証拠を見せたのに、相手の思い込みが強まった気がする。",
+  "categories": ["psychology"],
+  "tags": ["communication", "judgment", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "その後の大規模な研究では、ほとんど確認されていない。"
+  },
+  "profile": {
+    "subject": "信念に反する訂正情報",
+    "mechanism": "信念を守ろうと反論を考える、という説明が知られる"
+  },
+  "description": [
+    "「事実を示しても逆効果だ」という話は広く知られています。しかし、その後の研究は、訂正がたいていは正しい理解に役立つことを示しています。"
+  ],
+  "examples": [
+    "家族のうわさ話を正したら言い合いになり、逆効果だったと感じる。"
+  ],
+  "history": [
+    "2010年、ブレンダン・ナイハンとジェイソン・ライフラーは、政治的な誤解を訂正する実験で、一部の人の誤解がかえって強まる例を報告しました。[@nyhan-reifler-2010]"
+  ],
+  "research": [
+    "その後、1万人以上に52の話題で行われた実験では、訂正によって逆効果が起こった例は見つかりませんでした。[@wood-porter-2019]"
+  ],
+  "misconceptions": ["「訂正しても無駄」という根拠にはなりません。"],
+  "limitations": [
+    "事実の理解が正されても、支持する人や政策への態度まで変わるとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "どちらも信念に反する情報の受け止め方に関わる。確証バイアスは広い証拠があるが、バックファイア効果はまれだとされる。"
+    },
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "related",
+      "note": "誤情報の訂正を考えるとき、どちらもよく取り上げられる。真実性の錯覚は繰り返し、バックファイア効果は訂正への反発に注目する。"
+    },
+    {
+      "targetId": "psychological-reactance",
+      "type": "related",
+      "note": "どちらも説得への反発に関わる。心理的リアクタンスは自由への脅威、バックファイア効果は信念に反する事実への反応を扱う。"
+    }
+  ],
+  "sources": ["nyhan-reifler-2010", "wood-porter-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

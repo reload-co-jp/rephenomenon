@@ -1,0 +1,52 @@
+{
+  "id": "twenty-one-day-habit",
+  "slug": "twenty-one-day-habit",
+  "name": "21日で習慣になる説",
+  "reading": "にじゅういちにちでしゅうかんになるせつ",
+  "englishName": "21-day habit myth",
+  "aliases": [
+    {
+      "name": "21日間の法則",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "新しい行動は21日続ければ習慣になるとされる説。研究では、かかる日数に大きなばらつきがあった。",
+  "experience": "3週間続けたのに、まだ自然にはできない。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["doubtful", "everyday", "learning", "self-help"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "実際にかかる日数には大きな個人差があり、一律の日数は示されていない。"
+  },
+  "profile": {
+    "subject": "新しい行動が自動的にできるまでの日数",
+    "mechanism": "行動や人、続け方によって変わる"
+  },
+  "description": [
+    "切りのよい日数が目標として使いやすく、自己啓発の本や記事で広まっています。"
+  ],
+  "research": [
+    "2009年に発表された研究では、96人が食事や運動などの行動を一つ選び、毎日同じ場面で行いました。自然に行える度合いが上限に近づくまでの期間は、18日から254日までと推定されました。1回休んでも、大きな影響はありませんでした。[@lally-2010]"
+  ],
+  "misconceptions": [
+    "21日で習慣になる人がいない、という意味ではありません。続かなくても、意志が弱いとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "planning-fallacy",
+      "type": "related",
+      "note": "必要な日数を短く見積もると、計画が続かないと感じる原因になる。"
+    },
+    {
+      "targetId": "ten-thousand-hour-rule",
+      "type": "similar",
+      "note": "21日で習慣になる説は日数、1万時間の法則は練習時間について、一律の目安を示す。",
+      "common": "切りのよい数字で広まったが、実際には人や内容によって大きく異なる",
+      "difference": "21日で習慣になる説は習慣、1万時間の法則は高い技能を扱う"
+    }
+  ],
+  "sources": ["lally-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

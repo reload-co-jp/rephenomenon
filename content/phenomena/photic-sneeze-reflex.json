@@ -1,0 +1,54 @@
+{
+  "id": "photic-sneeze-reflex",
+  "slug": "photic-sneeze-reflex",
+  "name": "光くしゃみ反射",
+  "reading": "ひかりくしゃみはんしゃ",
+  "englishName": "Photic sneeze reflex",
+  "aliases": [
+    {
+      "name": "ACHOO症候群",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "光くしゃみ症候群",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "太陽などの明るい光を急に見ると、くしゃみが出る現象。一部の人に見られる。",
+  "experience": "トンネルを抜けてまぶしいと思った瞬間、くしゃみ。",
+  "categories": ["biology", "neuroscience"],
+  "tags": ["everyday", "light-and-sound"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "現象は広く報告されているが、仕組みは確定していない。"
+  },
+  "profile": {
+    "subject": "急に明るい光を見たとき",
+    "mechanism": "視覚と鼻の感覚の働きが、関わり合うという説がある"
+  },
+  "description": [
+    "暗い映画館から外に出た途端、くしゃみが出る。出ない人には信じてもらえませんが、珍しい体質ではありません。"
+  ],
+  "examples": ["くしゃみが出そうで出ないとき、明るい方を見ると出る。"],
+  "research": [
+    "2010年の論文は、およそ4人に1人が、明るい光でくしゃみや鼻のむずむずを感じるとしています。脳波を調べると、そうした人では視覚野が刺激に反応しやすく、体の感覚に関わる領域の活動も見られました。[@langer-2010]"
+  ],
+  "misconceptions": [
+    "太陽を直接見つめて確かめてはいけません。目を傷める恐れがあります。"
+  ],
+  "limitations": [
+    "車の運転中などには、くしゃみで視界が途切れることがあるため、サングラスなどの備えが役立ちます。"
+  ],
+  "relations": [
+    {
+      "targetId": "synesthesia",
+      "type": "related",
+      "note": "どちらも、ある感覚への刺激が別の種類の反応を引き起こし、一部の人に見られる。"
+    }
+  ],
+  "sources": ["langer-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

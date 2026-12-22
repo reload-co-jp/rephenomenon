@@ -1,0 +1,65 @@
+{
+  "id": "nocebo-effect",
+  "slug": "nocebo-effect",
+  "name": "ノセボ効果",
+  "reading": "のせぼこうか",
+  "englishName": "Nocebo effect",
+  "aliases": [
+    {
+      "name": "ノーシーボ効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "反偽薬効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "悪い影響があるという予想によって、実際に不快な症状が現れたり、強まったりする現象。",
+  "experience": "副作用の説明を読んだら、頭が痛くなってきた。",
+  "categories": ["psychology", "neuroscience", "biology"],
+  "tags": ["medicine", "expectation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "治療や刺激への悪い予想",
+    "mechanism": "不安や予想が、体の感じ方に影響する"
+  },
+  "description": [
+    "名前は「私は害するだろう」という意味のラテン語に由来します。有効成分のない薬でも、副作用を予想すると症状を感じることがあります。"
+  ],
+  "examples": [
+    "期限が昨日までだったと知った途端、お腹の調子が気になる。",
+    "注射は痛いと聞かされ、いっそう痛く感じる。"
+  ],
+  "research": [
+    "2011年のレビューは、副作用の可能性を伝えること自体が、不快な症状を生む一因になりうるとし、伝える内容と伝え方が影響すると述べています。[@colloca-miller-2011]"
+  ],
+  "misconceptions": [
+    "「気のせい」や「うそ」という意味ではありません。本人は実際に症状を感じています。"
+  ],
+  "limitations": [
+    "症状がノセボ効果によるものかを、自分で判断することはできません。薬を自己判断でやめず、医師や薬剤師に相談してください。"
+  ],
+  "relations": [
+    {
+      "targetId": "placebo-effect",
+      "type": "contrast",
+      "note": "ノセボ効果は悪い予想、プラセボ効果は良い予想などによって、症状の感じ方が変わる。",
+      "common": "予想や治療の状況が、体の感じ方に影響する",
+      "difference": "ノセボ効果は症状の悪化、プラセボ効果は改善の方向に現れる"
+    },
+    {
+      "targetId": "self-fulfilling-prophecy",
+      "type": "similar",
+      "note": "どちらも予想が結果を招くが、ノセボ効果は体の症状、予言の自己成就は人々の行動を通じた社会的な結果を扱う。",
+      "common": "悪い予想が、予想どおりの結果につながる",
+      "difference": "ノセボ効果は本人の体の中、予言の自己成就は人の行動ややり取りを通じて起こる"
+    }
+  ],
+  "sources": ["colloca-miller-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

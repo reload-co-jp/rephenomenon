@@ -1,0 +1,63 @@
+{
+  "id": "overconfidence-effect",
+  "slug": "overconfidence-effect",
+  "name": "自信過剰",
+  "reading": "じしんかじょう",
+  "englishName": "Overconfidence effect",
+  "aliases": [
+    {
+      "name": "自信過剰バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "過信効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分の能力や成績、判断の正しさを、実際より高く見積もる傾向。",
+  "experience": "絶対合っていると思った答えが、間違っていた。",
+  "categories": ["psychology", "economics"],
+  "tags": ["judgment", "self-perception", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "過大評価、他人との比較、判断の精度のどれを指すかによって、起こり方が異なる。"
+  },
+  "profile": {
+    "subject": "自分の成績や知識への確信",
+    "mechanism": "何と比べた自信かによって仕組みが異なる"
+  },
+  "description": [
+    "一口に自信過剰と言っても、自分の成績を高く見積もること、自分を他人より上だと思うこと、自分の判断の精度を信じすぎることの3種類があります。"
+  ],
+  "examples": ["「1時間で終わる」と確信した作業に、半日かかる。"],
+  "research": [
+    "2008年の研究は、この3種類を区別しました。難しい課題では、自分の成績を過大に見積もりながら、他人よりは劣ると考える傾向があります。易しい課題では逆に、成績を低く見積もりながら、他人より優れていると考えます。判断の精度への過信は、他の2つより根強く見られました。[@moore-healy-2008]"
+  ],
+  "misconceptions": [
+    "自信のある人だけの性格の問題ではありません。また、課題によっては、自分を低く見積もることもあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "better-than-average-effect",
+      "type": "narrower",
+      "note": "平均以上効果は、自信過剰のうち、自分を他人より高く位置づけるものに当たる。"
+    },
+    {
+      "targetId": "dunning-kruger-effect",
+      "type": "similar",
+      "note": "自信過剰は見積もりが実際を上回る傾向全般、ダニング＝クルーガー効果は能力の低い人の見積もりのずれに注目する。",
+      "common": "自分の能力の見積もりが、実際とずれる",
+      "difference": "ダニング＝クルーガー効果は、能力によるずれの違いを問題にする"
+    },
+    {
+      "targetId": "planning-fallacy",
+      "type": "related",
+      "note": "計画錯誤は、作業にかかる時間を短く見積もりすぎることを指す。"
+    }
+  ],
+  "sources": ["moore-healy-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

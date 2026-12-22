@@ -1,0 +1,58 @@
+{
+  "id": "generation-effect",
+  "slug": "generation-effect",
+  "name": "生成効果",
+  "reading": "せいせいこうか",
+  "englishName": "Generation effect",
+  "aliases": [
+    {
+      "name": "自己生成効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "読むだけの情報より、自分で考えて生み出した情報の方が、記憶に残りやすい現象。",
+  "experience": "人の要約より、自分でまとめたノートの方が頭に残る。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "自分で作り出した言葉や答え",
+    "mechanism": "考える過程が、記憶の手がかりを増やすという説など"
+  },
+  "description": [
+    "「熱い」の反対語を自分で「つ○たい」と補って答えると、答えが書かれた文字を読むだけの場合より覚えやすくなります。"
+  ],
+  "examples": [
+    "語呂合わせを自分で考えた年号だけ、今も覚えている。",
+    "答えを見る前に予想すると、正解が記憶に残る。"
+  ],
+  "history": [
+    "1978年、ノーマン・スラメッカとピーター・グラーフが五つの実験で示し、「生成効果」と名付けました。[@slamecka-graf-1978]"
+  ],
+  "research": [
+    "86の研究をまとめた2007年のメタ分析では、読むだけの場合に比べ、標準偏差の約0.4倍の利点がありました。大きさは条件によってかなり異なりました。[@bertsch-2007]"
+  ],
+  "misconceptions": [
+    "間違った答えを自分で作って放置すると、それを覚えてしまう恐れもあります。答えの確認が大切です。"
+  ],
+  "relations": [
+    {
+      "targetId": "testing-effect",
+      "type": "similar",
+      "note": "生成効果は新しく言葉を生み出すこと、テスト効果は学んだ内容を思い出すことに注目する。",
+      "common": "受け身で読むより、自分で答えを出す方が記憶に残る",
+      "difference": "生成効果は学ぶときの作業、テスト効果は学んだ後の思い出す作業を扱う"
+    },
+    {
+      "targetId": "ikea-effect",
+      "type": "related",
+      "note": "どちらも自分で作ることの影響を示す。生成効果は記憶、イケア効果は物の評価に現れる。"
+    }
+  ],
+  "sources": ["slamecka-graf-1978", "bertsch-2007"],
+  "lastReviewedAt": "2026-12-22"
+}

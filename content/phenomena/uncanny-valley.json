@@ -1,0 +1,57 @@
+{
+  "id": "uncanny-valley",
+  "slug": "uncanny-valley",
+  "name": "不気味の谷",
+  "reading": "ぶきみのたに",
+  "englishName": "Uncanny valley",
+  "aliases": [
+    {
+      "name": "不気味の谷現象",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "ロボットなどの見た目が人間に近づくと好感が増すが、ある程度まで似たところで、急に不気味に感じられるという仮説。",
+  "experience": "リアルすぎるCGの笑顔に、なぜか背筋が寒くなる。",
+  "categories": ["psychology", "cognition", "information-science"],
+  "tags": ["perception"],
+  "classification": ["academic-concept", "hypothesis", "debated"],
+  "confidence": {
+    "level": "supported",
+    "note": "人に近いロボットで不快感が生じる例は示されているが、起こる条件や仕組みには議論がある。"
+  },
+  "profile": {
+    "subject": "人間に似たロボットやCGの印象",
+    "mechanism": "人かどうかの判断の混乱など、複数の説がある"
+  },
+  "description": [
+    "かわいい人形には親しみがわき、本物の人にも親しみがわきます。ところが、その間の「かなり似ているが、どこか違う」ものは不気味に見えます。似ている度合いと親しみをグラフにすると谷ができることから、この名がつきました。"
+  ],
+  "examples": [
+    "本物そっくりの人形の、動かない目が怖い。",
+    "写真のような人物のCGで、口の動きだけが気になる。"
+  ],
+  "history": [
+    "1970年、東京工業大学のロボット工学者、森政弘が随筆で提唱しました。長くあまり知られていませんでしたが、後に世界的に注目されるようになりました。[@mori-2012]"
+  ],
+  "research": [
+    "実在する80体のロボットの顔を評価させた2016年の研究では、好感度に谷が見られ、相手を信頼してお金を預ける判断にも影響しました。ただし、人かどうかの混乱が原因だという説明は支持されませんでした。[@mathur-2016]"
+  ],
+  "misconceptions": ["「人に似せると必ず嫌われる」という法則ではありません。"],
+  "relations": [
+    {
+      "targetId": "pareidolia",
+      "type": "related",
+      "note": "どちらも人ではないものに人らしさを見ることに関わる。不気味の谷は似ていることへの不快感、パレイドリアは顔などを見いだすことを指す。"
+    },
+    {
+      "targetId": "eliza-effect",
+      "type": "contrast",
+      "note": "イライザ効果では単純な受け答えに人間らしさを感じ、不気味の谷では人に近い見た目に違和感を覚える。",
+      "common": "人ではないものに、人らしさを感じる",
+      "difference": "イライザ効果は言葉から相手の理解力を高く見積もり、不気味の谷は見た目への不快感が生じる"
+    }
+  ],
+  "sources": ["mori-2012", "mathur-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

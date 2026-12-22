@@ -1,0 +1,9 @@
+{
+  "id": "diaconis-mosteller-1989",
+  "type": "paper",
+  "title": "Methods for Studying Coincidences",
+  "authors": ["Persi Diaconis", "Frederick Mosteller"],
+  "publication": "Journal of the American Statistical Association",
+  "publishedAt": "1989",
+  "doi": "10.1080/01621459.1989.10478847"
+}

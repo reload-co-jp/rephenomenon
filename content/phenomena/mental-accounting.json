@@ -1,0 +1,58 @@
+{
+  "id": "mental-accounting",
+  "slug": "mental-accounting",
+  "name": "心の会計",
+  "reading": "こころのかいけい",
+  "englishName": "Mental accounting",
+  "aliases": [
+    {
+      "name": "メンタル・アカウンティング",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "心理会計",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "お金を入手方法や使い道ごとに心の中で分け、別々のもののように扱う働き。",
+  "experience": "臨時収入だと、普段は買わないものを買ってしまう。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "家計や買い物のお金の扱い方",
+    "mechanism": "収入や支出を心の中の費目に割り当てる"
+  },
+  "description": [
+    "お金はどの1円も同じ価値で、本来は互いに置き換えられます。しかし人は、食費、娯楽費、ボーナスなどに分け、費目ごとに違う基準で使い方を決めます。"
+  ],
+  "examples": [
+    "食費は1円単位で節約するのに、旅行先では気前よく使う。",
+    "貯金があるのに、別の買い物のために利息のつく借り入れをする。"
+  ],
+  "research": [
+    "1999年の総説は、心の会計を、個人や家庭がお金の活動を整理し、評価し、管理するための心の働きと定義しました。損得の感じ方、費目への割り当て、評価する頻度の3つが主な要素です。どれも、お金は互いに置き換えられるという経済学の原則に反し、選択に影響します。[@thaler-1999]"
+  ],
+  "misconceptions": [
+    "費目を分けることが、いつも損になるわけではありません。使いすぎを防ぐ予算として役立つこともあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "sunk-cost-effect",
+      "type": "related",
+      "note": "すでに払った費用を心の中の収支に残し続けることが、サンクコスト効果の説明の一つとされる。"
+    },
+    {
+      "targetId": "framing-effect",
+      "type": "related",
+      "note": "同じ金額でも、どの費目として示すかによって感じ方が変わる点で関わる。"
+    }
+  ],
+  "sources": ["thaler-1999"],
+  "lastReviewedAt": "2026-12-22"
+}

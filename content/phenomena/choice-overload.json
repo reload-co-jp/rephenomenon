@@ -1,0 +1,74 @@
+{
+  "id": "choice-overload",
+  "slug": "choice-overload",
+  "name": "選択肢過多",
+  "reading": "せんたくしかた",
+  "englishName": "Choice overload",
+  "aliases": [
+    {
+      "name": "選択のパラドックス",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "ジャムの法則",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "決定回避の法則",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "Overchoice",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "選択肢が多すぎると、選ぶ意欲や、選んだ後の満足が下がることがあるとされる現象。",
+  "experience": "配信の映画を選んでいるうちに、寝る時間になった。",
+  "categories": ["psychology", "economics"],
+  "tags": ["decision-making", "money", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "平均すると効果はほぼゼロという分析と、条件によって生じるという分析がある。"
+  },
+  "profile": {
+    "subject": "多くの選択肢から選ぶ場面",
+    "mechanism": "比べる負担が増え、選ぶ基準がないと決めにくくなる"
+  },
+  "description": [
+    "選択肢は多い方がうれしいはずです。ところが、多すぎると比べるだけで疲れ、結局選ばなかったり、選んだ後も「あちらの方がよかったかも」と考えたりすることがあります。"
+  ],
+  "examples": [
+    "保険の種類が多すぎて、比較を先延ばしにする。",
+    "何十種類もあるメニューを前に、いつもと同じものを頼む。"
+  ],
+  "history": [
+    "2000年、シーナ・アイエンガーとマーク・レッパーが、店頭でジャムの試食を行った結果を発表しました。24種類の売り場では立ち寄った人の3%、6種類の売り場では30%が、その後ジャムを購入しました。[@iyengar-lepper-2000]"
+  ],
+  "research": [
+    "2010年に50の実験をまとめた分析では、平均した効果はほぼゼロでした。ただし、結果は研究ごとに大きくばらついていました。[@scheibehenne-2010]",
+    "2015年の別の分析は、選択肢が複雑なとき、決める作業が難しいとき、自分の好みがはっきりしないとき、手間をかけたくないときに起こりやすいとしました。[@chernev-2015]"
+  ],
+  "conditions": [
+    "自分の好みや選ぶ基準がはっきりせず、選択肢どうしを比べにくい場合。[@chernev-2015]"
+  ],
+  "misconceptions": [
+    "「選択肢を減らせば必ず売れる」という法則ではありません。ジャムの試食でも、立ち止まった人の割合は24種類の売り場の方が高くなりました。[@iyengar-lepper-2000]"
+  ],
+  "limitations": [
+    "有名な実験の結果を、別の商品や場面にそのまま当てはめることはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "default-effect",
+      "type": "related",
+      "note": "選ぶ負担が大きいほど、あらかじめ決められた選択肢をそのまま受け入れたくなることがある。"
+    }
+  ],
+  "sources": ["iyengar-lepper-2000", "scheibehenne-2010", "chernev-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

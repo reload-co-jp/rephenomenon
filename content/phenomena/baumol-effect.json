@@ -1,0 +1,51 @@
+{
+  "id": "baumol-effect",
+  "slug": "baumol-effect",
+  "name": "ボーモルのコスト病",
+  "reading": "ぼーもるのこすとびょう",
+  "englishName": "Baumol's cost disease",
+  "aliases": [
+    {
+      "name": "ボーモル効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Baumol effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "生産性が上がりにくい分野で、費用や価格が他の分野より上がっていく現象。",
+  "experience": "テレビは安くなったのに、散髪代は上がり続ける。",
+  "categories": ["economics"],
+  "tags": ["work", "money", "data"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "演奏、介護、教育などの人手に頼る分野",
+    "mechanism": "他の分野の賃金の上昇に合わせて、人件費が上がる"
+  },
+  "description": [
+    "四重奏の演奏には、昔も今も4人の奏者が必要です。工場の生産性が上がって賃金が上がると、演奏者の賃金も上がらなければ人が集まらず、演奏の費用は相対的に高くなります。"
+  ],
+  "research": [
+    "2008年の研究は、1948年から2001年までの米国の産業のデータを調べました。技術の進歩が遅い分野では、価格が相対的に上がり、生産量は相対的に下がっていました。20世紀後半には、そうした分野の割合が増え、経済全体の生産性の伸びも下がる傾向がありました。[@nordhaus-2008]"
+  ],
+  "misconceptions": [
+    "その分野で働く人が、怠けているという意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "jevons-paradox",
+      "type": "contrast",
+      "note": "ボーモルのコスト病は生産性が上がりにくい分野の費用、ジェボンズのパラドックスは効率が上がった資源の消費に注目する。",
+      "common": "生産性や効率の変化が、思わぬ影響を生む",
+      "difference": "ボーモルのコスト病では、生産性が上がらない分野に影響が表れる"
+    }
+  ],
+  "sources": ["nordhaus-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

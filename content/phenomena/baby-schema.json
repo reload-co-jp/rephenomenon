@@ -1,0 +1,61 @@
+{
+  "id": "baby-schema",
+  "slug": "baby-schema",
+  "name": "ベビースキーマ",
+  "reading": "べびーすきーま",
+  "englishName": "Baby schema",
+  "aliases": [
+    {
+      "name": "幼児図式",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Kindchenschema",
+      "type": "synonym",
+      "language": "de"
+    }
+  ],
+  "summary": "大きな頭や目、丸い顔といった赤ちゃんらしい特徴が、かわいいと感じさせ、世話をしたい気持ちを引き出すこと。",
+  "experience": "丸い顔の子犬を見て、思わず声が高くなった。",
+  "categories": ["biology", "psychology"],
+  "tags": ["evolution", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "幼い子や動物の顔と体つき",
+    "mechanism": "弱い子の世話をする行動が、進化の中で有利だったと考えられる"
+  },
+  "description": [
+    "人の赤ちゃんだけでなく、子犬やぬいぐるみ、丸みのあるキャラクターにも「かわいい」を感じます。共通しているのは、頭が大きく、目が大きく、丸いという形の特徴です。"
+  ],
+  "examples": [
+    "前面が丸くてライトの大きい車を、かわいいと感じる。",
+    "長く続くキャラクターの顔が、時代とともに幼くなっていく。"
+  ],
+  "history": [
+    "動物行動学者コンラート・ローレンツが提唱しました。[@glocker-2009]"
+  ],
+  "research": [
+    "2009年の研究は、赤ちゃんの写真の特徴を調整し、赤ちゃんらしさを強めた顔の方が、かわいく、世話をしたいと評価されることを実験で確かめました。[@glocker-2009]"
+  ],
+  "misconceptions": [
+    "かわいく見えるかどうかと、世話や愛情を受けるべきかどうかは関係がありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "imprinting",
+      "type": "related",
+      "note": "どちらもローレンツが論じた、親子の結びつきに関わる働き。ベビースキーマは大人の側、刷り込みは子の側の反応を指す。"
+    },
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "どちらも見た目の特徴が、相手への態度に影響することに関わる。"
+    }
+  ],
+  "sources": ["glocker-2009"],
+  "lastReviewedAt": "2026-12-22"
+}

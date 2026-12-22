@@ -1,0 +1,56 @@
+{
+  "id": "in-group-favoritism",
+  "slug": "in-group-favoritism",
+  "name": "内集団びいき",
+  "reading": "ないしゅうだんびいき",
+  "englishName": "In-group favoritism",
+  "aliases": [
+    {
+      "name": "内集団バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "In-group bias",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "自分の属する集団の人を、他の集団の人より好意的に扱う傾向。",
+  "experience": "同じ高校の出身と知っただけで、急に親しみがわいた。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["social-influence", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "自分の集団と他の集団の扱い",
+    "mechanism": "「私たち」という区別が、仲間への協力を生む"
+  },
+  "description": [
+    "深い付き合いがなくても、「同じ側」だと分かるだけで態度が変わります。出身地、会社、応援するチームなど、区別のきっかけはさまざまです。"
+  ],
+  "examples": [
+    "地元チームの反則は仕方なく、相手の反則は許せない。",
+    "採用面接で、同じ大学の出身者に甘くなる。"
+  ],
+  "history": [
+    "1971年、アンリ・タジフェルらは、あまり意味のない基準で二つに分けただけでも、人は自分の集団に多くの報酬を分けることを示しました。全体の利益より、相手の集団との差を大きくすることが優先される場合もありました。[@tajfel-1971]"
+  ],
+  "research": [
+    "2014年のメタ分析では、仲間により協力する傾向が、小から中程度の大きさで確認されました。協力の差は、よその集団を害したいというより、仲間を優遇することから生じるという見方が支持されました。[@balliet-2014]"
+  ],
+  "misconceptions": [
+    "仲間を好むことと、他の集団を憎むことは同じではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "cross-race-effect",
+      "type": "related",
+      "note": "どちらも自分の属する集団かどうかで違いが現れる。内集団びいきは扱い方、他人種効果は顔の記憶に関わる。"
+    }
+  ],
+  "sources": ["tajfel-1971", "balliet-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "marangoni-effect",
+  "slug": "marangoni-effect",
+  "name": "マランゴニ効果",
+  "reading": "まらんごにこうか",
+  "englishName": "Marangoni effect",
+  "aliases": [
+    {
+      "name": "マランゴニ対流",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ワインの涙",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "グラスの内側に見られる代表的な例の呼び名。"
+    }
+  ],
+  "summary": "液体の表面張力に差があると、張力の弱い方から強い方へ、表面に沿って流れが生じる現象。",
+  "experience": "洗剤を一滴落とすと、浮いた油がさっと逃げた。",
+  "categories": ["physics"],
+  "tags": ["everyday", "nature-observation"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "表面張力に差のある液体の表面",
+    "mechanism": "強く引っ張る方へ、液体が引き寄せられる"
+  },
+  "description": [
+    "液体の表面には、縮もうとする力が働いています。温度や成分の違いで場所ごとに強さが変わると、表面が強い方へ引っ張られ、中の液体も一緒に動きます。"
+  ],
+  "examples": [
+    "グラスのワインを揺らすと、内側をしずくが昇っては落ちる。アルコールが先に蒸発し、表面張力の差が生じるため。",
+    "水に浮かべたこしょうが、洗剤をつけた指を入れると散っていく。"
+  ],
+  "history": [
+    "19世紀のイタリアの物理学者カルロ・マランゴニの名に由来します。1960年には、それまでの研究を整理した論文が『ネイチャー』に掲載されました。[@scriven-sternling-1960]"
+  ],
+  "misconceptions": [
+    "「ワインの涙」は、ワインの品質の良さを示すものではありません。主にアルコールの割合などが関わります。"
+  ],
+  "relations": [
+    {
+      "targetId": "leidenfrost-effect",
+      "type": "related",
+      "note": "どちらも台所で見られる液体の動きに関わる。マランゴニ効果は表面張力の差、ライデンフロスト効果は蒸気の膜による。"
+    }
+  ],
+  "sources": ["scriven-sternling-1960"],
+  "lastReviewedAt": "2026-12-22"
+}

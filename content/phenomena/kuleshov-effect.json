@@ -1,0 +1,46 @@
+{
+  "id": "kuleshov-effect",
+  "slug": "kuleshov-effect",
+  "name": "クレショフ効果",
+  "reading": "くれしょふこうか",
+  "englishName": "Kuleshov effect",
+  "aliases": [],
+  "summary": "同じ無表情の顔でも、前後につなぐ映像によって、違う感情を表しているように見える現象。",
+  "experience": "スープの映像の後では、無表情の男が空腹に見える。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["vision", "perception", "communication"],
+  "classification": ["empirical-effect", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "有名な元の実験の映像は残っておらず、追試の結果も一致していない。"
+  },
+  "profile": {
+    "subject": "映画などで編集された映像の並び",
+    "mechanism": "前後の場面をもとに、表情の意味を補う"
+  },
+  "description": [
+    "映像の意味は一つひとつの場面だけでなく、つなぎ方によっても生まれるという、映画の編集の基本的な考え方です。"
+  ],
+  "history": [
+    "ソビエトの映画監督レフ・クレショフが行ったとされる実験に由来しますが、元の映像は失われています。[@barratt-2016]"
+  ],
+  "research": [
+    "2016年の研究は、36人に24の映像を見せました。参加者は、つないだ場面に合う感情を、他の感情より多く選ぶ傾向がありました。著者らは、何らかの形でクレショフ効果は存在すると結論づけています。一方、視線の動きには、感情の条件による予想した違いが見られませんでした。[@barratt-2016]"
+  ],
+  "relations": [
+    {
+      "targetId": "framing-effect",
+      "type": "similar",
+      "note": "クレショフ効果は前後の映像、フレーミング効果は言葉での示し方によって、同じものの受け取り方が変わる。",
+      "common": "示し方や文脈で意味が変わる",
+      "difference": "クレショフ効果は、顔の表情の読み取りを扱う"
+    },
+    {
+      "targetId": "mcgurk-effect",
+      "type": "related",
+      "note": "どちらも、一緒に示された情報によって受け取り方が変わる。マガーク効果は、口の動きと音声の組み合わせで起こる。"
+    }
+  ],
+  "sources": ["barratt-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "hypercorrection-effect",
+  "slug": "hypercorrection-effect",
+  "name": "過剰修正効果",
+  "reading": "かじょうしゅうせいこうか",
+  "englishName": "Hypercorrection effect",
+  "aliases": [
+    {
+      "name": "ハイパーコレクション効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "自信を持って間違えた答えほど、正解を知った後に正しく直されやすい現象。",
+  "experience": "絶対合っていると思って間違えた問題は、二度と間違えない。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["learning", "memory"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自信のある誤答と、その後の正解",
+    "mechanism": "予想外の間違いに注意が向くという説など"
+  },
+  "description": [
+    "強く信じている誤りほど直しにくいように思えますが、一般的な知識の問題では、反対の結果が見られました。"
+  ],
+  "examples": ["自信満々で答えたクイズの間違いを、いつまでも覚えている。"],
+  "research": [
+    "2001年の研究では、答えとその自信を尋ねた後、正解を伝えました。著者らの予想に反し、自信のあった誤答ほど、後の試験で正しく直されていました。[@butterfield-metcalfe-2001]"
+  ],
+  "misconceptions": [
+    "言語学の「過剰修正」は、正しい言い方をしようとして、かえって誤った言い方をすることで、別の概念です。"
+  ],
+  "relations": [
+    {
+      "targetId": "backfire-effect",
+      "type": "contrast",
+      "note": "過剰修正効果では自信のある誤りほど直り、バックファイア効果では訂正によって誤った考えが強まるとされる。",
+      "common": "誤りを訂正した後の変化を扱う",
+      "difference": "過剰修正効果は知識の問題、バックファイア効果は主に信念や政治的な考えを扱う"
+    },
+    {
+      "targetId": "testing-effect",
+      "type": "related",
+      "note": "どちらも、答えを試すことが学習に役立つことに関わる。過剰修正効果では、間違えた後に正解を知ることが重要になる。"
+    }
+  ],
+  "sources": ["butterfield-metcalfe-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

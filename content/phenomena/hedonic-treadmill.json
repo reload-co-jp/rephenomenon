@@ -1,0 +1,51 @@
+{
+  "id": "hedonic-treadmill",
+  "slug": "hedonic-treadmill",
+  "name": "快楽順応",
+  "reading": "かいらくじゅんのう",
+  "englishName": "Hedonic adaptation",
+  "aliases": [
+    {
+      "name": "ヘドニック・トレッドミル",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Hedonic treadmill",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "良いことや悪いことがあっても、やがてそれに慣れ、幸福感が元の水準に近づいていくという考え。",
+  "experience": "念願の広い部屋も、半年たてばただの家。",
+  "categories": ["psychology"],
+  "tags": ["money", "everyday"],
+  "classification": ["academic-concept", "hypothesis"],
+  "confidence": {
+    "level": "supported",
+    "note": "慣れは広く見られるが、誰もが必ず元の水準に戻るという強い主張には修正が加えられている。"
+  },
+  "profile": {
+    "subject": "出来事の後の幸福感",
+    "mechanism": "新しい状態が基準になり、以前ほど強く感じなくなる"
+  },
+  "description": [
+    "英語の「快楽のトレッドミル」は、走っても前に進まない運動器具にたとえた名前です。収入が増えても、その生活が当たり前になると、喜びは薄れていきます。"
+  ],
+  "examples": [
+    "昇給の喜びは数か月で消え、次の昇給を望むようになる。",
+    "新しいスマートフォンの画面の美しさを、すぐに意識しなくなる。"
+  ],
+  "history": [
+    "1978年の研究では、高額の宝くじに当たった22人の幸福感は、当たっていない人と差がなく、日常のささやかな出来事から得る喜びは小さくなっていました。[@brickman-1978]"
+  ],
+  "research": [
+    "2006年の論文は、それまでの証拠をもとに理論を修正しました。もとの水準は人によって違い、条件によっては変わることもあり、慣れ方にも個人差があるとしています。[@diener-2006]"
+  ],
+  "misconceptions": [
+    "「何をしても幸福は変わらない」という意味ではありません。長く影響の残る出来事もあります。"
+  ],
+  "relations": [],
+  "sources": ["brickman-1978", "diener-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

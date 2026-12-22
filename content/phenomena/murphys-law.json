@@ -1,0 +1,48 @@
+{
+  "id": "murphys-law",
+  "slug": "murphys-law",
+  "name": "マーフィーの法則",
+  "reading": "まーふぃーのほうそく",
+  "englishName": "Murphy's law",
+  "aliases": [],
+  "summary": "「失敗する可能性のあることは、失敗する」という格言。科学的な法則ではない。",
+  "experience": "急いでいるときに限って、信号が全部赤になる。",
+  "categories": ["psychology", "physics"],
+  "tags": ["doubtful", "everyday", "probability", "self-help"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "科学の法則ではなく、経験を皮肉った格言。ただし、トーストの例には物理的な説明がある。"
+  },
+  "profile": {
+    "subject": "日常の失敗や不運",
+    "mechanism": "悪い結果の方が記憶に残りやすいことなど"
+  },
+  "description": [
+    "多くの例は、うまくいった場面を忘れ、困った場面だけを覚えているために、そう感じられるものです。一方、備えの大切さを説く教訓としても使われます。"
+  ],
+  "examples": [
+    "傘を持たない日に限って、雨が降る。",
+    "並ばなかった方の列が、先に進む。"
+  ],
+  "research": [
+    "1995年の論文は、「トーストはバターを塗った面を下にして落ちる」という例を力学的に調べました。通説では五分五分のはずですが、机から落ちるトーストには、幅広い条件で、塗った面を下にして落ちる傾向があることを示しました。原因は、机の高さから落ちる間に回りきれないことです。[@matthews-1995]"
+  ],
+  "misconceptions": [
+    "トーストの例に理由があることは、すべてが悪い方に転ぶことの証拠ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "negativity-bias",
+      "type": "related",
+      "note": "悪い出来事ほど印象に残りやすいことが、マーフィーの法則が当たっていると感じる理由になりうる。"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "法則に合う失敗だけを数えると、当たっているように見える。"
+    }
+  ],
+  "sources": ["matthews-1995"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "psychological-reactance",
+  "slug": "psychological-reactance",
+  "name": "心理的リアクタンス",
+  "reading": "しんりてきりあくたんす",
+  "englishName": "Psychological reactance",
+  "aliases": [
+    {
+      "name": "リアクタンス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "カリギュラ効果",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "禁止されるほど見たくなることを指す日本での通称。"
+    }
+  ],
+  "summary": "自由を脅かされたと感じると、それを取り戻そうとして、反発したり禁止されたことをしたくなったりする働き。",
+  "experience": "「宿題やったの?」と言われた瞬間、やる気が消えた。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["social-influence", "decision-making", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "選ぶ自由への制限",
+    "mechanism": "失われそうな自由を、取り戻そうとする"
+  },
+  "description": [
+    "「絶対に見ないで」と言われると、かえって見たくなります。内容そのものより、選ぶ自由を奪われることへの反発が働いています。"
+  ],
+  "examples": [
+    "強く勧められるほど、その商品を買いたくなくなる。",
+    "立入禁止の札を見て、奥が気になる。"
+  ],
+  "history": [
+    "1966年にジャック・ブレームが理論として提唱しました。[@steindl-2015]"
+  ],
+  "research": [
+    "2015年のレビューは、自由への脅威を感じたときに起こる過程について、その後の研究で多くの知見が得られた一方、未解明の点も残るとしています。[@steindl-2015]"
+  ],
+  "misconceptions": [
+    "単なるへそ曲がりな性格を指す言葉ではありません。誰にでも起こりうる反応として研究されています。"
+  ],
+  "relations": [
+    {
+      "targetId": "streisand-effect",
+      "type": "similar",
+      "note": "心理的リアクタンスは個人の反発、ストライサンド効果は隠そうとした情報がかえって広まる社会的な結果を指す。",
+      "common": "制限しようとすると、逆の結果を招く",
+      "difference": "心理的リアクタンスは心の働き、ストライサンド効果は情報の広まりを表す"
+    }
+  ],
+  "sources": ["steindl-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

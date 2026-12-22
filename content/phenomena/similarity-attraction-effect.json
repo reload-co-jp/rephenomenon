@@ -1,0 +1,53 @@
+{
+  "id": "similarity-attraction-effect",
+  "slug": "similarity-attraction-effect",
+  "name": "類似性魅力効果",
+  "reading": "るいじせいみりょくこうか",
+  "englishName": "Similarity-attraction effect",
+  "aliases": [
+    {
+      "name": "類似性の法則",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "態度や性格などが自分と似ている人に、魅力を感じやすい現象。",
+  "experience": "出身地と好きな音楽が同じで、すぐ打ち解けた。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["social-influence", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "初対面の相手や友人などへの好意",
+    "mechanism": "自分の考えが支持される心地よさなどの説"
+  },
+  "description": ["実際に似ていることと、似ていると感じることは区別されます。"],
+  "examples": ["趣味が同じだと分かり、急に話が弾む。"],
+  "research": [
+    "2008年のメタ分析は、313の研究を統合し、実際の類似性と、似ているという感じ方の両方が、相手への好意と強く関連することを示しました。ただし、実際の類似性の効果は、やり取りが増えると小さくなり、既にある関係では有意ではありませんでした。似ているという感じ方は、既にある関係でも好意と関連していました。[@montoya-2008]"
+  ],
+  "misconceptions": ["似ていれば必ず長続きする、という意味ではありません。"],
+  "relations": [
+    {
+      "targetId": "in-group-favoritism",
+      "type": "similar",
+      "note": "類似性魅力効果は個人の特徴、内集団びいきは同じ集団に属することが、好意や優遇につながる。",
+      "common": "自分と共通点のある人を好む",
+      "difference": "内集団びいきは、似ている点が少なくても、同じ集団に分けられるだけで起こりうる"
+    },
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "related",
+      "note": "どちらも人への好意が高まる条件を扱う。類似性魅力効果は似ていること、単純接触効果は繰り返し接することに注目する。"
+    },
+    {
+      "targetId": "echo-chamber",
+      "type": "related",
+      "note": "似た人とつながりやすいことは、似た意見が集まる環境が生まれる一因になりうる。"
+    }
+  ],
+  "sources": ["montoya-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

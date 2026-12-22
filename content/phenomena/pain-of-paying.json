@@ -1,0 +1,45 @@
+{
+  "id": "pain-of-paying",
+  "slug": "pain-of-paying",
+  "name": "支払いの痛み",
+  "reading": "しはらいのいたみ",
+  "englishName": "Pain of paying",
+  "aliases": [],
+  "summary": "お金を払うときに感じる不快さが、買い物の楽しさを損なうこと。",
+  "experience": "タクシーのメーターが気になって、景色を楽しめない。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "everyday"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "支払いと消費が結びつく場面",
+    "mechanism": "消費しながら支払いを思い出すこと"
+  },
+  "description": [
+    "料金が目の前で増えていくと、サービスを受けている間も支払いを意識します。先に払い終えた旅行では、滞在中の支払いをあまり意識せずに楽しめます。"
+  ],
+  "examples": [
+    "現金よりカードの方が、払った実感が薄い。",
+    "使う量が同じでも、使うたびに払うより定額制の方が気楽に感じる。"
+  ],
+  "research": [
+    "1998年の論文は、支払いの痛みと消費の楽しみの関係を説明する理論を示しました。先に払った消費は、無料のように楽しめるとされます。また、現金は支払いと消費を強く結びつけ、クレジットカードはその結びつきを弱めると論じています。[@prelec-loewenstein-1998]"
+  ],
+  "misconceptions": ["体の痛みではなく、支払いに伴う不快な気持ちのことです。"],
+  "relations": [
+    {
+      "targetId": "mental-accounting",
+      "type": "related",
+      "note": "支払いの痛みは、心の会計の理論の中で、支払いと消費の結びつきを説明する考え方として論じられた。"
+    },
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "支払いの痛みはお金を手放すときの不快さ、損失回避は損失を利益より重く見る傾向を指す。"
+    }
+  ],
+  "sources": ["prelec-loewenstein-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

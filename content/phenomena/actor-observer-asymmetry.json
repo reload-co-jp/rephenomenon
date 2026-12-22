@@ -1,0 +1,56 @@
+{
+  "id": "actor-observer-asymmetry",
+  "slug": "actor-observer-asymmetry",
+  "name": "行為者―観察者バイアス",
+  "reading": "こういしゃかんさつしゃばいあす",
+  "englishName": "Actor–observer asymmetry",
+  "aliases": [
+    {
+      "name": "行為者・観察者バイアス",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Actor–observer bias",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "自分の行動は状況のせい、他人の行動は性格のせいと考えやすいとされる傾向。広く知られるが、近年は疑問視されている。",
+  "experience": "自分の遅刻は電車のせい、相手の遅刻は性格のせい。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "self-perception", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "173の研究をまとめた分析では、全体としての差はほとんど見られなかった。"
+  },
+  "profile": {
+    "subject": "自分と他人の行動の原因",
+    "mechanism": "立場によって見える情報が違う、という説明が知られる"
+  },
+  "description": [
+    "自分が転べば「床が滑る」、他人が転べば「不注意だ」と考える、という説明で紹介されます。直感には合いますが、証拠をまとめると、いつでも成り立つ傾向とはいえません。"
+  ],
+  "examples": ["自分のミスは忙しさで、同僚のミスは注意力で説明する。"],
+  "history": [
+    "1971年にエドワード・ジョーンズとリチャード・ニスベットが提唱した仮説です。[@malle-2006]"
+  ],
+  "research": [
+    "2006年に173の研究をまとめた分析では、平均した差はほぼゼロでした。悪い出来事では仮説どおりの差が、良い出来事では逆の差が見られました。[@malle-2006]"
+  ],
+  "misconceptions": [
+    "教科書にも載る有名な概念ですが、「確立した法則」とまでは言えません。"
+  ],
+  "relations": [
+    {
+      "targetId": "self-serving-bias",
+      "type": "similar",
+      "note": "行為者―観察者バイアスは立場による違い、自己奉仕バイアスは結果の良し悪しによる違いに注目する。",
+      "common": "自分に都合のよい説明が現れることがある",
+      "difference": "行為者―観察者バイアスは自分か他人か、自己奉仕バイアスは成功か失敗かで説明が変わる"
+    }
+  ],
+  "sources": ["malle-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

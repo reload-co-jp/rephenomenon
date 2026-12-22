@@ -1,0 +1,48 @@
+{
+  "id": "telescoping-effect",
+  "slug": "telescoping-effect",
+  "name": "テレスコーピング効果",
+  "reading": "てれすこーぴんぐこうか",
+  "englishName": "Telescoping effect",
+  "aliases": [
+    {
+      "name": "望遠鏡効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "過去の出来事を、実際より最近のことのように思い出す現象。",
+  "experience": "2、3年前だと思ったら、もう5年も前だった。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["memory", "statistics"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "現象は知られているが、時間の感覚が縮むためかどうかは仕組みの説明が分かれる。"
+  },
+  "profile": {
+    "subject": "出来事が起きた時期の記憶",
+    "mechanism": "時期の推定の誤差と、期間外の出来事の混入"
+  },
+  "description": [
+    "望遠鏡で見るように、遠い出来事が近くに感じられることから名づけられました。「この1年に起きたこと」を尋ねる調査では、回答に古い出来事が混じる原因になります。"
+  ],
+  "examples": ["「最近の映画」のつもりで話した作品が、何年も前のものだった。"],
+  "research": [
+    "1989年の研究は、時間の感覚が一方向にゆがむと考えなくても、この現象を説明できるモデルを示しました。最近の出来事ほど覚えていること、時期の誤差が古いほど大きくなること、期間外の出来事が混じることの3つの組み合わせで生じるとしています。[@rubin-baddeley-1989]"
+  ],
+  "relations": [
+    {
+      "targetId": "reminiscence-bump",
+      "type": "related",
+      "note": "どちらも、思い出される出来事の時期に関わる。テレスコーピング効果は時期の誤り、レミニセンス・バンプは思い出の多い時期を扱う。"
+    },
+    {
+      "targetId": "availability-heuristic",
+      "type": "related",
+      "note": "どちらも、記憶の状態が判断に影響する。テレスコーピング効果では、出来事の時期の判断がずれる。"
+    }
+  ],
+  "sources": ["rubin-baddeley-1989"],
+  "lastReviewedAt": "2026-12-22"
+}

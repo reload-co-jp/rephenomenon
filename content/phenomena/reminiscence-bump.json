@@ -1,0 +1,48 @@
+{
+  "id": "reminiscence-bump",
+  "slug": "reminiscence-bump",
+  "name": "レミニセンス・バンプ",
+  "reading": "れみにせんすばんぷ",
+  "englishName": "Reminiscence bump",
+  "aliases": [
+    {
+      "name": "回想のこぶ",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "中高年の人が人生を振り返ると、10代から20代の出来事を特に多く思い出す現象。",
+  "experience": "カラオケで歌うのは、いつも高校時代の曲。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "人生を振り返ったときの思い出",
+    "mechanism": "初めての経験や人生の節目が集中する、などの説がある"
+  },
+  "description": [
+    "年齢ごとに思い出の数をグラフにすると、若い頃の部分がこぶのように盛り上がります。最近の出来事を除けば、最も多く思い出されるのがこの時期です。"
+  ],
+  "examples": [
+    "同窓会で、数十年前の授業の話が細かく出てくる。",
+    "「好きな映画」を挙げると、若い頃に見た作品に集まる。"
+  ],
+  "research": [
+    "68の研究を整理した2018年のレビューでは、おおむね10〜30歳の記憶が多く思い出されることが確かめられました。時期は、思い出させる方法などによって変わります。[@munawar-2018]"
+  ],
+  "misconceptions": [
+    "「若い頃が一番幸せだった」ことを示すものではありません。思い出される数の偏りです。"
+  ],
+  "relations": [
+    {
+      "targetId": "flashbulb-memory",
+      "type": "related",
+      "note": "どちらも自分の体験についての記憶を扱う。レミニセンス・バンプは思い出が集まる時期、フラッシュバルブ記憶は一つの衝撃的な場面に注目する。"
+    }
+  ],
+  "sources": ["munawar-2018"],
+  "lastReviewedAt": "2026-12-22"
+}

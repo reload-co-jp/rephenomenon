@@ -1,0 +1,60 @@
+{
+  "id": "google-effect",
+  "slug": "google-effect",
+  "name": "グーグル効果",
+  "reading": "ぐーぐるこうか",
+  "englishName": "Google effect",
+  "aliases": [
+    {
+      "name": "デジタル健忘",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Digital amnesia",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "後で検索できると思うと、情報そのものより、どこで見つけられるかを覚えやすくなるとされる現象。",
+  "experience": "内容は忘れたが、どのフォルダーにあるかは分かる。",
+  "categories": ["cognition", "psychology", "information-science"],
+  "tags": ["memory", "internet"],
+  "classification": ["empirical-effect", "academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "元の研究の一部は追試で再現されていない。"
+  },
+  "profile": {
+    "subject": "後から調べられる情報",
+    "mechanism": "記憶を外部に預け、探し方の方を覚える"
+  },
+  "description": [
+    "何でもすぐに検索できる今、すべてを覚えておく必要は減りました。頭の中に入れる代わりに、「どこにあるか」を覚えるようになる、という考え方です。"
+  ],
+  "examples": [
+    "家族の電話番号を、一つも言えない。",
+    "調べた料理の分量を覚えず、毎回検索する。"
+  ],
+  "history": [
+    "2011年、ベッツィ・スパロウらは、情報が後から見られると思っている人は、内容を思い出せる割合が低く、保存した場所をよく覚えていたと報告しました。[@sparrow-2011]"
+  ],
+  "research": [
+    "人は以前から、誰が何を知っているかを覚え、記憶を分担してきました。元の研究は、インターネットがその相手になったと解釈しています。[@sparrow-2011]"
+  ],
+  "misconceptions": [
+    "インターネットのせいで記憶力そのものが衰えた、と示した研究ではありません。"
+  ],
+  "limitations": [
+    "2018年に発表された社会科学の大規模な追試では、「難しい質問をされるとコンピューターを思い浮かべる」という実験の結果は再現されませんでした。[@camerer-2018]"
+  ],
+  "relations": [
+    {
+      "targetId": "testing-effect",
+      "type": "related",
+      "note": "グーグル効果は記憶を外部に預けること、テスト効果は自分の記憶から思い出すことが、後の記憶に影響することを扱う。"
+    }
+  ],
+  "sources": ["sparrow-2011", "camerer-2018"],
+  "lastReviewedAt": "2026-12-22"
+}

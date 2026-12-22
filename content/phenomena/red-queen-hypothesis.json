@@ -1,0 +1,48 @@
+{
+  "id": "red-queen-hypothesis",
+  "slug": "red-queen-hypothesis",
+  "name": "赤の女王仮説",
+  "reading": "あかのじょおうかせつ",
+  "englishName": "Red Queen hypothesis",
+  "aliases": [
+    {
+      "name": "赤の女王効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "競い合う生き物どうしは、互いに進化し続けなければ、今の立場を保つことさえできないという考え。",
+  "experience": "対策するたびに相手も強くなり、差が縮まらない。",
+  "categories": ["biology"],
+  "tags": ["evolution"],
+  "classification": ["academic-concept", "hypothesis"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "寄生者と宿主など、競い合う生き物",
+    "mechanism": "一方の適応が、もう一方の新しい適応を促す"
+  },
+  "description": [
+    "名前は『鏡の国のアリス』の赤の女王の「同じ場所にとどまるには、力の限り走り続けなければならない」という趣旨の言葉に由来します。寄生者が新しい攻め方を得れば、宿主は新しい守り方が必要になります。"
+  ],
+  "examples": [
+    "病原体と、それに感染する生き物の守りの働きが、追いかけ合うように変わっていく。"
+  ],
+  "history": ["進化生物学者リー・ヴァン・ヴェーレンが、1973年に提唱しました。"],
+  "research": [
+    "2007年の研究は、池の底の泥に眠っていた、過去の年代のミジンコと寄生者をよみがえらせて組み合わせました。寄生者が、わずか数年のうちに宿主へ素早く適応していたことが示されました。[@decaestecker-2007]"
+  ],
+  "misconceptions": [
+    "進化に目標があるという意味でも、常に「より優れた」生き物になるという意味でもありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "batesian-mimicry",
+      "type": "related",
+      "note": "ベイツ型擬態でも、だます側と見分ける側の間で、互いに影響し合う進化が論じられる。"
+    }
+  ],
+  "sources": ["decaestecker-2007"],
+  "lastReviewedAt": "2026-12-22"
+}

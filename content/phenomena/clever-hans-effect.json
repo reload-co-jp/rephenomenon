@@ -1,0 +1,64 @@
+{
+  "id": "clever-hans-effect",
+  "slug": "clever-hans-effect",
+  "name": "クレバー・ハンス効果",
+  "reading": "くればーはんすこうか",
+  "englishName": "Clever Hans effect",
+  "aliases": [
+    {
+      "name": "賢いハンス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "クレバー・ハンス現象",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "動物や人が、質問者の無意識の合図を読み取り、問題を理解して答えたように見える現象。",
+  "experience": "計算ができる馬は、実は人の顔を見ていた。",
+  "categories": ["psychology", "biology"],
+  "tags": ["expectation", "communication", "data"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "動物や人への実験や質問",
+    "mechanism": "質問者の表情や姿勢に表れる、わずかな合図"
+  },
+  "description": [
+    "答えを知っている人がその場にいると、本人が気づかないうちに正解を伝えてしまうことがあります。"
+  ],
+  "history": [
+    "20世紀の初め、ベルリンの馬ハンスは、ひづめで地面をたたいて計算の答えを示し、評判になりました。後に、質問する人の顔に表れるごく小さな合図を読んでいたことが分かりました。[@samhita-gross-2013]"
+  ],
+  "research": [
+    "この発見から、動物の認知能力の実験では、人と動物が直接顔を合わせないようにする重要性が知られるようになりました。2013年の論文は、この教訓が今も厳密には守られていないと指摘しています。[@samhita-gross-2013]"
+  ],
+  "misconceptions": [
+    "馬の飼い主がだましていたという話ではありません。合図は意図せず出ていました。"
+  ],
+  "relations": [
+    {
+      "targetId": "pygmalion-effect",
+      "type": "similar",
+      "note": "クレバー・ハンス効果は質問者の合図、ピグマリオン効果は教師などの期待が、相手の反応や成果に影響する。",
+      "common": "期待する側の態度が、相手に伝わる",
+      "difference": "クレバー・ハンス効果では、実際の能力が高まるのではなく、合図に反応している"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "賢い馬だという期待があると、別の説明を確かめないまま信じやすくなる。"
+    },
+    {
+      "targetId": "placebo-effect",
+      "type": "related",
+      "note": "どちらも、期待の影響を取り除くための実験の工夫が重要になる。"
+    }
+  ],
+  "sources": ["samhita-gross-2013"],
+  "lastReviewedAt": "2026-12-22"
+}

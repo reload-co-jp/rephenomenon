@@ -1,0 +1,51 @@
+{
+  "id": "speed-reading",
+  "slug": "speed-reading",
+  "name": "速読術",
+  "reading": "そくどくじゅつ",
+  "englishName": "Speed reading",
+  "aliases": [
+    {
+      "name": "速読",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "理解を保ったまま、読む速さを何倍にもできるとされる方法。研究では、速さと理解は引き換えになる。",
+  "experience": "「1冊10分」の講座を受けたのに、内容を覚えていない。",
+  "categories": ["psychology", "linguistics"],
+  "tags": ["self-help", "doubtful", "learning", "language"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "速く読むことはできるが、理解の深さとの引き換えになる。"
+  },
+  "profile": {
+    "subject": "文章を読む速さと理解",
+    "mechanism": "速くすると理解が下がり、読む速さは言葉の力に左右される"
+  },
+  "description": [
+    "必要な部分を拾い読みすることは、目的によっては役立ちます。問題は、「全部理解したまま何倍も速く」という主張です。"
+  ],
+  "research": [
+    "2016年の総説は、読む速さと正確さは引き換えになるとまとめました。1分に約250語から500〜750語へと、2倍や3倍に速めながら、同じように理解することは難しいとしています。理解を保って速く読むには、読む練習を重ね、語彙などの言葉の力を伸ばすことだとしています。[@rayner-2016]"
+  ],
+  "misconceptions": ["読む速さは変えられない、という意味ではありません。"],
+  "limitations": [
+    "語数は英語の文章についてのもので、日本語の文字数にそのまま置き換えることはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "typoglycemia",
+      "type": "related",
+      "note": "どちらも、文章を素早く読むときの処理に関わる。タイポグリセミアも、読む速さが落ちずに済むわけではない。"
+    },
+    {
+      "targetId": "illusion-of-explanatory-depth",
+      "type": "related",
+      "note": "速く目を通した内容を、実際より深く理解したと感じる可能性がある。"
+    }
+  ],
+  "sources": ["rayner-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

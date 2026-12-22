@@ -1,0 +1,14 @@
+{
+  "id": "ugander-2011",
+  "type": "paper",
+  "title": "The Anatomy of the Facebook Social Graph",
+  "authors": [
+    "Johan Ugander",
+    "Brian Karrer",
+    "Lars Backstrom",
+    "Cameron Marlow"
+  ],
+  "publication": "arXiv",
+  "publishedAt": "2011",
+  "doi": "10.48550/arXiv.1111.4503"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "hundredth-monkey-effect",
+  "slug": "hundredth-monkey-effect",
+  "name": "百匹目の猿現象",
+  "reading": "ひゃっぴきめのさるげんしょう",
+  "englishName": "Hundredth monkey effect",
+  "aliases": [
+    {
+      "name": "100匹目の猿現象",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "ある行動をする個体が一定数を超えると、離れた群れにも突然広まるとされる話。事実としては否定されている。",
+  "experience": "「百匹目の猿が洗った瞬間、海の向こうでも…」という話を聞いた。",
+  "categories": ["biology", "sociology"],
+  "tags": ["doubtful", "communication", "evolution"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "もとになった話は事実と異なり、提唱者も後に、わずかな証拠と伝聞に基づくと認めた。"
+  },
+  "profile": {
+    "subject": "群れの中での新しい行動の広まり",
+    "mechanism": "離れた場所に自然に伝わるという主張に、根拠はない"
+  },
+  "description": [
+    "宮崎県の幸島で、サルがイモを洗う行動を身につけたことは事実です。しかし、「百匹目」を境に、離れた島のサルにも一気に伝わったという部分は、作られた話です。"
+  ],
+  "history": [
+    "ライアル・ワトソンが1979年の著書で紹介し、その後、別の著者の本で広まりました。[@carroll-2015]"
+  ],
+  "research": [
+    "1985年にロン・アムンドソンが、もとの資料と話の食い違いを批判しました。ワトソンはこの分析を受け入れ、「自分が作ったたとえ話」で、ごくわずかな証拠と多くの伝聞に基づくと述べました。現地の研究者の河合雅雄も、他の島へのそのような広まりは観察されていないと答えています。[@carroll-2015]"
+  ],
+  "misconceptions": [
+    "動物が仲間から新しい行動を学ぶこと自体は、否定されていません。否定されているのは、接触のない群れに突然伝わるという主張です。"
+  ],
+  "relations": [
+    {
+      "targetId": "bandwagon-effect",
+      "type": "contrast",
+      "note": "百匹目の猿現象は離れた群れに自然に伝わるという根拠のない話、バンドワゴン効果は他の人の選択を知って需要が増えることを指す。",
+      "common": "行う人が増えると、さらに広まるという話である",
+      "difference": "バンドワゴン効果では、他の人の行動を知ることが前提となる"
+    },
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "related",
+      "note": "何度も語られるうちに、根拠の乏しい話が事実のように受け取られることに関わる。"
+    }
+  ],
+  "sources": ["carroll-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

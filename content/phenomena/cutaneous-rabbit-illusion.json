@@ -1,0 +1,49 @@
+{
+  "id": "cutaneous-rabbit-illusion",
+  "slug": "cutaneous-rabbit-illusion",
+  "name": "皮膚ウサギ錯覚",
+  "reading": "ひふうさぎさっかく",
+  "englishName": "Cutaneous rabbit illusion",
+  "aliases": [
+    {
+      "name": "皮膚兎錯覚",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "皮膚の離れた場所を続けて軽くたたくと、触れていない途中の場所もたたかれたように感じる錯覚。",
+  "experience": "手首とひじをたたかれたのに、腕を何かが跳ねていく。",
+  "categories": ["neuroscience", "cognition"],
+  "tags": ["perception", "illusion"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "錯覚は1972年から知られるが、最初の報告の時点では理論的な説明はついていなかった。"
+  },
+  "profile": {
+    "subject": "離れた場所への素早い連続した刺激",
+    "mechanism": "位置と時間の情報が、脳の中でまとめて処理される"
+  },
+  "description": [
+    "手首を数回、続けてひじの近くを数回たたくと、小さなウサギが腕を跳ねていくように感じられることから、この名があります。"
+  ],
+  "research": [
+    "1972年の報告では、離れた場所に続けて刺激を与えると、実際に触れた点の間にも、いくつもの刺激を感じることが示されました。当時、理論的な仕組みは分かっておらず、起こる条件の一部が示されました。[@geldard-sherrick-1972]"
+  ],
+  "relations": [
+    {
+      "targetId": "flash-lag-effect",
+      "type": "similar",
+      "note": "皮膚ウサギ錯覚は触れた場所、フラッシュラグ効果は光の見えた場所が、実際とずれる。",
+      "common": "短い時間に続く刺激で、位置の感じ方が変わる",
+      "difference": "皮膚ウサギ錯覚は触覚、フラッシュラグ効果は視覚で起こる"
+    },
+    {
+      "targetId": "rubber-hand-illusion",
+      "type": "related",
+      "note": "どちらも、触れられた場所の感じ方が、実際とずれる錯覚。"
+    }
+  ],
+  "sources": ["geldard-sherrick-1972"],
+  "lastReviewedAt": "2026-12-22"
+}

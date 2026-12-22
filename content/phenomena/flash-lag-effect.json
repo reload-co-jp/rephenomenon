@@ -1,0 +1,49 @@
+{
+  "id": "flash-lag-effect",
+  "slug": "flash-lag-effect",
+  "name": "フラッシュラグ効果",
+  "reading": "ふらっしゅらぐこうか",
+  "englishName": "Flash-lag effect",
+  "aliases": [
+    {
+      "name": "フラッシュラグ錯視",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "動いているものと同じ位置で一瞬光ったものが、動いているものより遅れた位置に見える錯視。",
+  "experience": "真横で光ったはずなのに、後ろにずれて見える。",
+  "categories": ["cognition", "neuroscience"],
+  "tags": ["vision", "illusion", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "錯覚は確立しているが、仕組みには複数の説がある。"
+  },
+  "profile": {
+    "subject": "動くものと、一瞬だけ示される光",
+    "mechanism": "動きの予測、処理時間の差、後からの情報の統合などの説"
+  },
+  "description": [
+    "動くものと光が、実際には同じ位置にそろっていても、ずれて見えます。脳が、今この瞬間の位置をどう決めているのかを調べる手がかりになります。"
+  ],
+  "research": [
+    "2000年の研究は、動きを先読みするという説や、処理の速さの差によるという説に合わない結果を示しました。光った後のおよそ80ミリ秒の間に起きたことが、光った瞬間の見え方を決めるという説を提案しています。[@eagleman-2000]"
+  ],
+  "relations": [
+    {
+      "targetId": "chronostasis",
+      "type": "similar",
+      "note": "フラッシュラグ効果は動くものの位置、クロノスタシスは見たものの時間の長さについて、見え方が実際とずれる。",
+      "common": "脳が、感覚の情報を後から整えて見え方を作る例とされる",
+      "difference": "フラッシュラグ効果は位置、クロノスタシスは時間のずれを扱う"
+    },
+    {
+      "targetId": "motion-aftereffect",
+      "type": "related",
+      "note": "どちらも動きの知覚に関わる錯視。フラッシュラグ効果は位置のずれ、運動残効は止まったものの見かけの動きを指す。"
+    }
+  ],
+  "sources": ["eagleman-2000"],
+  "lastReviewedAt": "2026-12-22"
+}

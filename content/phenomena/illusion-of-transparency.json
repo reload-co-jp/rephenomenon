@@ -1,0 +1,53 @@
+{
+  "id": "illusion-of-transparency",
+  "slug": "illusion-of-transparency",
+  "name": "透明性の錯覚",
+  "reading": "とうめいせいのさっかく",
+  "englishName": "Illusion of transparency",
+  "aliases": [],
+  "summary": "自分の考えや感情が、実際以上に相手に見抜かれていると感じる傾向。",
+  "experience": "緊張しているのが、全員に伝わっている気がする。",
+  "categories": ["psychology"],
+  "tags": ["self-perception", "communication", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分の内面が相手に伝わる程度",
+    "mechanism": "自分の感覚を出発点に、相手の視点への調整が足りない"
+  },
+  "description": [
+    "自分には自分の感情がはっきり分かります。その強い実感を基準にするため、相手にも見えているはずだと考えすぎてしまいます。"
+  ],
+  "examples": [
+    "発表中の緊張が、聴衆には思うほど伝わっていない。",
+    "不満は態度で伝わったと思ったが、相手は気づいていなかった。"
+  ],
+  "research": [
+    "1998年の研究では、うそをついた人は、自分のうそが見破られる可能性を高く見積もりすぎました。嫌悪感も、本人が思うほど周りには伝わっていませんでした。[@gilovich-1998]"
+  ],
+  "relations": [
+    {
+      "targetId": "spotlight-effect",
+      "type": "similar",
+      "note": "透明性の錯覚は内面、スポットライト効果は外見や行動が、周囲に気づかれる程度を高く見積もる。",
+      "common": "自分が思うほど、周囲は気づいていない",
+      "difference": "透明性の錯覚は、目に見えない考えや感情を扱う"
+    },
+    {
+      "targetId": "curse-of-knowledge",
+      "type": "similar",
+      "note": "透明性の錯覚は自分の感情、知識の呪いは自分の知識を、相手も分かっていると見積もりすぎる。",
+      "common": "自分の視点から離れて相手を想像しにくい",
+      "difference": "透明性の錯覚は内面が伝わること、知識の呪いは相手の知識を扱う"
+    },
+    {
+      "targetId": "anchoring",
+      "type": "related",
+      "note": "透明性の錯覚は、自分の経験を出発点にして調整が足りなくなるためだと説明されている。"
+    }
+  ],
+  "sources": ["gilovich-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

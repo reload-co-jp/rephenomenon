@@ -1,0 +1,57 @@
+{
+  "id": "omission-bias",
+  "slug": "omission-bias",
+  "name": "不作為バイアス",
+  "reading": "ふさくいばいあす",
+  "englishName": "Omission bias",
+  "aliases": [
+    {
+      "name": "省略バイアス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "行動して生じる害を、行動しなかったために生じる害よりも、重く見てしまう傾向。",
+  "experience": "何かして失敗するくらいなら、何もしない方がましに思える。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["judgment", "decision-making", "medicine"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "行動した場合としなかった場合の害",
+    "mechanism": "「する」と「しない」の区別を、関係のない場面にも当てはめる"
+  },
+  "description": [
+    "結果の害が同じか、むしろ何もしない方が害が大きい場合でも、自分の行動が害の原因になることを避けたくなる傾向です。"
+  ],
+  "examples": [
+    "新しいやり方の小さな危険を恐れ、危険の大きい今のやり方を続ける。"
+  ],
+  "research": [
+    "1990年の研究では、架空の子どもへの予防接種について尋ねました。病気で死亡する危険の方がずっと大きくても、接種そのものが死亡を起こしうる場合、参加者は接種をためらいました。[@ritov-baron-1990]"
+  ],
+  "misconceptions": [
+    "何もしないことも、選択の一つです。その結果も、行動した場合と同じように比べる必要があります。"
+  ],
+  "limitations": [
+    "この研究は架空の設定での判断を調べたもので、実際の予防接種の危険の大きさを示すものではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "status-quo-bias",
+      "type": "similar",
+      "note": "不作為バイアスは行動しないこと、現状維持バイアスは今の状態を選び続けることに注目する。",
+      "common": "結果として、何も変えない選択につながる",
+      "difference": "不作為バイアスは、行動による害と行動しないことによる害の重みの違いを扱う"
+    },
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "損失回避は損失と利益の重みの違い、不作為バイアスは行動と不作為による害の重みの違いを扱う。"
+    }
+  ],
+  "sources": ["ritov-baron-1990"],
+  "lastReviewedAt": "2026-12-22"
+}

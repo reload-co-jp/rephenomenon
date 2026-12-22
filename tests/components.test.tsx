@@ -67,8 +67,11 @@ describe("getOnwardPaths", () => {
 
 describe("PhenomenonExplorer", () => {
   it("検索語で絞り込み、一致した名称の種類を示してURLに残す", () => {
-    render(<PhenomenonExplorer entries={getSearchEntries()} />)
-    expect(screen.getByRole("status")).toHaveTextContent("50件の現象")
+    const entries = getSearchEntries()
+    render(<PhenomenonExplorer entries={entries} />)
+    expect(screen.getByRole("status")).toHaveTextContent(
+      `${entries.length}件の現象`
+    )
     fireEvent.change(screen.getByLabelText("検索語"), {
       target: { value: "フォアラー効果" },
     })
@@ -81,16 +84,23 @@ describe("PhenomenonExplorer", () => {
   })
 
   it("関係性の種類で絞り込める", () => {
-    render(<PhenomenonExplorer entries={getSearchEntries()} />)
+    const entries = getSearchEntries()
+    const expected = entries
+      .filter(({ id }) =>
+        getRelations(id).some(({ role }) => role === "broader")
+      )
+      .map(({ name }) => name)
+    render(<PhenomenonExplorer entries={entries} />)
     fireEvent.change(screen.getByLabelText("他の現象との関係"), {
       target: { value: "broader" },
     })
-    expect(
-      screen.getAllByRole("article").map((card) => card.textContent)
-    ).toEqual([
-      expect.stringContaining("ピグマリオン効果"),
-      expect.stringContaining("マンデラ効果"),
-    ])
+    const names = screen
+      .getAllByRole("article")
+      .map((card) => within(card).getByRole("link").textContent)
+    expect(names).toHaveLength(expected.length)
+    expect(names).toEqual(expect.arrayContaining(expected))
+    expect(names).toContain("マンデラ効果")
+    expect(names.length).toBeLessThan(entries.length)
   })
 
   it("曖昧な名称では複数の候補を知らせる", () => {

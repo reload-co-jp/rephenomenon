@@ -1,0 +1,53 @@
+{
+  "id": "asmr",
+  "slug": "asmr",
+  "name": "ASMR",
+  "reading": "えーえすえむあーる",
+  "englishName": "Autonomous sensory meridian response",
+  "aliases": [
+    {
+      "name": "自律感覚絶頂反応",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "ささやき声などを見聞きしたとき、頭や首の後ろに、心地よいぞわぞわした感覚が生じる反応。",
+  "experience": "ささやき声の動画で、頭の後ろがぞわっとして眠くなる。",
+  "categories": ["psychology", "neuroscience"],
+  "tags": ["light-and-sound", "internet", "perception"],
+  "classification": ["empirical-effect", "internet-origin"],
+  "confidence": {
+    "level": "supported",
+    "note": "体験の報告は多いが、学術的な研究は比較的新しい。"
+  },
+  "profile": {
+    "subject": "特定の音や映像への感覚の反応",
+    "mechanism": "詳しい仕組みは分かっていない"
+  },
+  "description": [
+    "感じる人と感じない人がいます。動画サイトには、この感覚を起こすことを目的とした作品が多くあります。"
+  ],
+  "examples": ["髪を切るはさみの音や、紙をめくる音が心地よい。"],
+  "research": [
+    "2015年の研究は、きっかけとして、ささやき声、自分に向けられた気づかい、はっきりした細かな音、ゆっくりした動きなどを挙げました。気分の落ち込みや慢性の痛みが、一時的に和らいだという報告もありました。参加者の5.9%に共感覚があり、著者らは両者の関係の可能性を指摘しています。[@barratt-davis-2015]"
+  ],
+  "limitations": [
+    "この研究は、ASMRを体験する人の自己申告に基づいています。治療としての効果を確かめたものではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "synesthesia",
+      "type": "related",
+      "note": "ASMRを体験する人の中に共感覚を持つ人が多い可能性が、研究で指摘されている。"
+    },
+    {
+      "targetId": "earworm",
+      "type": "contrast",
+      "note": "ASMRは音などがきっかけで体に感じる反応、イヤーワームは頭の中で音楽が繰り返される現象を指す。",
+      "common": "音をきっかけに、意図せず生じる体験である",
+      "difference": "ASMRは肌の感覚、イヤーワームは頭の中の音として体験される"
+    }
+  ],
+  "sources": ["barratt-davis-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "weather-pain",
+  "slug": "weather-pain",
+  "name": "天気痛",
+  "reading": "てんきつう",
+  "englishName": "Weather-related pain",
+  "aliases": [
+    {
+      "name": "気象痛",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "天気の変化で、頭痛や関節の痛みが強まるとされる現象。研究の結果は一致していない。",
+  "experience": "古傷がうずくと、雨が降る気がする。",
+  "categories": ["biology", "nature"],
+  "tags": ["doubtful", "medicine", "everyday"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "天気と痛みの弱い関係を示す研究と、関係が見られない研究がある。"
+  },
+  "profile": {
+    "subject": "天気の変化と慢性的な痛み",
+    "mechanism": "気圧や湿度の影響などの説があるが、確立していない"
+  },
+  "description": [
+    "多くの人が天気と痛みの関係を感じています。一方、調べ方によって、関係が見られたり、見られなかったりします。"
+  ],
+  "research": [
+    "2017年の研究は、米国の高齢者の約1167万回の受診の記録と、雨の記録を比べました。雨の日に、関節や背中の痛みでの受診が増えるという関係は見られませんでした。著者らは、痛みの強さを含む詳しいデータがあれば、関係が見つかる可能性は残るとしています。[@jena-2017]",
+    "2019年の研究では、2658人が15か月にわたり、スマートフォンで痛みを記録しました。湿度、気圧、風速と痛みの間に、小さいながらも有意な関係が見られました。[@dixon-2019]"
+  ],
+  "misconceptions": ["感じている痛みが、思い込みだという意味ではありません。"],
+  "limitations": [
+    "この項目は医療の助言ではありません。痛みが続く場合は、医療機関に相談してください。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "痛んだ雨の日は覚えやすく、痛まなかった雨の日は忘れやすいため、関係を実際より強く感じる可能性がある。"
+    }
+  ],
+  "sources": ["jena-2017", "dixon-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

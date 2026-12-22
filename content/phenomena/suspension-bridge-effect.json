@@ -1,0 +1,55 @@
+{
+  "id": "suspension-bridge-effect",
+  "slug": "suspension-bridge-effect",
+  "name": "吊り橋効果",
+  "reading": "つりばしこうか",
+  "englishName": "Suspension bridge effect",
+  "aliases": [
+    {
+      "name": "吊り橋理論",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "恐怖や緊張による胸の高鳴りを、一緒にいる相手への魅力と取り違えるとされる現象。",
+  "experience": "怖い体験を一緒にした人が、気になり始める。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "everyday"],
+  "classification": ["academic-concept", "popular-term"],
+  "confidence": {
+    "level": "contested",
+    "note": "元の実験は有名だが、恋愛感情が必ず生まれるという一般的な説明は、実験の結果を超えている。"
+  },
+  "profile": {
+    "subject": "恐怖や緊張を感じる場面での対人魅力",
+    "mechanism": "体の興奮の原因を取り違えるという説"
+  },
+  "description": [
+    "日本では、「怖い場所に一緒に行くと恋に落ちる」という形で広く知られています。"
+  ],
+  "research": [
+    "1974年の研究では、怖さを感じる吊り橋と、怖くない橋で、男性の通行人に女性の調査者が声をかけました。吊り橋の人の方が、書いた物語に性的な内容が多く、後で調査者に連絡しようとする傾向も強く見られました。調査者が男性の場合、橋による差はありませんでした。[@dutton-aron-1974]"
+  ],
+  "misconceptions": [
+    "恋愛感情が生まれたことを確かめた実験ではありません。測ったのは、物語の内容と、連絡しようとする行動です。"
+  ],
+  "limitations": [
+    "対象は、異性の調査者に出会った男性の通行人です。他の組み合わせや、長く続く関係に当てはまるとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "related",
+      "note": "どちらも人への好意に関わる説明として知られる。吊り橋効果は緊張、単純接触効果は繰り返し接することに注目する。"
+    },
+    {
+      "targetId": "fundamental-attribution-error",
+      "type": "contrast",
+      "note": "吊り橋効果は自分の胸の高鳴り、根本的な帰属の誤りは他人の行動の原因を見誤る。",
+      "common": "原因を取り違える",
+      "difference": "吊り橋効果では、状況から生じた興奮を相手のためだと考える"
+    }
+  ],
+  "sources": ["dutton-aron-1974"],
+  "lastReviewedAt": "2026-12-22"
+}

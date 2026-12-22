@@ -1,0 +1,59 @@
+{
+  "id": "scarcity-effect",
+  "slug": "scarcity-effect",
+  "name": "希少性効果",
+  "reading": "きしょうせいこうか",
+  "englishName": "Scarcity effect",
+  "aliases": [
+    {
+      "name": "希少性の原理",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "手に入りにくいものほど、価値が高く、魅力的に感じられる現象。",
+  "experience": "「残り1点」と見た途端、急に欲しくなる。",
+  "categories": ["psychology", "economics"],
+  "tags": ["money", "judgment", "social-influence"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "数や機会が限られたもの",
+    "mechanism": "手に入りにくさを価値の手がかりにする"
+  },
+  "description": [
+    "品物そのものは同じでも、数が少ない、もうすぐ終わる、といった情報が加わるだけで、価値の感じ方が変わります。"
+  ],
+  "examples": [
+    "期間限定の味を、定番の味より先に選ぶ。",
+    "在庫が残りわずかと表示され、比較をやめて買う。"
+  ],
+  "research": [
+    "1975年の実験では、クッキーの数が少ないと、多いときより望ましいと評価されました。初めから少ない場合よりも、多かったものが減った場合の方が価値は高く、事故ではなく人気のために減った場合の方が高く評価されました。[@worchel-1975]",
+    "1991年には、希少性が価値を高めるという理論の検証研究を統合したメタ分析が、マーケティングの分野で報告されました。[@lynn-1991]"
+  ],
+  "misconceptions": ["数が少ないことは、品質が高いことの証拠ではありません。"],
+  "relations": [
+    {
+      "targetId": "psychological-reactance",
+      "type": "related",
+      "note": "希少性効果は手に入りにくいものの価値が上がること、心理的リアクタンスは自由を制限されたときの反発を指す。"
+    },
+    {
+      "targetId": "social-proof",
+      "type": "related",
+      "note": "人気で品薄になったものが魅力的に見えるとき、希少性と他の人の選択の両方が手がかりになる。"
+    },
+    {
+      "targetId": "snob-effect",
+      "type": "similar",
+      "note": "希少性効果は手に入りにくさ全般、スノッブ効果は他の人が多く買うことによる需要の減少に注目する。",
+      "common": "少ないことが魅力につながる",
+      "difference": "スノッブ効果は、他の人と違うものを持ちたいという需要の動きを指す"
+    }
+  ],
+  "sources": ["worchel-1975", "lynn-1991"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cheerleader-effect",
+  "slug": "cheerleader-effect",
+  "name": "チアリーダー効果",
+  "reading": "ちありーだーこうか",
+  "englishName": "Cheerleader effect",
+  "aliases": [],
+  "summary": "一人でいるときより、集団の中にいるときの方が、人の顔が魅力的に見える現象。",
+  "experience": "集合写真だと、みんな素敵に見える。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["vision", "perception", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "集団の中にいる個人の顔",
+    "mechanism": "顔が集団の平均へ引き寄せられて知覚されるという説"
+  },
+  "description": [
+    "同じ顔写真でも、一枚だけで見る場合と、数人の写真の中で見る場合では、評価が変わることがあります。"
+  ],
+  "examples": ["集合写真では魅力的に見えた人の印象が、個人写真では少し違う。"],
+  "research": [
+    "2014年に発表された5つの実験は、集団の中の顔が、一人だけで示された顔より魅力的に評価されることを示しました。著者らは、視覚が集団の顔の平均を自動的に捉え、一人ひとりの顔がその平均に寄って見え、平均的な顔は魅力的に感じられるためだと提案しました。[@walker-vul-2014]"
+  ],
+  "misconceptions": [
+    "名前に「チアリーダー」とありますが、特定の職業や性別だけの現象ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "similar",
+      "note": "チアリーダー効果は周りの人の顔、ハロー効果は本人の目立つ特徴が、人の評価を変える。",
+      "common": "人の評価が、直接関係のない情報に影響される",
+      "difference": "チアリーダー効果は、集団の中で見たときの顔の見え方を扱う"
+    },
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "related",
+      "note": "どちらも魅力の感じ方を変える。チアリーダー効果は集団の中で見ること、単純接触効果は繰り返し接することが関わる。"
+    }
+  ],
+  "sources": ["walker-vul-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

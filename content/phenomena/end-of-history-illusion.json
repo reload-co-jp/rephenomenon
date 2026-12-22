@@ -1,0 +1,51 @@
+{
+  "id": "end-of-history-illusion",
+  "slug": "end-of-history-illusion",
+  "name": "歴史の終わり錯覚",
+  "reading": "れきしのおわりさっかく",
+  "englishName": "End of history illusion",
+  "aliases": [
+    {
+      "name": "歴史の終わり幻想",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "これまで自分は大きく変わったと思う一方で、これからはあまり変わらないと考える傾向。",
+  "experience": "10年前の趣味は恥ずかしいが、今の趣味は一生ものだと思う。",
+  "categories": ["psychology"],
+  "tags": ["self-perception", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分の性格や価値観、好みの変化",
+    "mechanism": "今の自分を完成した姿と捉える"
+  },
+  "description": [
+    "過去の変化は認めるのに、未来の変化は小さく見積もる傾向です。"
+  ],
+  "examples": [
+    "今好きな歌手の公演なら、10年後でも高いお金を払って行くと思う。"
+  ],
+  "research": [
+    "2013年の研究は、18歳から68歳までの1万9000人以上の性格、価値観、好みを調べました。若者も中年も高齢者も、過去には大きく変わったが、今後はあまり変わらないと考えていました。この傾向のため、今の好みを将来楽しむ機会に、お金を払いすぎることも示されました。[@quoidbach-2013]"
+  ],
+  "relations": [
+    {
+      "targetId": "impact-bias",
+      "type": "related",
+      "note": "どちらも将来の自分についての予測に関わる。歴史の終わり錯覚は自分の変化、インパクト・バイアスは感情の強さや長さを見誤る。"
+    },
+    {
+      "targetId": "present-bias",
+      "type": "contrast",
+      "note": "歴史の終わり錯覚は将来の自分の変化を小さく見ること、現在バイアスは今の利益を重く見ることを指す。",
+      "common": "今を基準に将来を考える",
+      "difference": "歴史の終わり錯覚は予測、現在バイアスは利益の重みに関わる"
+    }
+  ],
+  "sources": ["quoidbach-2013"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "emotional-intelligence",
+  "slug": "emotional-intelligence",
+  "name": "EQ（感情知能）",
+  "reading": "いーきゅー",
+  "englishName": "Emotional intelligence",
+  "aliases": [
+    {
+      "name": "心の知能指数",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "感情知性",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分や他人の感情を理解し、扱う能力。仕事の成果との関連はあるが、成功を決めるほど強くはない。",
+  "experience": "「成功の8割はEQで決まる」と本の帯にあった。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "work", "personality"],
+  "classification": ["academic-concept", "popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "仕事の成果との関連は報告されているが、「成功の大部分を決める」という主張を支えるほど強くはない。"
+  },
+  "profile": {
+    "subject": "感情の理解や扱い方と、仕事の成果",
+    "mechanism": "測り方によって、能力や性格の異なる面を捉える"
+  },
+  "description": [
+    "ダニエル・ゴールマンの1995年の著書で、広く知られるようになりました。IQのように、一つの決まった測り方があるわけではありません。"
+  ],
+  "research": [
+    "2011年のメタ分析は、EQの測り方を3つに分けました。仕事の成果との相関は、いずれも0.24から0.30でした。著者らは、EQの全体としての妥当性を支持する結果だとしています。[@oboyle-2011]"
+  ],
+  "misconceptions": [
+    "相関が0.3でも、それだけで説明できる成果の違いは1割ほどです。「成功の8割を決める」という話とは、大きな隔たりがあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "grit",
+      "type": "similar",
+      "note": "EQは感情の扱い方、グリットは粘り強さが、成功の鍵として紹介される。",
+      "common": "能力や知能以外の成功の要因として、本で広まった",
+      "difference": "EQは感情、グリットは長期の努力に注目する"
+    },
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "成功した人は感情の扱いも上手だと評価されやすく、EQの印象が成功に引きずられる可能性がある。"
+    }
+  ],
+  "sources": ["oboyle-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

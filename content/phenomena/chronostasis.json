@@ -1,0 +1,51 @@
+{
+  "id": "chronostasis",
+  "slug": "chronostasis",
+  "name": "クロノスタシス",
+  "reading": "くろのすたしす",
+  "englishName": "Chronostasis",
+  "aliases": [
+    {
+      "name": "止まった時計の錯覚",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Stopped-clock illusion",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "時計に目を向けた瞬間、最初の1秒が長く感じられ、秒針が止まったように見える錯覚。",
+  "experience": "時計を見た瞬間、秒針が止まっていた気がした。",
+  "categories": ["cognition", "neuroscience"],
+  "tags": ["vision", "illusion", "perception", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "素早く視線を動かした直後の時間",
+    "mechanism": "目を動かしている間の空白を、移した先の映像で埋める"
+  },
+  "description": [
+    "ふと時計を見ると、秒針がなかなか動かず、「壊れた?」と思った途端に動き出す。時計のせいではなく、視線を動かしたときに脳が行う補正によるものです。"
+  ],
+  "examples": ["信号機に目を移すと、点滅の最初の間隔だけ長く感じる。"],
+  "mechanism": [
+    "素早く目を動かしている間、視界はぶれているはずですが、私たちはそれを意識しません。脳は、移した先に見えたものを、目が動き始める直前から見ていたかのように、時間をさかのぼって延ばすと考えられています。[@yarrow-2001]"
+  ],
+  "research": [
+    "2001年の研究は、この補正は目を動かすたびに起きているが、時計のような時間の基準があるときだけ気づく、と説明しています。目を動かす間に対象が予想外に動くと、錯覚は消えました。[@yarrow-2001]"
+  ],
+  "misconceptions": ["実際に時間の流れが変わったわけではありません。"],
+  "relations": [
+    {
+      "targetId": "change-blindness",
+      "type": "related",
+      "note": "どちらも、途切れのない視界が脳によって組み立てられていることをうかがわせる。"
+    }
+  ],
+  "sources": ["yarrow-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

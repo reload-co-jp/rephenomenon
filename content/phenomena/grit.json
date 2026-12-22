@@ -1,0 +1,57 @@
+{
+  "id": "grit",
+  "slug": "grit",
+  "name": "グリット",
+  "reading": "ぐりっと",
+  "englishName": "Grit",
+  "aliases": [
+    {
+      "name": "やり抜く力",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "長期の目標に向けた情熱と粘り強さ。成功の決め手とされるが、研究では関連は中程度にとどまる。",
+  "experience": "「成功するのは、才能より、やり抜く力」と本で読んだ。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "doubtful", "work", "personality"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "成果との関連はあるが、これまでの性格の概念と大きく重なるとされる。"
+  },
+  "profile": {
+    "subject": "長く続ける努力と、成績や継続",
+    "mechanism": "粘り強さが、練習や継続を支えるという説"
+  },
+  "description": [
+    "アンジェラ・ダックワースの研究と著書で知られるようになりました。努力の粘り強さと、関心の一貫性の2つから成るとされます。"
+  ],
+  "research": [
+    "2017年のメタ分析は、88の標本、6万6807人の結果をまとめました。成績や継続との関連は中程度でした。また、まじめさや勤勉さを表す「誠実性」と非常に強く関連し、別の性質といえるかに疑問が示されました。成果をよりよく予測したのは、関心の一貫性より努力の粘り強さでした。グリットを高める取り組みの効果は、弱い可能性があるとしています。[@crede-2017]"
+  ],
+  "misconceptions": [
+    "成功しないのは、やり抜く力が足りないからだ、とは言えません。環境や機会などの影響もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "ten-thousand-hour-rule",
+      "type": "related",
+      "note": "どちらも、成功の理由として努力を強調し、本などで広まった。研究では、努力だけで説明できない部分が示されている。"
+    },
+    {
+      "targetId": "survivorship-bias",
+      "type": "related",
+      "note": "やり抜いて成功した人だけを見ると、やり抜いても成功しなかった人を見落とす。"
+    },
+    {
+      "targetId": "sunk-cost-effect",
+      "type": "contrast",
+      "note": "グリットは長期の目標への粘り強さ、サンクコスト効果は戻らない費用のためにやめられなくなることを指す。",
+      "common": "物事を続けることに関わる",
+      "difference": "サンクコスト効果では、続ける理由が過去の支出にある"
+    }
+  ],
+  "sources": ["crede-2017"],
+  "lastReviewedAt": "2026-12-22"
+}

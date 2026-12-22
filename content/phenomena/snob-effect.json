@@ -1,0 +1,42 @@
+{
+  "id": "snob-effect",
+  "slug": "snob-effect",
+  "name": "スノッブ効果",
+  "reading": "すのっぶこうか",
+  "englishName": "Snob effect",
+  "aliases": [],
+  "summary": "多くの人が持つようになると、かえってその商品を欲しくなくなる現象。",
+  "experience": "好きだった無名のバンドが売れて、少し冷めた。",
+  "categories": ["economics", "sociology"],
+  "tags": ["money", "social-influence"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "希少さや独自性に魅力のある商品",
+    "mechanism": "他の人と違うものを持ちたい"
+  },
+  "description": [
+    "限定品や、知る人ぞ知る店に引かれるのは、他の人と違っていたいからかもしれません。誰もが持つようになると、その魅力は薄れてしまいます。"
+  ],
+  "examples": [
+    "「数量限定」と聞いて、急に欲しくなる。",
+    "友人と同じ服だと分かり、着るのをやめる。"
+  ],
+  "history": [
+    "1950年、ハーヴェイ・ライベンシュタインが、バンドワゴン効果やヴェブレン効果と並べて、需要の理論の中で整理しました。[@leibenstein-1950]"
+  ],
+  "misconceptions": [
+    "気取った人だけの現象ではありません。他の人と違うものを選びたい気持ちは、身近な買い物にも現れます。"
+  ],
+  "relations": [
+    {
+      "targetId": "psychological-reactance",
+      "type": "related",
+      "note": "どちらも手に入りにくいものへの魅力に関わる。スノッブ効果は他の人との違い、心理的リアクタンスは自由の制限への反発による。"
+    }
+  ],
+  "sources": ["leibenstein-1950"],
+  "lastReviewedAt": "2026-12-22"
+}

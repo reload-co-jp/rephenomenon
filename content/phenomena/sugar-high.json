@@ -1,0 +1,44 @@
+{
+  "id": "sugar-high",
+  "slug": "sugar-high",
+  "name": "シュガーハイ",
+  "reading": "しゅがーはい",
+  "englishName": "Sugar high",
+  "aliases": [],
+  "summary": "砂糖をとると、子どもが興奮して落ち着かなくなるとされる説。比較した試験では支持されていない。",
+  "experience": "誕生日会でケーキを食べた後、子どもたちが大騒ぎする。",
+  "categories": ["psychology", "biology"],
+  "tags": ["doubtful", "expectation", "everyday"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "二重盲検の試験で、砂糖が子どもの行動に影響する証拠は見られなかった。"
+  },
+  "profile": {
+    "subject": "砂糖の摂取と子どもの行動",
+    "mechanism": "にぎやかな場面で甘いものを食べることや、大人の予想"
+  },
+  "description": [
+    "誕生日会や祭りなど、もともと興奮しやすい場面で甘いものを食べることが多いため、砂糖のせいに見えやすいと考えられます。"
+  ],
+  "research": [
+    "1994年の試験では、砂糖の多い食事と、人工甘味料を使った食事を、本人にも家族にも知らせずに3週間ずつ続けました。親が砂糖に敏感だと言う子どもでも、39項目の行動や知能の指標に、有意な差はありませんでした。[@wolraich-1994]"
+  ],
+  "misconceptions": [
+    "砂糖をいくらとっても健康に問題がない、という意味ではありません。調べたのは、行動と認知能力への影響です。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "砂糖で興奮すると予想していると、騒ぐ様子が目につきやすい。"
+    },
+    {
+      "targetId": "placebo-effect",
+      "type": "related",
+      "note": "どちらも、何をとったかを知らせずに比べることで、予想の影響を取り除く必要がある。"
+    }
+  ],
+  "sources": ["wolraich-1994"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "normalcy-bias",
+  "slug": "normalcy-bias",
+  "name": "正常性バイアス",
+  "reading": "せいじょうせいばいあす",
+  "englishName": "Normalcy bias",
+  "aliases": [
+    {
+      "name": "正常化の偏見",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "日常性バイアス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "異常な事態に直面しても、「いつもの範囲だ」と受け止め、危険を小さく見積もる傾向。",
+  "experience": "非常ベルが鳴っても、誰も席を立たなかった。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["judgment", "everyday"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "防災の分野で広く使われる。警報への反応の研究はあるが、一つの独立した仕組みとして確立しているわけではない。"
+  },
+  "profile": {
+    "subject": "災害などの危険の兆し",
+    "mechanism": "普段どおりだという前提で、情報を解釈する"
+  },
+  "description": [
+    "警報のたびに慌てていては生活できません。そのため、小さな異変を日常の範囲として受け流すことには意味があります。しかし本当の危険が迫ったとき、それが避難の遅れにつながることがあります。"
+  ],
+  "examples": [
+    "火災報知器の音を、訓練か誤作動だと思う。",
+    "避難指示が出ても、これまで大丈夫だったからと家に残る。"
+  ],
+  "research": [
+    "災害の警報について、多くの人は、避難などの行動を取る前に、情報が本当かどうかを確かめようとすることが知られています。[@mileti-sorensen-1990]"
+  ],
+  "misconceptions": [
+    "逃げ遅れた人を責めるための言葉ではありません。誰にでも起こりうるからこそ、事前に行動を決めておくことが勧められます。"
+  ],
+  "limitations": [
+    "避難が遅れる理由には、情報の届きにくさ、体の事情、移動手段なども含まれます。心理だけで説明することはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "pluralistic-ignorance",
+      "type": "related",
+      "note": "非常時に周囲が落ち着いて見えると、多元的無知によって危険ではないと判断し、正常性バイアスが強まることがある。"
+    },
+    {
+      "targetId": "bystander-effect",
+      "type": "related",
+      "note": "どちらも非常時の行動の遅れに関わる。正常性バイアスは危険の見積もり、傍観者効果は他人がいることの影響に注目する。"
+    }
+  ],
+  "sources": ["mileti-sorensen-1990"],
+  "lastReviewedAt": "2026-12-22"
+}

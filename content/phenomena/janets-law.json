@@ -1,0 +1,54 @@
+{
+  "id": "janets-law",
+  "slug": "janets-law",
+  "name": "ジャネーの法則",
+  "reading": "じゃねーのほうそく",
+  "englishName": "Janet's law",
+  "aliases": [
+    {
+      "name": "ジャネの法則",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "感じる時間の長さは年齢に反比例するとされる説。年齢による差は、実際には小さい。",
+  "experience": "年々、1年が短くなっていく。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["doubtful", "perception", "everyday"],
+  "classification": ["hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "年齢による差は報告されているが小さく、年齢に反比例するという式は確かめられていない。"
+  },
+  "profile": {
+    "subject": "年齢と時間の速さの感じ方",
+    "mechanism": "時間に追われている感覚など、複数の説がある"
+  },
+  "description": [
+    "10歳の子の1年は人生の10分の1、50歳の人の1年は50分の1だから短く感じる、という説明です。分かりやすい計算ですが、感じ方を測って得た式ではありません。"
+  ],
+  "history": [
+    "19世紀のフランスの哲学者ポール・ジャネが考え、甥の心理学者ピエール・ジャネが著書で紹介したとされます。"
+  ],
+  "research": [
+    "2005年の14歳から94歳までの499人の調査では、年齢とともに時間が速く感じられる傾向がありました。ただし、年齢で説明できるのは、違いの10%以下でした。[@wittmann-lehnhoff-2005]",
+    "2010年の1865人の調査では、どの年齢の人も時間が速く過ぎると答えました。年齢による差は、「この10年」の感じ方を除き、とても小さなものでした。時間に追われている感覚が関わるという説を支持しています。[@friedman-janssen-2010]"
+  ],
+  "misconceptions": [
+    "「大人になると時間が速い」という実感がうそだ、という意味ではありません。計算式の通りに決まるという部分が、裏づけられていません。"
+  ],
+  "relations": [
+    {
+      "targetId": "return-trip-effect",
+      "type": "related",
+      "note": "どちらも、時間の長さの感じ方が変わることを扱う。"
+    },
+    {
+      "targetId": "telescoping-effect",
+      "type": "related",
+      "note": "どちらも、過ぎた時間の感じ方に関わる。昔の出来事が最近に感じられることも、時間の速さの説明の一つとして検討された。"
+    }
+  ],
+  "sources": ["wittmann-lehnhoff-2005", "friedman-janssen-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

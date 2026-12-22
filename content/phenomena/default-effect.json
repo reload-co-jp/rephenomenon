@@ -1,0 +1,70 @@
+{
+  "id": "default-effect",
+  "slug": "default-effect",
+  "name": "デフォルト効果",
+  "reading": "でふぉるとこうか",
+  "englishName": "Default effect",
+  "aliases": [
+    {
+      "name": "初期設定効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "あらかじめ選ばれている選択肢が、変更できる場合でも、そのまま選ばれやすい現象。",
+  "experience": "解約もできるのに、初期設定のまま何年も使っている。",
+  "categories": ["economics", "psychology", "behavior"],
+  "tags": ["decision-making", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "平均すると大きな効果があるが、効果のない例や逆効果の例もある。"
+  },
+  "profile": {
+    "subject": "初期設定のある選択",
+    "mechanism": "変更の手間、推奨だという受け止め、今の状態の手放しにくさ"
+  },
+  "description": [
+    "申込画面で最初からチェックが入っている項目は、そのままになりがちです。選択の自由は残されていても、「何もしなければどうなるか」が結果を左右します。"
+  ],
+  "examples": [
+    "スマートフォンの設定を、買ったときのまま使い続ける。",
+    "メールマガジンの受信欄に、チェックが入ったまま登録する。"
+  ],
+  "mechanism": [
+    "初期設定を推奨だと受け取ること、変更には手間がかかること、今の状態を手放すのを損と感じることが挙げられています。[@johnson-goldstein-2003]"
+  ],
+  "history": [
+    "2003年、エリック・ジョンソンとダニエル・ゴールドスタインは、臓器提供の意思表示を例に論じました。オンラインの実験では、初めから「提供する」になっている場合の同意は、「提供しない」になっている場合の約2倍でした。[@johnson-goldstein-2003]"
+  ],
+  "research": [
+    "58の研究をまとめた2019年のメタ分析では、全体としてかなり大きな影響が見られました。一方、効果が確認できない研究もあり、2件では逆の結果でした。消費に関する選択では効果が大きく、環境に関する選択では小さい傾向がありました。[@jachimowicz-2019]"
+  ],
+  "misconceptions": [
+    "初期設定のままの人が、皆それを望んでいるとは限りません。内容に気づいていない場合もあります。"
+  ],
+  "limitations": [
+    "臓器提供で同意とみなされる人の割合と、実際に行われる提供の数は別のものです。提供の数には、医療体制や家族の意思なども関わります。"
+  ],
+  "relations": [
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "今の設定を手放すことが損失と感じられるため、損失回避がデフォルト効果の一因とされる。"
+    },
+    {
+      "targetId": "present-bias",
+      "type": "related",
+      "note": "変更する手間は今かかり、利益は後から得られる。現在バイアスがあると変更を先送りし、初期設定が続きやすくなる。"
+    },
+    {
+      "targetId": "endowment-effect",
+      "type": "similar",
+      "note": "どちらも今の状態が有利に働くが、デフォルト効果は選択の初期設定、保有効果は所有する物の評価に注目する。",
+      "common": "今ある状態から離れにくい",
+      "difference": "デフォルト効果は所有していない選択肢でも起こり、保有効果は所有することで評価が高まる"
+    }
+  ],
+  "sources": ["johnson-goldstein-2003", "jachimowicz-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

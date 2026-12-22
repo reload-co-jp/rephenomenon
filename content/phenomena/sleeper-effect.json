@@ -1,0 +1,55 @@
+{
+  "id": "sleeper-effect",
+  "slug": "sleeper-effect",
+  "name": "スリーパー効果",
+  "reading": "すりーぱーこうか",
+  "englishName": "Sleeper effect",
+  "aliases": [
+    {
+      "name": "仮眠効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "信頼できない情報源から得た話が、時間がたつにつれて説得力を増すことがある現象。",
+  "experience": "怪しいと思った話を、いつの間にか信じて話していた。",
+  "categories": ["psychology"],
+  "tags": ["communication", "memory"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "特定の条件がそろったときに現れる。"
+  },
+  "profile": {
+    "subject": "信頼性の低い情報源からの説得",
+    "mechanism": "話の内容より先に、情報源への疑いが薄れる"
+  },
+  "description": [
+    "最初は「あの人の話だから」と割り引いて聞いていても、時間がたつと、誰が言ったかを忘れて中身だけが残ることがあります。"
+  ],
+  "examples": ["ゴシップ誌で読んだ話を、数か月後に事実として話す。"],
+  "research": [
+    "2004年のメタ分析では、話の内容も、信頼を下げる手がかりも、最初に強い印象を与えた場合に起こりやすいことが示されました。話を聞いた後に、情報源が信頼できないと知った場合にも強まりました。[@kumkale-2004]"
+  ],
+  "misconceptions": [
+    "どんな怪しい話でも、放っておけば信じられるようになるという意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "similar",
+      "note": "スリーパー効果は時間の経過、真実性の錯覚は繰り返しによって、主張が受け入れられやすくなる。",
+      "common": "疑わしい情報でも、後から本当らしく感じられる",
+      "difference": "スリーパー効果は情報源の忘却、真実性の錯覚は処理のしやすさで説明される"
+    },
+    {
+      "targetId": "cryptomnesia",
+      "type": "similar",
+      "note": "どちらも情報の出どころが記憶から離れることに関わる。スリーパー効果は信頼性、クリプトムネジアは自分の考えかどうかの判断に影響する。",
+      "common": "内容は残り、出どころを忘れる",
+      "difference": "スリーパー効果は説得力の変化、クリプトムネジアは他人の考えを自分のものと思うことを指す"
+    }
+  ],
+  "sources": ["kumkale-2004"],
+  "lastReviewedAt": "2026-12-22"
+}

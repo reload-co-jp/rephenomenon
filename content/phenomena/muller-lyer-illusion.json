@@ -1,0 +1,51 @@
+{
+  "id": "muller-lyer-illusion",
+  "slug": "muller-lyer-illusion",
+  "name": "ミュラー・リヤー錯視",
+  "reading": "みゅらーりやーさくし",
+  "englishName": "Müller-Lyer illusion",
+  "aliases": [
+    {
+      "name": "ミュラー・リエル錯視",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "同じ長さの線でも、両端の矢羽根の向きによって、長さが違って見える錯視。",
+  "experience": "定規で測っても、まだ片方が長く見える。",
+  "categories": ["cognition"],
+  "tags": ["vision", "illusion", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "錯視が起こることは確立しているが、仕組みには複数の説がある。"
+  },
+  "profile": {
+    "subject": "両端に矢羽根のついた線",
+    "mechanism": "奥行きの手がかりとして処理されるという説など"
+  },
+  "description": [
+    "両端の羽根が外側に開いた線は長く、内側に閉じた線は短く見えます。同じ長さだと知った後も、見え方はほとんど変わりません。知識と見え方が別々に働くことを実感できる図形です。"
+  ],
+  "examples": ["V字の襟やデザインの線の向きで、首や体の長さの印象が変わる。"],
+  "history": [
+    "19世紀末に、ドイツのフランツ・ミュラー＝リヤーが発表した図形です。"
+  ],
+  "research": [
+    "1963年に15の社会で行われた調査の結果からは、幾何学的な錯視の起こりやすさが社会によって大きく異なることが示されました。著者らは、育った環境で身につく見方の習慣が関わると考えました。[@segall-1963]"
+  ],
+  "misconceptions": [
+    "目が悪いために起こるのではありません。脳が手がかりを使って見え方を組み立てる過程で生じます。"
+  ],
+  "relations": [
+    {
+      "targetId": "moon-illusion",
+      "type": "similar",
+      "note": "ミュラー・リヤー錯視は線の両端の形、月の錯視は地平線までの景色などの違いによって、大きさや長さが異なって見える。",
+      "common": "実際の大きさは同じなのに、周囲の手がかりで違って見える",
+      "difference": "ミュラー・リヤー錯視は紙の上の図形、月の錯視は空の月に起こる"
+    }
+  ],
+  "sources": ["segall-1963"],
+  "lastReviewedAt": "2026-12-22"
+}

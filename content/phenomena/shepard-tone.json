@@ -1,0 +1,62 @@
+{
+  "id": "shepard-tone",
+  "slug": "shepard-tone",
+  "name": "シェパードトーン",
+  "reading": "しぇぱーどとーん",
+  "englishName": "Shepard tone",
+  "aliases": [
+    {
+      "name": "無限音階",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "シェパード音",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "音の高さが、いつまでも上がり続ける、または下がり続けるように聞こえる錯覚。",
+  "experience": "ずっと上がり続けているのに、音がいつまでも高くならない。",
+  "categories": ["cognition", "physics"],
+  "tags": ["light-and-sound", "illusion", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "1オクターブずつ離れた音の重なり",
+    "mechanism": "近い高さの音どうしをつなげて聞く"
+  },
+  "description": [
+    "だまし絵の「無限階段」の音版です。1オクターブずつ離れたいくつもの音を重ね、高い音は徐々に小さく、低い音は徐々に大きくすると、いつの間にか元の音に戻り、終わりなく上がるように聞こえます。"
+  ],
+  "examples": [
+    "映画やゲームで、緊張が高まり続けるように感じる効果音に使われる。"
+  ],
+  "history": [
+    "1964年、ロジャー・シェパードがコンピューターで合成した音を使って発表しました。[@shepard-1964]"
+  ],
+  "research": [
+    "この音の高さは、直線ではなく円の上に並んでいるように聞こえました。円の正反対にある二つの音は、どちらが高いのかがあいまいになりました。[@shepard-1964]"
+  ],
+  "misconceptions": [
+    "本当に無限に高い音が出ているのではありません。同じ範囲の音が繰り返されています。"
+  ],
+  "relations": [
+    {
+      "targetId": "mcgurk-effect",
+      "type": "related",
+      "note": "どちらも、耳に届いた音と聞こえ方が一致しないことを示す錯覚である。"
+    },
+    {
+      "targetId": "doppler-effect",
+      "type": "contrast",
+      "note": "ドップラー効果では耳に届く音の振動数が実際に変わり、シェパードトーンでは上がり続けるという聞こえ方だけが生じる。",
+      "common": "音の高さが変わって聞こえる",
+      "difference": "ドップラー効果は物理的な変化、シェパードトーンは聞こえ方の錯覚である"
+    }
+  ],
+  "sources": ["shepard-1964"],
+  "lastReviewedAt": "2026-12-22"
+}

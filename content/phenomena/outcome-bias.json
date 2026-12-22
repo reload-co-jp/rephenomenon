@@ -1,0 +1,56 @@
+{
+  "id": "outcome-bias",
+  "slug": "outcome-bias",
+  "name": "結果バイアス",
+  "reading": "けっかばいあす",
+  "englishName": "Outcome bias",
+  "aliases": [],
+  "summary": "判断の良し悪しを、判断した時点の情報ではなく、後の結果によって評価してしまう傾向。",
+  "experience": "無謀な賭けも、当たれば名采配と呼ばれる。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "decision-making", "work"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "他人が下した判断への評価",
+    "mechanism": "結果を知ると、判断の良い点や悪い点の目立ち方が変わる"
+  },
+  "description": [
+    "不確かな状況では、良い判断が悪い結果になることも、その逆もあります。それでも結果を知ると、判断した人の考え方や能力まで結果に合わせて評価しがちです。"
+  ],
+  "examples": [
+    "成功した企画は、根拠が薄くても良い決断だったとされる。",
+    "交代した選手が得点すると、監督の判断が正しかったと言われる。"
+  ],
+  "research": [
+    "1988年の5つの研究では、医療や賭けについての他人の判断を評価してもらいました。同じ情報に基づく判断でも、結果が良かった場合の方が、考え方や能力が高く評価されました。参加者は、結果を考慮すべきではないと考えていても、影響を受けていました。[@baron-hershey-1988]"
+  ],
+  "misconceptions": [
+    "結果を見ること自体が誤りなのではありません。結果は、判断した時点で得られた情報とは分けて考える必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "hindsight-bias",
+      "type": "similar",
+      "note": "結果バイアスは判断の良し悪しの評価、後知恵バイアスは結果を予測できたかどうかの見積もりが変わる。",
+      "common": "結果を知ったことで、過去の見方が変わる",
+      "difference": "結果バイアスは評価、後知恵バイアスは予測しやすさに関わる"
+    },
+    {
+      "targetId": "hindsight-bias",
+      "type": "confused-with",
+      "note": "結果バイアスは判断の評価、後知恵バイアスは「初めから分かっていた」という感覚を指す。",
+      "common": "どちらも結果を知った後に起こる",
+      "difference": "結果バイアスでは、予測できたと思っていなくても、結果で判断の質を評価する"
+    },
+    {
+      "targetId": "fundamental-attribution-error",
+      "type": "related",
+      "note": "どちらも、偶然や状況の影響を見落としたまま人を評価することにつながる。"
+    }
+  ],
+  "sources": ["baron-hershey-1988"],
+  "lastReviewedAt": "2026-12-22"
+}

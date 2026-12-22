@@ -1,0 +1,56 @@
+{
+  "id": "lombard-effect",
+  "slug": "lombard-effect",
+  "name": "ロンバード効果",
+  "reading": "ろんばーどこうか",
+  "englishName": "Lombard effect",
+  "aliases": [
+    {
+      "name": "ロンバール効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ロンバード反射",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "周りがうるさいと、意識しなくても声が大きくなる現象。",
+  "experience": "イヤホンをしたまま話したら、「声が大きい」と言われた。",
+  "categories": ["biology", "linguistics"],
+  "tags": ["light-and-sound", "everyday", "communication"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "騒音の中での発声",
+    "mechanism": "自分の声が聞こえにくくなると、大きさを自動的に調整する"
+  },
+  "description": [
+    "にぎやかな店では、会話の声がだんだん大きくなります。一人が声を上げると周りの騒音が増え、別の人もさらに声を上げるため、店全体がうるさくなっていきます。"
+  ],
+  "examples": [
+    "電車の中で通話する人の声が、思ったより大きい。",
+    "飲み会の翌日、声がかれている。"
+  ],
+  "history": [
+    "20世紀初めにフランスの医師エティエンヌ・ロンバールが発見しました。2011年には、発見から100年の節目に研究を振り返る論文が発表されています。[@brumm-zollinger-2011]"
+  ],
+  "research": [
+    "人だけでなく、鳥類や哺乳類でも見られます。両者で別々に進化したか、3億年以上前の共通の祖先にさかのぼる可能性があると論じられています。[@brumm-zollinger-2011]"
+  ],
+  "misconceptions": [
+    "単に「大きな声で話そう」と決めた結果ではありません。多くは無意識に起こります。"
+  ],
+  "relations": [
+    {
+      "targetId": "cocktail-party-effect",
+      "type": "related",
+      "note": "どちらも騒がしい場所での会話に関わる。ロンバード効果は話す側の声、カクテルパーティー効果は聞く側の注意の働きである。"
+    }
+  ],
+  "sources": ["brumm-zollinger-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

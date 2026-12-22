@@ -1,0 +1,47 @@
+{
+  "id": "power-posing",
+  "slug": "power-posing",
+  "name": "パワーポーズ",
+  "reading": "ぱわーぽーず",
+  "englishName": "Power posing",
+  "aliases": [],
+  "summary": "堂々とした姿勢をとると、ホルモンや行動まで変わるとされる説。追試では、自信の感じ方の変化しか見られなかった。",
+  "experience": "面接の前に、腰に手を当てて胸を張る。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["doubtful", "self-perception", "replication-debate", "self-help"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "ホルモンや行動が変わるという最初の報告は、より大きな追試で確かめられなかった。"
+  },
+  "profile": {
+    "subject": "体を大きく広げる姿勢",
+    "mechanism": "姿勢が気持ちや体に影響するという説"
+  },
+  "description": [
+    "人気のある講演で広まり、面接や発表の前の準備として紹介されてきました。"
+  ],
+  "research": [
+    "2010年の研究は、力強い姿勢をとった人では、テストステロンが増え、コルチゾールが減り、危険を取る傾向と力があるという感覚が強まったと報告しました。[@carney-2010]",
+    "2015年の約200人の追試では、ホルモンにも行動にも効果は見られませんでした。一方、力があるという感覚は、元の研究と同じように高まりました。[@ranehill-2015]"
+  ],
+  "misconceptions": [
+    "気分が変わる可能性まで、すべて否定されたわけではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "facial-feedback-hypothesis",
+      "type": "similar",
+      "note": "パワーポーズは姿勢、表情フィードバック仮説は表情が、気持ちに影響するとする。",
+      "common": "体の動きが心に影響するという考えで、追試が議論になった",
+      "difference": "パワーポーズでは、ホルモンや行動への影響も主張された"
+    },
+    {
+      "targetId": "placebo-effect",
+      "type": "related",
+      "note": "効くと信じて行うことが、自信の感じ方を変えている可能性がある。"
+    }
+  ],
+  "sources": ["carney-2010", "ranehill-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

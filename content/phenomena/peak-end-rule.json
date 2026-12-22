@@ -1,0 +1,56 @@
+{
+  "id": "peak-end-rule",
+  "slug": "peak-end-rule",
+  "name": "ピーク・エンドの法則",
+  "reading": "ぴーくえんどのほうそく",
+  "englishName": "Peak–end rule",
+  "aliases": [
+    {
+      "name": "ピークエンドの法則",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "体験の全体的な印象が、最も強く感じた瞬間と、終わり方に大きく左右される現象。",
+  "experience": "長い行列も忘れるほど、最後の花火がよかった。",
+  "categories": ["psychology"],
+  "tags": ["memory", "judgment", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "過去の体験の振り返り",
+    "mechanism": "時間の長さより、頂点と最後の瞬間が代表として使われる"
+  },
+  "description": [
+    "体験を振り返るとき、私たちはすべての瞬間を足し合わせるわけではありません。印象的な場面と最後の場面が、全体の代表になります。"
+  ],
+  "examples": [
+    "映画の結末が残念だと、途中の面白さまで色あせる。",
+    "旅の思い出は、滞在した日数より名場面で語られる。"
+  ],
+  "history": [
+    "1993年の実験では、冷たい水に手を60秒入れる体験と、同じ60秒の後に、少しだけ温度を上げた水にさらに30秒入れる体験を比べました。もう一度行うなら、多くの人が苦痛の時間の長い後者を選びました。[@kahneman-1993]"
+  ],
+  "research": [
+    "内視鏡などの医療処置を受けた患者の調査でも、痛みの記憶は、最も痛かったときと最後の3分間の痛みに強く関係し、長くかかった処置が特に悪く記憶されるわけではありませんでした。[@redelmeier-1996]"
+  ],
+  "misconceptions": [
+    "終わりさえ良ければ、途中はどうでもよいという意味ではありません。頂点も印象を左右します。"
+  ],
+  "limitations": [
+    "長く複雑な体験や、出来事の意味が重要な体験では、二つの瞬間だけで印象が決まるとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "serial-position-effect",
+      "type": "similar",
+      "note": "どちらも最後の部分が影響を持つが、ピーク・エンドの法則は体験の評価、系列位置効果は項目の思い出しやすさを扱う。",
+      "common": "終わりの部分が記憶に影響する",
+      "difference": "ピーク・エンドの法則は良し悪しの評価、系列位置効果は思い出せるかどうかに関わる"
+    }
+  ],
+  "sources": ["kahneman-1993", "redelmeier-1996"],
+  "lastReviewedAt": "2026-12-22"
+}

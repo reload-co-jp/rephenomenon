@@ -1,0 +1,9 @@
+{
+  "id": "watts-strogatz-1998",
+  "type": "paper",
+  "title": "Collective dynamics of ‘small-world’ networks",
+  "authors": ["Duncan J. Watts", "Steven H. Strogatz"],
+  "publication": "Nature",
+  "publishedAt": "1998",
+  "doi": "10.1038/30918"
+}

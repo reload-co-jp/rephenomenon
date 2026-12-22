@@ -1,0 +1,43 @@
+{
+  "id": "return-trip-effect",
+  "slug": "return-trip-effect",
+  "name": "リターントリップ効果",
+  "reading": "りたーんとりっぷこうか",
+  "englishName": "Return trip effect",
+  "aliases": [],
+  "summary": "距離も時間も同じなのに、行きより帰りの方が短く感じられる現象。",
+  "experience": "帰り道は、いつもあっという間。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["perception", "everyday", "expectation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "往復の移動時間の感じ方",
+    "mechanism": "行きが予想より長く感じられ、帰りの予想が変わる"
+  },
+  "description": [
+    "道を覚えたから短く感じる、と説明されがちですが、実験の結果は別の理由を示しています。"
+  ],
+  "examples": ["旅行の帰りの電車が、行きより早く着いたように思える。"],
+  "research": [
+    "2011年の3つの研究は、バス旅行、自転車旅行、他人の移動の映像で、この現象を確かめました。帰りに同じ長さの別の道を通っても起こったため、道に慣れたことが原因ではないとされます。著者らは、予想と実際のずれが原因だと考えています。[@vandeven-2011]"
+  ],
+  "relations": [
+    {
+      "targetId": "chronostasis",
+      "type": "similar",
+      "note": "リターントリップ効果は移動の時間、クロノスタシスは目を動かした直後の時間の感じ方が変わる。",
+      "common": "実際の時間は同じなのに、長さが違って感じられる",
+      "difference": "リターントリップ効果は数分以上の体験、クロノスタシスは一瞬の体験を扱う"
+    },
+    {
+      "targetId": "planning-fallacy",
+      "type": "related",
+      "note": "どちらも、かかる時間の予想と実際のずれに関わる。"
+    }
+  ],
+  "sources": ["vandeven-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

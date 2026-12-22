@@ -1,0 +1,55 @@
+{
+  "id": "strength-of-weak-ties",
+  "slug": "strength-of-weak-ties",
+  "name": "弱い紐帯の強み",
+  "reading": "よわいちゅうたいのつよみ",
+  "englishName": "Strength of weak ties",
+  "aliases": [
+    {
+      "name": "弱いつながりの強さ",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ウィーク・タイズ",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "親しい友人より、たまに会う程度の知人の方が、新しい情報や機会をもたらしやすいという考え。",
+  "experience": "転職のきっかけは、年に一度会う程度の知人だった。",
+  "categories": ["sociology"],
+  "tags": ["work", "communication", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "人とのつながりの強さと情報",
+    "mechanism": "弱いつながりが、別々の集団をつなぐ橋になる"
+  },
+  "description": [
+    "親しい友人どうしは、互いに知り合いで、同じ情報を持ちがちです。一方、ときどき会う知人は別の世界に属しているため、自分の周りにはない情報を運んでくれます。"
+  ],
+  "examples": ["趣味の集まりで知り合った人から、仕事の話が舞い込む。"],
+  "history": [
+    "1973年、社会学者マーク・グラノヴェッターが発表しました。二人のつながりが強いほど、互いの友人関係も重なりやすいことをもとに、弱いつながりが情報の広がりや転職、地域のまとまりに果たす役割を論じました。[@granovetter-1973]"
+  ],
+  "research": [
+    "2022年に発表された、2,000万人を超えるLinkedIn利用者を対象とする大規模な実験は、弱いつながりが転職を増やすことを示しました。ただし、弱ければ弱いほどよいのではなく、ほどほどに弱いつながりが最も効果的でした。業種による違いもありました。[@rajkumar-2022]"
+  ],
+  "misconceptions": [
+    "親しい友人が役に立たないという意味ではありません。困ったときの支えなど、強いつながりには別の役割があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "echo-chamber",
+      "type": "contrast",
+      "note": "弱い紐帯は異なる集団の情報を運び、エコーチェンバーでは似た意見が内側で繰り返される。",
+      "common": "つながり方が、届く情報を左右する",
+      "difference": "弱い紐帯は新しい情報の入り口、エコーチェンバーは情報の偏りに注目する"
+    }
+  ],
+  "sources": ["granovetter-1973", "rajkumar-2022"],
+  "lastReviewedAt": "2026-12-22"
+}

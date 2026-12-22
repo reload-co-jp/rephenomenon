@@ -1,0 +1,53 @@
+{
+  "id": "bias-blind-spot",
+  "slug": "bias-blind-spot",
+  "name": "バイアスの盲点",
+  "reading": "ばいあすのもうてん",
+  "englishName": "Bias blind spot",
+  "aliases": [],
+  "summary": "他人の判断の偏りにはよく気づくのに、自分の偏りには気づきにくい傾向。",
+  "experience": "「みんな偏っている。自分は違うけれど」。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "self-perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分と他人の判断の偏り",
+    "mechanism": "自分をよく見たい気持ちや、思い浮かぶ手がかりの違い"
+  },
+  "description": [
+    "認知バイアスについて学んでも、それを他人の判断を批判するためだけに使ってしまうことがあります。"
+  ],
+  "examples": ["他人の意見は思い込みだと感じ、自分の意見は公平だと感じる。"],
+  "research": [
+    "2002年の研究では、人は自分を、平均的な米国人や同級生、空港の旅行者より、さまざまな偏りの影響を受けにくいと評価しました。自分がどのように偏りうるかの説明を読んだ後でも、自分の評価は正確で客観的だと主張する人がいました。[@pronin-2002]"
+  ],
+  "misconceptions": [
+    "自分は大丈夫だと感じることは、偏りがないことの証拠にはなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "better-than-average-effect",
+      "type": "similar",
+      "note": "バイアスの盲点は偏りの少なさ、平均以上効果は能力や性格について、自分を平均よりよく評価する。",
+      "common": "自分を平均的な人より高く評価する",
+      "difference": "バイアスの盲点は、判断の偏りについての自己評価を扱う"
+    },
+    {
+      "targetId": "self-serving-bias",
+      "type": "related",
+      "note": "研究では、他人の自己奉仕的な説明は偏っていると見ながら、自分の同じような説明は偏っていないと答える傾向が見られた。"
+    },
+    {
+      "targetId": "third-person-effect",
+      "type": "similar",
+      "note": "バイアスの盲点は判断の偏り、第三者効果はメディアの影響について、他人ほどは自分に当てはまらないと考える。",
+      "common": "自分は他人ほど影響されていないと考える",
+      "difference": "第三者効果は、メディアのメッセージの影響を対象とする"
+    }
+  ],
+  "sources": ["pronin-2002"],
+  "lastReviewedAt": "2026-12-22"
+}

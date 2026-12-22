@@ -1,0 +1,39 @@
+{
+  "id": "enneagram",
+  "slug": "enneagram",
+  "name": "エニアグラム",
+  "reading": "えにあぐらむ",
+  "englishName": "Enneagram",
+  "aliases": [],
+  "summary": "人の性格を9つの型に分ける方法。自己啓発で使われるが、9つに分かれる証拠は十分ではない。",
+  "experience": "「私はタイプ4だから」と自己紹介された。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "doubtful", "personality"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "104の標本を調べた総説では、信頼性と妥当性の証拠は一致していない。"
+  },
+  "profile": {
+    "subject": "性格の自己理解や、人間関係",
+    "mechanism": "9つの型があるという理論"
+  },
+  "description": [
+    "円に内接する9つの点を線で結んだ図を使います。隣の型の影響を受ける、状況で別の型に近づくといった考えも加わります。"
+  ],
+  "research": [
+    "2021年の総説は、104の標本を調べました。性格の他の測定と関係するなど、一部に理論と合う結果がありました。しかし、分析では普通、9つより少ない要素しか見つかりませんでした。隣の型や型の間の移動といった考えを支える研究は、ほとんどありませんでした。[@hook-2021]"
+  ],
+  "misconceptions": [
+    "自分を振り返るきっかけになることと、人を正確に分類できることは別です。"
+  ],
+  "relations": [
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "どの型の説明にも自分に当てはまる部分があると、型が合っていると感じやすい。"
+    }
+  ],
+  "sources": ["hook-2021"],
+  "lastReviewedAt": "2026-12-22"
+}

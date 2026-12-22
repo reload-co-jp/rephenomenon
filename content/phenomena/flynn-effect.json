@@ -1,0 +1,39 @@
+{
+  "id": "flynn-effect",
+  "slug": "flynn-effect",
+  "name": "フリン効果",
+  "reading": "ふりんこうか",
+  "englishName": "Flynn effect",
+  "aliases": [],
+  "summary": "知能検査の成績が、世代を追うごとに上がってきた現象。",
+  "experience": "昔の基準で採点すると、現代人は高得点になる。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["statistics", "learning", "data"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "上昇は多くの国で確認されているが、原因と意味には議論がある。"
+  },
+  "profile": {
+    "subject": "世代ごとの知能検査の成績",
+    "mechanism": "教育、栄養、生活環境の変化など、複数の説がある"
+  },
+  "description": [
+    "知能検査は、平均が100になるように基準が作り直されます。同じ基準を使い続けると、新しい世代の平均が高くなっていくことから気づかれました。"
+  ],
+  "research": [
+    "2015年のメタ分析は、1909年から2013年までの31か国、約400万人のデータを調べました。検査全体の得点は、1年あたり約0.28点上がっていました。上がり方は検査の領域によって異なり、最近の数十年では小さくなっています。[@pietschnig-voracek-2015]"
+  ],
+  "misconceptions": [
+    "現代人が昔の人より生まれつき賢い、という意味ではありません。検査で測られる能力の成績が変わったことを示します。"
+  ],
+  "relations": [
+    {
+      "targetId": "mozart-effect",
+      "type": "related",
+      "note": "どちらも知能検査の成績に関わる。モーツァルト効果は音楽を聴いた直後、フリン効果は世代の間の変化を扱う。"
+    }
+  ],
+  "sources": ["pietschnig-voracek-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "survivorship-bias",
+  "slug": "survivorship-bias",
+  "name": "生存者バイアス",
+  "reading": "せいぞんしゃばいあす",
+  "englishName": "Survivorship bias",
+  "aliases": [
+    {
+      "name": "生存バイアス",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "サバイバーシップ・バイアス",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Survivor bias",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "脱落したものを見落とし、残ったものだけを調べることで、誤った結論を導いてしまう偏り。",
+  "experience": "「学校を辞めて成功した」という話ばかりが耳に入る。",
+  "categories": ["mathematics-statistics", "cognition"],
+  "tags": ["statistics", "data", "judgment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "データの選ばれ方から生じる統計的な偏り。"
+  },
+  "profile": {
+    "subject": "途中で脱落するものがあるデータ",
+    "mechanism": "残ったものだけが観察され、消えたものが数えられない"
+  },
+  "description": [
+    "成功した起業家の習慣を調べても、同じ習慣を持ちながら失敗した人が含まれていなければ、その習慣が成功の理由かどうかは分かりません。目の前のデータは、すでに選び抜かれた後の姿かもしれません。"
+  ],
+  "examples": [
+    "「昔の家具は丈夫だ」と思うが、壊れた家具はとうに捨てられている。",
+    "長く続く店の共通点を調べ、閉店した店のことは調べない。"
+  ],
+  "mechanism": [
+    "残るかどうかが、調べたい性質と関係しているときに問題になります。成績の悪いものほど消えやすければ、残ったものの平均は、全体の実力より良く見えます。"
+  ],
+  "history": [
+    "第二次世界大戦中、統計学者エイブラハム・ウォールドは、帰還した航空機のデータから、機体の弱点を推定する方法を研究しました。撃墜された機体は調べられないという、典型的な難しさを扱ったものです。[@mangel-samaniego-1984]"
+  ],
+  "research": [
+    "投資信託では、成績の悪いものが消えやすいため、残った商品だけを調べると成績が良く見えます。1976年末に存在した投資信託をすべて追跡し、この偏りの大きさを推定した研究があります。[@elton-1996]"
+  ],
+  "misconceptions": [
+    "成功例から何も学べないという意味ではありません。同じ条件で脱落した例と比べることが必要です。",
+    "「弾痕のない場所を補強せよ」というウォールドの逸話は広く知られていますが、語られる会話や場面の細部まで事実とは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "regression-toward-the-mean",
+      "type": "related",
+      "note": "どちらも選ばれたデータだけを見ることで誤解が生じる。生存者バイアスは脱落したものの欠落、平均への回帰は極端な値の選び方が関わる。"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "confused-with",
+      "note": "生存者バイアスはデータに失敗例が含まれないこと、確証バイアスは失敗例があっても注目しないことで生じる。",
+      "common": "都合のよい例ばかりが目に入る",
+      "difference": "生存者バイアスはデータの集まり方、確証バイアスは人の情報の扱い方に原因がある"
+    }
+  ],
+  "sources": ["mangel-samaniego-1984", "elton-1996"],
+  "lastReviewedAt": "2026-12-22"
+}

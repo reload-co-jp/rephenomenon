@@ -1,0 +1,72 @@
+{
+  "id": "base-rate-fallacy",
+  "slug": "base-rate-fallacy",
+  "name": "基準率の無視",
+  "reading": "きじゅんりつのむし",
+  "englishName": "Base rate fallacy",
+  "aliases": [
+    {
+      "name": "基準率錯誤",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "事前確率の無視",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Base rate neglect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "個別の情報に引きずられ、そもそもその出来事がどれくらい起こるかを軽視する傾向。",
+  "experience": "精度99%の検査で陽性。ほぼ確定だと思い込んだ。",
+  "categories": ["mathematics-statistics", "psychology"],
+  "tags": ["probability", "judgment", "data"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "元の割合と個別の情報を組み合わせる判断",
+    "mechanism": "目の前の具体的な情報が、全体の割合より重要に見える"
+  },
+  "description": [
+    "1万人に1人の病気を、99%の精度で見分ける検査を考えます。陽性になった人が実際に病気である確率は、99%ではなく約1%です。病気でない人が圧倒的に多く、そのうち1%の誤判定だけでも約100人になるためです。",
+    "もとの割合を「基準率」と呼びます。これを忘れると、直感は大きく外れます。"
+  ],
+  "examples": [
+    "物静かで本好きな人を、人数の多い販売員ではなく、司書だろうと考える。",
+    "不正検知の警告が出た人を、全員が不正をしたとみなす。"
+  ],
+  "history": [
+    "1973年、ダニエル・カーネマンとエイモス・トベルスキーは、人が「それらしさ」をもとに予測し、もとの割合を十分に使わないことを示しました。[@kahneman-tversky-1973]"
+  ],
+  "research": [
+    "1980年、マヤ・バーヒレルは、人が関係が深いと感じる情報を優先し、関係が薄そうな基準率を軽視するという説明を示しました。[@bar-hillel-1980]"
+  ],
+  "misconceptions": [
+    "検査が役に立たないという意味ではありません。陽性の結果は確率を大きく高めます。再検査が行われるのは、確かめるためです。"
+  ],
+  "limitations": [
+    "実際の診断では症状や年齢なども考慮されるため、一般の人の割合だけで計算することはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "conjunction-fallacy",
+      "type": "similar",
+      "note": "どちらも「それらしさ」で確率を判断することから生じる。基準率の無視は元の割合、連言錯誤は条件を加えたときの確率を誤る。",
+      "common": "代表的に見えるものを、起こりやすいと考える",
+      "difference": "基準率の無視は全体の割合の見落とし、連言錯誤は確率の基本的な規則への違反である"
+    },
+    {
+      "targetId": "simpsons-paradox",
+      "type": "related",
+      "note": "どちらも、割合を読むときに全体の構成を考える必要があることを示す。"
+    }
+  ],
+  "sources": ["kahneman-tversky-1973", "bar-hillel-1980"],
+  "lastReviewedAt": "2026-12-22"
+}
