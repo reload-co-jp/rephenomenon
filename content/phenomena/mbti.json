@@ -1,0 +1,59 @@
+{
+  "id": "mbti",
+  "slug": "mbti",
+  "name": "MBTI（16タイプ性格分類）",
+  "reading": "えむびーてぃーあい",
+  "englishName": "Myers–Briggs Type Indicator",
+  "aliases": [
+    {
+      "name": "マイヤーズ＝ブリッグス・タイプ指標",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "4組の好みの組み合わせで、性格を16の型に分ける検査。型から人を判断することには批判がある。",
+  "experience": "初対面で「何型？」と、4文字を聞かれた。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "doubtful", "personality"],
+  "classification": ["popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "人気は高いが、人を16の型に分けることには、測定の面から批判がある。"
+  },
+  "profile": {
+    "subject": "性格の自己理解や、対人関係、研修",
+    "mechanism": "連続する違いを、二つに分けて型にする"
+  },
+  "description": [
+    "外向と内向など、4組の組み合わせを4文字で表します。インターネットで広まっている無料の16タイプの診断は、正式なMBTIとは別のものです。"
+  ],
+  "research": [
+    "2005年の論文は、4文字の型から結論を導くには、かなりの注意が必要だとしました。直感的な魅力はあるものの、推進する人々の主張をまだ支えられない可能性があると結論づけています。[@pittenger-2005]"
+  ],
+  "misconceptions": [
+    "採用や配属、相性を決める根拠にするのは適切ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "型の説明に、多くの人に当てはまる内容が含まれると、自分に合っていると感じやすい。"
+    },
+    {
+      "targetId": "enneagram",
+      "type": "similar",
+      "note": "MBTIは16、エニアグラムは9つの型に、人の性格を分ける。",
+      "common": "人を型に分ける方法で、自己理解や研修で使われる",
+      "difference": "型の数と、もとになる理論が異なる"
+    },
+    {
+      "targetId": "blood-type-personality",
+      "type": "contrast",
+      "note": "MBTIは質問への回答、血液型性格診断は血液型から性格を分類する。",
+      "common": "人の性格を型に分ける",
+      "difference": "MBTIは少なくとも本人の回答に基づくが、血液型と性格には意味のある関係が見られていない"
+    }
+  ],
+  "sources": ["pittenger-2005"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "synchronicity",
+  "slug": "synchronicity",
+  "name": "シンクロニシティ",
+  "reading": "しんくろにしてぃ",
+  "englishName": "Synchronicity",
+  "aliases": [
+    {
+      "name": "共時性",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "意味のある偶然の一致",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "原因の結びつきがない出来事が、意味ありげに重なるという考え。偶然で説明できるものが多い。",
+  "experience": "思い浮かべた友人から、ちょうど電話がかかってきた。",
+  "categories": ["psychology", "mathematics-statistics"],
+  "tags": ["self-help", "doubtful", "probability", "everyday"],
+  "classification": ["hypothesis", "popular-term", "debated"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "偶然の一致は実際に起こるが、特別な力や意味を示す証拠はない。"
+  },
+  "profile": {
+    "subject": "意味を感じる偶然の一致",
+    "mechanism": "出来事の多さや、似た例まで数えることなどで説明できる"
+  },
+  "description": [
+    "心理学者カール・ユングの考えに由来します。自己啓発では、「引き寄せの前兆」や「運命の合図」として紹介されることがあります。"
+  ],
+  "research": [
+    "1989年の論文は、偶然の一致の多くは、隠れた原因、記憶や知覚の働き、近い例まで一致と数えること、そして「非常に多くの出来事があれば、珍しいことも起こる」という法則で説明できるとしました。[@diaconis-mosteller-1989]"
+  ],
+  "misconceptions": [
+    "偶然の一致に、個人が意味を見いだすこと自体は自由です。出来事に因果や予言の力があることとは、別の話です。"
+  ],
+  "relations": [
+    {
+      "targetId": "birthday-paradox",
+      "type": "related",
+      "note": "偶然の一致は直感より起こりやすいことを、誕生日のパラドックスは確率で示す。"
+    },
+    {
+      "targetId": "baader-meinhof-phenomenon",
+      "type": "related",
+      "note": "意識したものが目につきやすくなることで、偶然が重なったように感じる。"
+    },
+    {
+      "targetId": "law-of-attraction",
+      "type": "related",
+      "note": "シンクロニシティは、引き寄せの法則が働いている合図として紹介されることがある。"
+    }
+  ],
+  "sources": ["diaconis-mosteller-1989"],
+  "lastReviewedAt": "2026-12-22"
+}

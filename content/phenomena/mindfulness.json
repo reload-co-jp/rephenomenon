@@ -1,0 +1,49 @@
+{
+  "id": "mindfulness",
+  "slug": "mindfulness",
+  "name": "マインドフルネス",
+  "reading": "まいんどふるねす",
+  "englishName": "Mindfulness",
+  "aliases": [],
+  "summary": "今の体験に、評価を加えずに注意を向けること。不安などへの効果はあるが、万能ではない。",
+  "experience": "呼吸に集中したいのに、昼ご飯のことを考えている。",
+  "categories": ["psychology", "neuroscience"],
+  "tags": ["self-help", "attention", "medicine"],
+  "classification": ["academic-concept", "popular-term"],
+  "confidence": {
+    "level": "supported",
+    "note": "不安や抑うつ、痛みへの小から中程度の効果は支持されるが、何にでも効くという証拠はない。"
+  },
+  "profile": {
+    "subject": "呼吸や体の感覚など、今の体験",
+    "mechanism": "注意の向け方や、感情との距離の取り方が変わるという説"
+  },
+  "description": [
+    "仏教の瞑想に由来し、医療や企業の研修、自己啓発で広まっています。"
+  ],
+  "research": [
+    "2014年のメタ分析は、47の臨床試験、3515人の結果をまとめました。マインドフルネスの瞑想で、不安、抑うつ、痛みが改善するという中程度の確かさの証拠がありました。一方、前向きな気分、注意力、睡眠、体重などへの効果は、証拠が不十分か、効果がないという弱い証拠でした。運動や薬など、他の治療より優れているという証拠はありませんでした。[@goyal-2014]"
+  ],
+  "misconceptions": [
+    "集中力や仕事の能力が必ず上がる、という意味ではありません。"
+  ],
+  "limitations": [
+    "この項目は治療の助言ではありません。瞑想がつらく感じられる場合は中止し、治療中の人は主治医に相談してください。"
+  ],
+  "relations": [
+    {
+      "targetId": "ironic-process-theory",
+      "type": "contrast",
+      "note": "マインドフルネスでは浮かんだ考えに気づいて手放し、思考抑制の逆説的効果では考えを抑えようとして、かえって浮かびやすくなる。",
+      "common": "望まない考えとの付き合い方に関わる",
+      "difference": "マインドフルネスは、考えを無理に消そうとしない"
+    },
+    {
+      "targetId": "placebo-effect",
+      "type": "related",
+      "note": "どちらも、期待などの影響を分けるため、適切な比較が必要になる。2014年のメタ分析は、その点を考慮した試験だけを集めた。"
+    }
+  ],
+  "sources": ["goyal-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

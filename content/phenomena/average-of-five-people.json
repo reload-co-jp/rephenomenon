@@ -1,0 +1,53 @@
+{
+  "id": "average-of-five-people",
+  "slug": "average-of-five-people",
+  "name": "5人の法則",
+  "reading": "ごにんのほうそく",
+  "englishName": "Average of five people",
+  "aliases": [
+    {
+      "name": "5人の平均の法則",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "人は、最も長く一緒に過ごす5人の平均になるとされる格言。人数に科学的な根拠はない。",
+  "experience": "「年収は、周りの5人の平均になる」と言われた。",
+  "categories": ["sociology", "psychology"],
+  "tags": ["self-help", "doubtful", "social-influence"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "格言であり、「5人」や「平均」という数字に研究の裏づけは見当たらない。"
+  },
+  "profile": {
+    "subject": "身近な人と、自分の行動や収入",
+    "mechanism": "人から影響を受けることに加え、似た人が集まることなど"
+  },
+  "description": [
+    "人から影響を受けること自体は、珍しいことではありません。しかし、5人に限られることや、その平均になることは示されていません。"
+  ],
+  "history": [
+    "起業家で著述家のジム・ローンの言葉とされます。名言の由来を調べるサイトによると、確認できる早い例は、2005年の別の著者の自己啓発書での引用です。[@quoteinvestigator-2022]"
+  ],
+  "research": [
+    "人づき合いの影響は、測ること自体が難しいとされます。2008年の研究は、よく使われる分析の方法では、友人の間で「身長」や「にきび」、「頭痛」までうつるように見えることを示しました。似た人どうしの集まりや共通の環境を、影響と取り違えるおそれがあります。[@cohencole-fletcher-2008]"
+  ],
+  "misconceptions": [
+    "友人を「自分の平均を上げるかどうか」で選ぶべきだ、という根拠にはなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "similarity-attraction-effect",
+      "type": "related",
+      "note": "周りの人と似ているのは、影響を受けたためだけでなく、初めから似た人とつながりやすいためでもありうる。"
+    },
+    {
+      "targetId": "conformity",
+      "type": "related",
+      "note": "身近な人の意見や行動に合わせることは、実験で研究されている。"
+    }
+  ],
+  "sources": ["quoteinvestigator-2022", "cohencole-fletcher-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

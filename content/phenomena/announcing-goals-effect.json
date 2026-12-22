@@ -1,0 +1,42 @@
+{
+  "id": "announcing-goals-effect",
+  "slug": "announcing-goals-effect",
+  "name": "目標公言の逆効果",
+  "reading": "もくひょうこうげんのぎゃくこうか",
+  "englishName": "Going public with goals",
+  "aliases": [],
+  "summary": "目標を人に話すと、達成した気になって行動が減るとされる現象。ただし、公表が役立つ場合もある。",
+  "experience": "「作家になる」と宣言したら、書いた気になってしまった。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["self-help", "doubtful", "social-influence"],
+  "classification": ["empirical-effect", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "目標の種類や、何を人に伝えるかによって結果が異なる。"
+  },
+  "profile": {
+    "subject": "人に知られた目標と、その後の行動",
+    "mechanism": "目標の自分に近づいたという、早すぎる満足"
+  },
+  "description": [
+    "自己啓発では、「目標は公言すべきだ」という助言と、「人に話すな」という助言の両方が見られます。"
+  ],
+  "research": [
+    "2009年の4つの実験では、「法律家になる」など、なりたい自分に関わる行動の意図を他人に知られると、知られなかった場合より、行動が少なくなりました。人に知られることで、すでに目標の自分に近づいた感覚が生まれるとしています。[@gollwitzer-2009]",
+    "2016年のメタ分析では、目標への進み具合を確かめる方法の効果は、結果を報告したり公表したりする場合に、より大きくなりました。[@harkin-2016]"
+  ],
+  "misconceptions": [
+    "目標を人に話すと必ず失敗する、という意味ではありません。意図だけを伝えることと、進み具合を報告することは異なります。"
+  ],
+  "relations": [
+    {
+      "targetId": "positive-fantasy-effect",
+      "type": "similar",
+      "note": "目標公言の逆効果は人に知られること、ポジティブな空想の逆効果は心地よい想像によって、行動が減るとされる。",
+      "common": "実現する前に満足し、努力が減る",
+      "difference": "目標公言の逆効果では、他人に認識されることが重要になる"
+    }
+  ],
+  "sources": ["gollwitzer-2009", "harkin-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

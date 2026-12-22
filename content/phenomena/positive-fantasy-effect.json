@@ -1,0 +1,47 @@
+{
+  "id": "positive-fantasy-effect",
+  "slug": "positive-fantasy-effect",
+  "name": "ポジティブな空想の逆効果",
+  "reading": "ぽじてぃぶなくうそうのぎゃくこうか",
+  "englishName": "Paradoxical effect of positive fantasies",
+  "aliases": [],
+  "summary": "理想の未来を心地よく空想するほど、かえって努力や成果が減ることがある現象。",
+  "experience": "合格後の生活を想像して満足し、勉強が進まない。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "expectation", "work"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "複数の場面で報告されている。成功を予想することと、空想することを区別する必要がある。"
+  },
+  "profile": {
+    "subject": "将来の成功の思い描き方",
+    "mechanism": "空想の中で満足し、努力する力がわきにくくなるという説"
+  },
+  "description": [
+    "「成功した自分を思い描こう」という助言は、自己啓発の定番です。しかし、心地よい空想だけでは、準備の必要性や障害に目が向きにくくなります。"
+  ],
+  "research": [
+    "2002年の研究は、就職活動、恋愛、試験、手術後の回復の4つの場面を調べました。実現しそうだという予想は、大きな努力や良い成果と結びつきました。心地よい空想では、反対の結果でした。[@oettingen-mayer-2002]",
+    "1999年の実験では、試験の前に、良い勉強の仕方を思い描いた学生は、勉強時間が増え、成績も上がりました。良い成績を取る場面を思い描くことには、同じ利点が示されませんでした。[@pham-taylor-1999]"
+  ],
+  "misconceptions": [
+    "前向きになってはいけない、という意味ではありません。実現への期待や、手順を思い描くことは、別の結果につながりました。"
+  ],
+  "relations": [
+    {
+      "targetId": "law-of-attraction",
+      "type": "contrast",
+      "note": "引き寄せの法則は願った未来を思い描くよう勧めるが、ポジティブな空想の逆効果はその空想が努力を減らしうることを示す。",
+      "common": "望む未来を心に描くことの影響を扱う",
+      "difference": "ポジティブな空想の逆効果は、実際の努力や成果を測った研究に基づく"
+    },
+    {
+      "targetId": "planning-fallacy",
+      "type": "related",
+      "note": "どちらも、うまくいく未来を思い描くとき、障害を見落としやすいことに関わる。"
+    }
+  ],
+  "sources": ["oettingen-mayer-2002", "pham-taylor-1999"],
+  "lastReviewedAt": "2026-12-22"
+}

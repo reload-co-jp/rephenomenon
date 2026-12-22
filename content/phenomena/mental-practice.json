@@ -1,0 +1,51 @@
+{
+  "id": "mental-practice",
+  "slug": "mental-practice",
+  "name": "イメージトレーニング",
+  "reading": "いめーじとれーにんぐ",
+  "englishName": "Mental practice",
+  "aliases": [
+    {
+      "name": "メンタルリハーサル",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "体を動かさずに、動作や手順を頭の中で練習する方法。成績を高める効果が報告されている。",
+  "experience": "本番の前に、最初の一音から頭の中で弾いてみる。",
+  "categories": ["psychology", "neuroscience"],
+  "tags": ["self-help", "learning"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported",
+    "note": "練習としての効果は支持されている。願いを思い描けば実現するという主張とは異なる。"
+  },
+  "profile": {
+    "subject": "運動や演奏、作業などの技能",
+    "mechanism": "動作や手順を頭の中で繰り返す"
+  },
+  "description": [
+    "成功した場面をただ夢見るのではなく、どのように行うかを思い描く練習です。"
+  ],
+  "examples": ["競技の前に、助走から着地までを順に思い描く。"],
+  "research": [
+    "1994年のメタ分析は、頭の中での練習が、成績に良い効果を持つことを示しました。効果の大きさは、課題の種類、練習から本番までの間隔、練習の長さによって変わりました。[@driskell-1994]"
+  ],
+  "misconceptions": ["実際の練習が不要になるわけではありません。"],
+  "relations": [
+    {
+      "targetId": "law-of-attraction",
+      "type": "confused-with",
+      "note": "イメージトレーニングは技能の手順を頭の中で練習すること、引き寄せの法則は願った出来事が現実になるという主張を指す。",
+      "common": "どちらも、頭の中で思い描くことを勧める",
+      "difference": "イメージトレーニングの対象は、自分の動作や手順である"
+    },
+    {
+      "targetId": "testing-effect",
+      "type": "related",
+      "note": "どちらも、頭の中で能動的に再現することが、後の成績に役立つ学習の方法である。"
+    }
+  ],
+  "sources": ["driskell-1994"],
+  "lastReviewedAt": "2026-12-22"
+}

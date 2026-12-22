@@ -1,0 +1,52 @@
+{
+  "id": "affirmation",
+  "slug": "affirmation",
+  "name": "アファメーション",
+  "reading": "あふぁめーしょん",
+  "englishName": "Positive self-statements",
+  "aliases": [
+    {
+      "name": "肯定的自己暗示",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "「私はできる」などの肯定的な言葉を、自分に繰り返す方法。効果は人により、逆効果の報告もある。",
+  "experience": "鏡に向かって「私は最高」と唱えたら、むなしくなった。",
+  "categories": ["psychology"],
+  "tags": ["self-help", "doubtful", "self-perception"],
+  "classification": ["academic-concept", "popular-term", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "人によっては気分が良くなるが、自尊心の低い人では逆効果になったという実験がある。"
+  },
+  "profile": {
+    "subject": "自分に向けた肯定的な言葉",
+    "mechanism": "言葉と自分への見方との隔たりが大きいと、反発が生じるという説"
+  },
+  "description": [
+    "自己啓発の本で、自信を高める方法としてよく勧められます。唱えるだけで現実が変わるという主張には、根拠がありません。"
+  ],
+  "research": [
+    "2009年の研究では、「私は愛される人間だ」という言葉を繰り返すと、自尊心の低い人では、繰り返さなかった場合より気分が悪くなりました。自尊心の高い人では気分が良くなりましたが、わずかな変化でした。[@wood-2009]"
+  ],
+  "misconceptions": [
+    "自分にとって大切な価値観を書き出す「自己肯定化」の研究とは、方法が異なります。その結果を、肯定的な言葉を唱える方法の証拠にすることはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "law-of-attraction",
+      "type": "related",
+      "note": "アファメーションは、引き寄せの法則を実践する方法の一つとして紹介されることが多い。"
+    },
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "contrast",
+      "note": "アファメーションでは自分についての言葉、真実性の錯覚では一般的な情報を繰り返す。",
+      "common": "言葉の繰り返しが、受け取り方に影響するかを扱う",
+      "difference": "アファメーションでは、繰り返しても反対の結果になることが示されている"
+    }
+  ],
+  "sources": ["wood-2009"],
+  "lastReviewedAt": "2026-12-22"
+}
