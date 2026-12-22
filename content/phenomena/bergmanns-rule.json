@@ -1,0 +1,44 @@
+{
+  "id": "bergmanns-rule",
+  "slug": "bergmanns-rule",
+  "name": "ベルクマンの法則",
+  "reading": "べるくまんのほうそく",
+  "englishName": "Bergmann's rule",
+  "aliases": [
+    {
+      "name": "ベルクマンの規則",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "近い仲間の恒温動物では、寒い地域にすむものほど、体が大きい傾向があるという経験則。",
+  "experience": "動物園で、北のクマほど大きいことに気づいた。",
+  "categories": ["biology", "nature"],
+  "tags": ["nature-observation", "evolution"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "多くの鳥類と哺乳類に当てはまるが、例外も少なくない。"
+  },
+  "profile": {
+    "subject": "鳥類や哺乳類の体の大きさ",
+    "mechanism": "体が大きいほど、体重あたりの表面積が小さく熱が逃げにくい、という説明が知られる"
+  },
+  "description": [
+    "同じ形なら、体が大きいほど、体積に対する表面積の割合は小さくなります。熱を作る部分に比べて逃がす部分が少なくなるため、寒い土地で有利だという説明です。"
+  ],
+  "examples": ["本州のニホンジカより、北海道のエゾシカの方が大きい。"],
+  "history": ["19世紀のドイツの生物学者カール・ベルクマンの名に由来します。"],
+  "research": [
+    "鳥類94種、哺乳類149種を調べた2003年のレビューでは、鳥類の72%以上、哺乳類の65%がこの傾向に従っていました。[@meiri-dayan-2003]"
+  ],
+  "misconceptions": [
+    "例外のない法則ではありません。寒い地域にも小さな動物はいます。"
+  ],
+  "limitations": [
+    "熱の逃げにくさだけが理由とは限りません。食べ物の量なども関わると論じられています。"
+  ],
+  "relations": [],
+  "sources": ["meiri-dayan-2003"],
+  "lastReviewedAt": "2026-12-22"
+}

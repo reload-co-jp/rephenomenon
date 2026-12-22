@@ -1,0 +1,49 @@
+{
+  "id": "brazil-nut-effect",
+  "slug": "brazil-nut-effect",
+  "name": "ブラジルナッツ効果",
+  "reading": "ぶらじるなっつこうか",
+  "englishName": "Brazil nut effect",
+  "aliases": [
+    {
+      "name": "粒径偏析",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "大きさの違う粒を混ぜて揺すると、大きな粒が上に浮かんでくる現象。",
+  "experience": "ミックスナッツの袋は、いつも大粒が上にある。",
+  "categories": ["physics"],
+  "tags": ["everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "大きさの異なる粒の混合物",
+    "mechanism": "揺れでできた隙間に小さな粒が入り、大きな粒が押し上げられる"
+  },
+  "description": [
+    "よく振れば均一に混ざるはずなのに、大きな粒ほど上に集まります。缶入りのナッツで、大きなブラジルナッツが上に現れることから名付けられました。"
+  ],
+  "examples": [
+    "シリアルの箱の底に、細かな粉がたまる。",
+    "畑の石が、毎年のように地表へ出てくる。似た仕組みに加え、土の凍結も関わる。"
+  ],
+  "research": [
+    "1987年の計算機を使った研究は、大きな球が小さな球より密度が高い場合でも、揺すると上に来ることを示しました。大きな粒が浮く間に、その下の隙間に小さな粒が入り込むという、局所的な仕組みによるものです。[@rosato-1987]"
+  ],
+  "misconceptions": ["大きな粒が軽いから浮くのではありません。"],
+  "limitations": [
+    "容器の形、揺らし方、粒の密度などの条件によっては、大きな粒が沈むこともあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "coffee-ring-effect",
+      "type": "related",
+      "note": "どちらも身近な粒の偏りを扱う。ブラジルナッツ効果は乾いた粒の揺れ、コーヒーリング効果は液体の流れによる。"
+    }
+  ],
+  "sources": ["rosato-1987"],
+  "lastReviewedAt": "2026-12-22"
+}

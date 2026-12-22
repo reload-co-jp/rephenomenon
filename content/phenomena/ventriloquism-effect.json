@@ -1,0 +1,57 @@
+{
+  "id": "ventriloquism-effect",
+  "slug": "ventriloquism-effect",
+  "name": "腹話術効果",
+  "reading": "ふくわじゅつこうか",
+  "englishName": "Ventriloquism effect",
+  "aliases": [
+    {
+      "name": "腹話術師効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Ventriloquist effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "音が、実際の音源ではなく、同時に動いて見えるものの方から聞こえるように感じる現象。",
+  "experience": "スピーカーは横にあるのに、声は俳優の口から聞こえる。",
+  "categories": ["cognition", "neuroscience"],
+  "tags": ["perception", "illusion", "light-and-sound"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "音と映像が同時に示される場面",
+    "mechanism": "目と耳の情報を、信頼できる方に重みをつけて組み合わせる"
+  },
+  "description": [
+    "腹話術師の声が人形から聞こえるのは、声を飛ばしているからではありません。人形の口の動きが、音の場所の感じ方を引き寄せているためです。映画やテレビで毎日のように体験しています。"
+  ],
+  "examples": [
+    "会議室の画面に映った人の声が、天井のスピーカーではなく画面から聞こえる。"
+  ],
+  "research": [
+    "2004年の研究では、映像がはっきりしていれば視覚が優先されましたが、ひどくぼやけると、逆に音が見える場所を引き寄せました。どちらか一方が常に勝つのではなく、信頼できる情報が重視されることを示しています。[@alais-burr-2004]"
+  ],
+  "misconceptions": ["「目はいつも耳より強い」というわけではありません。"],
+  "relations": [
+    {
+      "targetId": "mcgurk-effect",
+      "type": "similar",
+      "note": "腹話術効果は音の聞こえる場所、マガーク効果は聞こえる言葉の音が、見えるものによって変わる。",
+      "common": "目で見た情報が、音の聞こえ方を変える",
+      "difference": "腹話術効果は音の位置、マガーク効果は言葉の音に影響する"
+    },
+    {
+      "targetId": "rubber-hand-illusion",
+      "type": "related",
+      "note": "どちらも複数の感覚を組み合わせる過程で生じ、感じる場所がずれる。"
+    }
+  ],
+  "sources": ["alais-burr-2004"],
+  "lastReviewedAt": "2026-12-22"
+}

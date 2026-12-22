@@ -1,0 +1,45 @@
+{
+  "id": "magnus-effect",
+  "slug": "magnus-effect",
+  "name": "マグヌス効果",
+  "reading": "まぐぬすこうか",
+  "englishName": "Magnus effect",
+  "aliases": [
+    {
+      "name": "マグナス効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "回転しながら進む球などに、進む方向と垂直な力が働き、軌道が曲がる現象。",
+  "experience": "壁を越えたボールが、急に曲がってゴールに入った。",
+  "categories": ["physics"],
+  "tags": ["everyday"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "空気や水の中を回転しながら進む物体",
+    "mechanism": "回転に引きずられて流れが曲がり、その反作用を受ける"
+  },
+  "description": [
+    "野球のカーブ、サッカーの曲がるフリーキック、テニスのトップスピン。球に回転をかけると、周りの空気の流れが左右で非対称になり、球が横や下へ押されます。"
+  ],
+  "examples": [
+    "回転をかけた卓球の球が、急に落ちる。",
+    "風の力で円筒を回して進む船に利用される。"
+  ],
+  "history": [
+    "19世紀のドイツの物理学者ハインリヒ・グスタフ・マグヌスの名に由来します。"
+  ],
+  "research": [
+    "1959年に発表された風洞の実験では、野球のボールの曲がりは、回転の速さと風速の2乗に比例しました。投球では最大で約25〜43cm曲がると見積もられました。[@briggs-1959]"
+  ],
+  "misconceptions": [
+    "回転する球が必ず同じ向きに曲がるわけではありません。滑らかな球では、低速で逆向きに曲がることも確かめられています。[@briggs-1959]"
+  ],
+  "relations": [],
+  "sources": ["briggs-1959"],
+  "lastReviewedAt": "2026-12-22"
+}

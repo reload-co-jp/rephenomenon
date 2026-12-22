@@ -1,0 +1,63 @@
+{
+  "id": "false-consensus-effect",
+  "slug": "false-consensus-effect",
+  "name": "偽の合意効果",
+  "reading": "にせのごういこうか",
+  "englishName": "False consensus effect",
+  "aliases": [
+    {
+      "name": "フォールス・コンセンサス効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "総意誤認効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分の意見や行動を、実際以上に多くの人に共通するものだと見積もる傾向。",
+  "experience": "「みんなそう思ってる」と言ったら、誰もうなずかなかった。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "social-influence"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "自分と同じ考えの人の割合",
+    "mechanism": "自分や身近な人の考えを手がかりに、全体を推測する"
+  },
+  "description": [
+    "自分にとって普通のことは、世間でも普通だと感じられます。その結果、違う選択をする人を「変わっている」と見てしまうことがあります。"
+  ],
+  "examples": [
+    "目玉焼きには当然しょうゆだと思っていたら、職場の半分は違った。",
+    "自分が使わない機能を、誰も使わないはずだと考えて削る。"
+  ],
+  "history": [
+    "1977年、リー・ロスらは、宣伝の看板を身につけて学内を歩く依頼を引き受けるかどうかを学生に尋ねました。引き受けた人は、断った人よりも、他の学生も引き受けるだろうと高く見積もりました。[@ross-1977]"
+  ],
+  "research": [
+    "115件の検証をまとめた1985年のメタ分析でも、この効果が確かめられています。[@mullen-1985]"
+  ],
+  "misconceptions": [
+    "自分の意見が多数派だと必ず思い込む、という意味ではありません。少数派の自覚がある人でも、その割合を高めに見積もることがあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "spotlight-effect",
+      "type": "similar",
+      "note": "偽の合意効果は自分の考えがどれだけ共有されているか、スポットライト効果は自分がどれだけ注目されているかの見積もりに現れる。",
+      "common": "自分の視点を基準に、他人を推測する",
+      "difference": "偽の合意効果は意見や行動の割合、スポットライト効果は注目の度合いを大きく見積もる"
+    },
+    {
+      "targetId": "echo-chamber",
+      "type": "related",
+      "note": "似た意見ばかりに囲まれるエコーチェンバーでは、自分の考えが多数派だと見積もりやすくなる可能性がある。"
+    }
+  ],
+  "sources": ["ross-1977", "mullen-1985"],
+  "lastReviewedAt": "2026-12-22"
+}

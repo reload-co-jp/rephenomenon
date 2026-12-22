@@ -1,0 +1,61 @@
+{
+  "id": "von-restorff-effect",
+  "slug": "von-restorff-effect",
+  "name": "フォン・レストルフ効果",
+  "reading": "ふぉんれすとるふこうか",
+  "englishName": "Von Restorff effect",
+  "aliases": [
+    {
+      "name": "孤立効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "レストルフ効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Isolation effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "似たものが並ぶ中で、一つだけ異なるものが記憶に残りやすい現象。",
+  "experience": "黒いスーツの列で、赤いネクタイの人だけ覚えている。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "attention"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "一覧の中で異質な項目",
+    "mechanism": "周りとの違いが、思い出す手がかりになる"
+  },
+  "description": [
+    "単語の一覧に一つだけ数字が混ざると、その数字は覚えやすくなります。大切な部分だけに色をつける工夫は、この性質を利用したものです。"
+  ],
+  "examples": [
+    "同じような自己紹介が続く中、変わった趣味の人だけ記憶に残る。",
+    "教科書を全部マーカーで塗ると、かえって何も目立たない。"
+  ],
+  "history": [
+    "心理学者ヘドヴィヒ・フォン・レストルフの1933年の論文に由来するとされます。[@hunt-1995]"
+  ],
+  "research": [
+    "目立って注意を引くからだと説明されがちですが、レストルフ自身は、目立つことは必須ではないという証拠を示し、周りとの類似性の中で考える必要があると論じていました。[@hunt-1995]"
+  ],
+  "misconceptions": [
+    "派手であれば覚えられる、という意味ではありません。周りとの違いが鍵です。"
+  ],
+  "relations": [
+    {
+      "targetId": "serial-position-effect",
+      "type": "related",
+      "note": "どちらも一覧の中で特定の項目が思い出しやすくなる。フォン・レストルフ効果は他との違い、系列位置効果は順番による。"
+    }
+  ],
+  "sources": ["hunt-1995"],
+  "lastReviewedAt": "2026-12-22"
+}

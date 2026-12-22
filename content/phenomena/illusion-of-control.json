@@ -1,0 +1,58 @@
+{
+  "id": "illusion-of-control",
+  "slug": "illusion-of-control",
+  "name": "コントロールの錯覚",
+  "reading": "こんとろーるのさっかく",
+  "englishName": "Illusion of control",
+  "aliases": [
+    {
+      "name": "制御幻想",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "統制の錯覚",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "偶然で決まる結果に、自分の力が及んでいるように感じる傾向。",
+  "experience": "大きい目を出したくて、さいころを強めに振る。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "probability", "self-perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "偶然で決まる結果",
+    "mechanism": "選ぶ、慣れるなど、技能が必要な場面と似た要素に影響される"
+  },
+  "description": [
+    "くじの当たりやすさは、誰が選んでも同じです。それでも、自分で選んだ番号の方が当たりそうに思えます。"
+  ],
+  "examples": [
+    "人に渡されたくじより、自分で引いたくじを信じる。",
+    "応援している試合を見ると負けるので、テレビを消す。"
+  ],
+  "history": [
+    "1975年、エレン・ランガーは、宝くじの券を自分で選ぶ、なじみのある券を使うなど、技能が関わる場面に似た要素があると、偶然の結果にも不相応な自信を持つことを示しました。[@langer-1975]"
+  ],
+  "misconceptions": [
+    "実際に影響を与えられることへの自信まで、錯覚とは呼びません。"
+  ],
+  "relations": [
+    {
+      "targetId": "gamblers-fallacy",
+      "type": "related",
+      "note": "どちらも偶然の結果についての思い違い。コントロールの錯覚は自分の影響、ギャンブラーの誤謬は過去の結果の影響を誤って信じる。"
+    },
+    {
+      "targetId": "optimism-bias",
+      "type": "related",
+      "note": "自分で結果を動かせるという感覚は、将来を楽観的に見積もる要因の一つと考えられている。"
+    }
+  ],
+  "sources": ["langer-1975"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "size-weight-illusion",
+  "slug": "size-weight-illusion",
+  "name": "大きさ―重さ錯覚",
+  "reading": "おおきさおもささっかく",
+  "englishName": "Size–weight illusion",
+  "aliases": [
+    {
+      "name": "シャルパンティエ錯覚",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Charpentier illusion",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "同じ重さでも、小さいものの方が、大きいものより重く感じられる錯覚。",
+  "experience": "小さな箱を持ち上げたら、見た目よりずっしりきた。",
+  "categories": ["cognition", "neuroscience"],
+  "tags": ["perception", "illusion", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "錯覚は確立しているが、仕組みについては合意がない。"
+  },
+  "profile": {
+    "subject": "同じ重さで大きさの違う物",
+    "mechanism": "大きいほど重いという予想とのずれが関わると論じられる"
+  },
+  "description": [
+    "大きな箱と小さな箱を同じ重さに作り、順に持ち上げると、小さい方が重く感じられます。両方が同じ重さだと知らされても、感じ方は残ります。"
+  ],
+  "examples": ["小型なのに中身の詰まった電池が、妙に重く感じる。"],
+  "research": [
+    "2000年の研究では、何度も持ち上げるうちに指先の力は正しい重さに合うようになりましたが、錯覚は消えませんでした。力の見込み違いだけでは説明できないことになります。[@flanagan-beltzner-2000]",
+    "材質、温度、色、形によって起こる似た錯覚もあります。100年を超える研究でも、仕組みについての合意はほとんどありません。[@buckingham-2014]"
+  ],
+  "misconceptions": [
+    "「1kgの鉄と1kgの綿はどちらが重いか」という言葉のなぞなぞとは違い、実際に持ったときの感じ方の違いです。"
+  ],
+  "relations": [
+    {
+      "targetId": "rubber-hand-illusion",
+      "type": "related",
+      "note": "どちらも目で見た情報が、体で感じる感覚を変えることを示す。"
+    },
+    {
+      "targetId": "stroop-effect",
+      "type": "related",
+      "note": "どちらも、真実を知っていても別の情報の影響を取り除きにくいことを示す。"
+    }
+  ],
+  "sources": ["flanagan-beltzner-2000", "buckingham-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

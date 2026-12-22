@@ -1,0 +1,56 @@
+{
+  "id": "misinformation-effect",
+  "slug": "misinformation-effect",
+  "name": "事後情報効果",
+  "reading": "じごじょうほうこうか",
+  "englishName": "Misinformation effect",
+  "aliases": [
+    {
+      "name": "誤情報効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "出来事の後に触れた情報や質問の言葉によって、出来事の記憶が変わる現象。",
+  "experience": "友人の話を聞くうちに、見ていない場面まで思い出した。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "communication", "language"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "出来事の後に得た情報",
+    "mechanism": "後から入った情報が、元の記憶と混ざる"
+  },
+  "description": [
+    "記憶は録画のように保管されているわけではありません。後で聞いた話や質問の言い回しが、いつの間にか「自分が見たこと」に加わることがあります。"
+  ],
+  "examples": [
+    "報道を見た後では、事故の瞬間に自分が見たものと区別できない。",
+    "「赤い車はどこで止まった?」と聞かれ、車が赤かったと思い込む。"
+  ],
+  "history": [
+    "1974年、エリザベス・ロフタスとジョン・パーマーは、自動車事故の映像を見せた後、質問の動詞を変えるだけで、速度の推定や、割れたガラスを見たという報告が変わることを示しました。[@loftus-palmer-1974]"
+  ],
+  "research": [
+    "30年間の研究を振り返ったレビューでは、誤った情報が、細部の変化にとどまらず、記憶をさまざまに変えうることが示されています。[@loftus-2005]"
+  ],
+  "misconceptions": [
+    "証言がすべて信用できないという意味ではありません。誘導しない質問や、早い時期の記録が重要になります。"
+  ],
+  "relations": [
+    {
+      "targetId": "false-memory",
+      "type": "broader",
+      "note": "事後情報効果は、虚偽記憶が生じる仕組みの一つである。"
+    },
+    {
+      "targetId": "mandela-effect",
+      "type": "related",
+      "note": "後から触れた誤った情報が記憶に加わる事後情報効果は、マンデラ効果の説明の一つとして挙げられる。"
+    }
+  ],
+  "sources": ["loftus-palmer-1974", "loftus-2005"],
+  "lastReviewedAt": "2026-12-22"
+}

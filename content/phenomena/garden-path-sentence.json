@@ -1,0 +1,61 @@
+{
+  "id": "garden-path-sentence",
+  "slug": "garden-path-sentence",
+  "name": "ガーデンパス文",
+  "reading": "がーでんぱすぶん",
+  "englishName": "Garden-path sentence",
+  "aliases": [
+    {
+      "name": "袋小路文",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ガーデンパス効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "読み進める途中で、最初に思った文の構造が間違いだと分かり、読み直しが必要になる文。",
+  "experience": "見出しを二度読みして、やっと意味が分かった。",
+  "categories": ["linguistics", "cognition"],
+  "tags": ["language"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "途中まで複数の解釈ができる文",
+    "mechanism": "読み終える前に構造を決め、後から修正を迫られる"
+  },
+  "description": [
+    "「太郎が花子を殴った男を捕まえた」。途中までは、太郎が花子を殴ったように読めます。ところが「男を」まで来ると、殴ったのは男だったと気づきます。",
+    "英語の「庭の小道へ誘い込む」という、人をだますことを表す言い回しから名付けられました。"
+  ],
+  "examples": [
+    "助詞を省いたニュースの見出しで、誰が何をしたのかを取り違える。"
+  ],
+  "mechanism": [
+    "私たちは文の最後を待たず、読みながら構造を組み立てています。普段は素早く理解できますが、予想が外れると、組み立て直しが必要になります。"
+  ],
+  "research": [
+    "2001年の研究では、文を最後まで読んでも、最初の誤った解釈の一部が残ることが示されました。言葉の理解は、完全な構造を作るより、「十分に役立つ」解釈を目指しているという考えにつながっています。[@christianson-2001]"
+  ],
+  "misconceptions": [
+    "文法の誤った文ではありません。文法としては正しくても、読みにくい文です。"
+  ],
+  "relations": [
+    {
+      "targetId": "typoglycemia",
+      "type": "related",
+      "note": "どちらも、読み手が予想しながら文章を読んでいることをうかがわせる。ガーデンパス文は構造、タイポグリセミアは文字の並びに関わる。"
+    },
+    {
+      "targetId": "anchoring",
+      "type": "related",
+      "note": "ガーデンパス文で最初の解釈が残ることは、先に得た情報から十分に離れられないという点でアンカリングに似ている。"
+    }
+  ],
+  "sources": ["christianson-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

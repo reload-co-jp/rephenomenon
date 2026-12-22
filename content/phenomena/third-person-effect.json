@@ -1,0 +1,61 @@
+{
+  "id": "third-person-effect",
+  "slug": "third-person-effect",
+  "name": "第三者効果",
+  "reading": "だいさんしゃこうか",
+  "englishName": "Third-person effect",
+  "aliases": [
+    {
+      "name": "第三者認知",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Third-person perception",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "広告や報道などの影響を、自分より他の人の方が受けやすいと考える傾向。",
+  "experience": "「みんな広告にだまされてる」。自分のかごにも新商品。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["communication", "self-perception", "internet"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "メディアの影響の見積もり",
+    "mechanism": "自分は見抜けると思い、他人の判断力を低く見る"
+  },
+  "description": [
+    "暴力的な映像や誤情報について聞かれると、「自分は大丈夫だが、他の人が心配だ」と答えがちです。その心配が、規制を支持するといった行動につながることもあります。"
+  ],
+  "examples": [
+    "誤情報対策は必要だと思うが、自分がだまされたとは考えない。",
+    "品切れのうわさを信じないのに、他の人が買い占めると思って買いに走る。"
+  ],
+  "history": [
+    "1983年、W・フィリップス・デイヴィソンが論文で名付けました。[@davison-1983]"
+  ],
+  "research": [
+    "106の研究をまとめた2008年のメタ分析では、影響の好ましさが重要で、受けたくない影響ほど「他人の方が受ける」と考えやすいことが示されました。[@sun-2008]"
+  ],
+  "misconceptions": [
+    "他人が実際に影響を受けていないという意味ではありません。自分との差の見積もりについての現象です。"
+  ],
+  "relations": [
+    {
+      "targetId": "better-than-average-effect",
+      "type": "related",
+      "note": "自分は平均的な人より見抜く力があるという見方が、第三者効果の背景にあると論じられる。"
+    },
+    {
+      "targetId": "filter-bubble",
+      "type": "related",
+      "note": "どちらもメディアの影響を考えるときに現れる。第三者効果は影響の見積もり、フィルターバブルは届く情報の偏りを扱う。"
+    }
+  ],
+  "sources": ["davison-1983", "sun-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

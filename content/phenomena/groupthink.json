@@ -1,0 +1,65 @@
+{
+  "id": "groupthink",
+  "slug": "groupthink",
+  "name": "集団思考",
+  "reading": "しゅうだんしこう",
+  "englishName": "Groupthink",
+  "aliases": [
+    {
+      "name": "集団浅慮",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "グループシンク",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "まとまりを保つことを優先し、集団が反対意見や別の選択肢を十分に検討しないまま決定してしまうこと。",
+  "experience": "全員が懸念に気づいていたのに、誰も言わずに決まった。",
+  "categories": ["psychology", "sociology"],
+  "tags": ["social-influence", "decision-making", "work"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "考え方として影響力は大きいが、理論全体を裏づける実証研究は限られている。"
+  },
+  "profile": {
+    "subject": "結びつきの強い集団の意思決定",
+    "mechanism": "異論を控え、合意していることを優先する"
+  },
+  "description": [
+    "優秀な人が集まっても、よい決定ができるとは限りません。仲のよさや強い指導者への配慮から、疑問が口にされなくなることがあります。"
+  ],
+  "examples": [
+    "部長の案に全員が賛成し、会議が5分で終わる。",
+    "「今さら言えない」と、計画の問題点が報告されない。"
+  ],
+  "history": [
+    "心理学者アーヴィング・ジャニスが、1970年代に政治的な決定の失敗例をもとに提唱した理論です。"
+  ],
+  "research": [
+    "25年間の研究を振り返った1998年のレビューは、集団思考の考え方が研究を刺激してきたことを認めつつ、実証研究はまだ少なく、理論から生まれた考えの多くは検証されていないと述べています。[@esser-1998]"
+  ],
+  "misconceptions": [
+    "集団で決めること自体が悪いのではありません。反対意見を出す役割を決めるなど、進め方で防ぐ工夫が提案されています。"
+  ],
+  "limitations": [
+    "失敗した決定を後から分析すると、集団思考の特徴が見つかりやすいという問題があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "conformity",
+      "type": "related",
+      "note": "集団思考では、周囲に合わせて異論を控える同調が働くと考えられている。"
+    },
+    {
+      "targetId": "hindsight-bias",
+      "type": "related",
+      "note": "失敗した決定を集団思考で説明するときは、結果を知った後の振り返りであるため、後知恵バイアスに注意が必要になる。"
+    }
+  ],
+  "sources": ["esser-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "contagious-yawning",
+  "slug": "contagious-yawning",
+  "name": "あくびの伝染",
+  "reading": "あくびのでんせん",
+  "englishName": "Contagious yawning",
+  "aliases": [
+    {
+      "name": "伝染性あくび",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "他人のあくびを見たり聞いたりすると、自分もあくびが出やすくなる現象。",
+  "experience": "向かいの人のあくびを見て、つられて大あくび。",
+  "categories": ["biology", "psychology", "behavior"],
+  "tags": ["everyday", "social-influence"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "うつることは確立しているが、共感との関係には議論がある。"
+  },
+  "profile": {
+    "subject": "他人のあくび",
+    "mechanism": "他人の状態に同調する働きや、注意の向け方が関わるという説がある"
+  },
+  "description": [
+    "眠くもないのに、誰かのあくびを見ると出てしまう。写真や、あくびという文字を読むだけで出そうになる人もいます。"
+  ],
+  "examples": ["会議で一人があくびをすると、順に広がっていく。"],
+  "research": [
+    "大人の日常のあくびを1年間観察した2011年の研究では、うつりやすさは相手との親しさと関係していました。家族で最も多く、友人、知人、見知らぬ人の順に少なくなりました。[@norscia-palagi-2011]"
+  ],
+  "misconceptions": [
+    "うつらないからといって、冷たい人だとはいえません。親しい人ほどよく見ているなど、注意の違いで説明できる部分もあると指摘されています。"
+  ],
+  "relations": [
+    {
+      "targetId": "conformity",
+      "type": "contrast",
+      "note": "あくびの伝染は意図せず起こる反応、同調は周囲の意見や行動に自分を合わせることを指す。",
+      "common": "周囲の人と同じ行動が現れる",
+      "difference": "あくびの伝染は体の自動的な反応、同調は判断や集団の圧力が関わる"
+    }
+  ],
+  "sources": ["norscia-palagi-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

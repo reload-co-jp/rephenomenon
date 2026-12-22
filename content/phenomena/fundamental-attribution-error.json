@@ -1,0 +1,68 @@
+{
+  "id": "fundamental-attribution-error",
+  "slug": "fundamental-attribution-error",
+  "name": "根本的な帰属の誤り",
+  "reading": "こんぽんてきなきぞくのあやまり",
+  "englishName": "Fundamental attribution error",
+  "aliases": [
+    {
+      "name": "対応バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Correspondence bias",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "基本的帰属錯誤",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "他人の行動を、その場の事情ではなく、性格や能力のせいだと考えすぎる傾向。",
+  "experience": "返信が遅い相手を、だらしない人だと決めつけた。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "communication"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "他人の行動の原因",
+    "mechanism": "目につく本人に注目し、見えにくい事情を見落とす"
+  },
+  "description": [
+    "店員の態度が素っ気ないと、「感じの悪い人だ」と思いがちです。実際には、直前に難しい対応をしていたのかもしれません。行動した人は目に入りますが、置かれた状況は見えにくいものです。"
+  ],
+  "examples": [
+    "会議に遅れた同僚を、時間にルーズな人だと考える。",
+    "台本どおりに悪役を演じた俳優を、本人も意地悪だと感じる。"
+  ],
+  "mechanism": [
+    "状況に気づかないこと、状況の力を正しく見積もれないこと、行動を大げさに受け取ること、最初の印象を十分に修正できないことの四つが挙げられています。[@gilbert-malone-1995]"
+  ],
+  "history": [
+    "1967年、エドワード・ジョーンズとヴィクター・ハリスが、書き手の意見を文章からどう推測するかを調べた研究が、代表的な出発点とされます。[@jones-harris-1967]"
+  ],
+  "misconceptions": [
+    "性格が行動に影響しないという意味ではありません。状況の影響を小さく見積もりやすい、という傾向です。"
+  ],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "どちらも限られた手がかりから人柄を判断することに関わる。根本的な帰属の誤りは行動から、ハロー効果は目立つ特徴から評価が広がる。"
+    },
+    {
+      "targetId": "actor-observer-asymmetry",
+      "type": "confused-with",
+      "note": "根本的な帰属の誤りは他人の行動を性格で説明しすぎること、行為者―観察者バイアスは自分と他人で説明のしかたが異なるという仮説を指す。",
+      "common": "行動の原因を、性格と状況のどちらに求めるかを扱う",
+      "difference": "根本的な帰属の誤りは他人の見方だけ、行為者―観察者バイアスは自分との差に注目する"
+    }
+  ],
+  "sources": ["gilbert-malone-1995", "jones-harris-1967"],
+  "lastReviewedAt": "2026-12-22"
+}

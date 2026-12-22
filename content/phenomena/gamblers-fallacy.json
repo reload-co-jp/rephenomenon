@@ -1,0 +1,71 @@
+{
+  "id": "gamblers-fallacy",
+  "slug": "gamblers-fallacy",
+  "name": "ギャンブラーの誤謬",
+  "reading": "ぎゃんぶらーのごびゅう",
+  "englishName": "Gambler's fallacy",
+  "aliases": [
+    {
+      "name": "賭博者の錯誤",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "モンテカルロの誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Monte Carlo fallacy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "互いに無関係な偶然の出来事で、同じ結果が続くと、次は逆の結果が出やすいと考える誤り。",
+  "experience": "5回続けて外れたから、次こそ当たる気がする。",
+  "categories": ["mathematics-statistics", "psychology"],
+  "tags": ["probability", "judgment", "money"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "互いに独立した偶然の出来事",
+    "mechanism": "短い並びでも、偏りがすぐ均されるはずだと思う"
+  },
+  "description": [
+    "公正なコインで表が5回続いても、次に裏が出る確率は2分の1のままです。コインは前の結果を覚えていません。それでも「そろそろ裏だ」と感じるのが、この誤りです。"
+  ],
+  "examples": [
+    "ルーレットで赤が続いたので、次は黒に賭ける。",
+    "男の子が続いたので、次は女の子のはずだと考える。"
+  ],
+  "research": [
+    "カジノのルーレットの記録からも、同じ結果が続いた後に逆へ賭ける傾向が調べられています。[@croson-sundali-2005]",
+    "難民審査、融資の審査、野球の投球判定では、同じ判断が続くと次に逆の判断をしやすい傾向が見つかりました。案件の内容では説明しにくく、ギャンブラーの誤謬に最もよく合うとされています。[@chen-2016]"
+  ],
+  "misconceptions": [
+    "「回数を重ねれば割合は確率に近づく」という法則と矛盾しません。偏りが逆の結果で埋め合わされるのではなく、回数が増えて薄まるのです。"
+  ],
+  "limitations": [
+    "山札からカードを引いて戻さない場合のように、前の結果が次の確率を変えることもあります。その場合は誤りとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "hot-hand-fallacy",
+      "type": "contrast",
+      "note": "ギャンブラーの誤謬は続いた結果が途切れると考え、ホットハンドはさらに続くと考える。",
+      "common": "続いた結果から、次の結果を予想する",
+      "difference": "ギャンブラーの誤謬は逆の結果、ホットハンドは同じ結果を予想する"
+    },
+    {
+      "targetId": "regression-toward-the-mean",
+      "type": "confused-with",
+      "note": "平均への回帰は極端な値の次が平均に近づきやすいという統計的な現象で、独立した抽選の確率が変わるわけではない。",
+      "common": "極端な結果の後に、普通の結果を予想する",
+      "difference": "平均への回帰は実際に起こる統計的な性質、ギャンブラーの誤謬は確率についての誤解"
+    }
+  ],
+  "sources": ["croson-sundali-2005", "chen-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

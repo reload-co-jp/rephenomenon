@@ -1,0 +1,48 @@
+{
+  "id": "petrichor",
+  "slug": "petrichor",
+  "name": "ペトリコール",
+  "reading": "ぺとりこーる",
+  "englishName": "Petrichor",
+  "aliases": [
+    {
+      "name": "雨の匂い",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "乾いた地面に雨が降ったときに立ちのぼる、独特の匂い。",
+  "experience": "降り始めに、懐かしい土の匂いがした。",
+  "categories": ["nature", "physics"],
+  "tags": ["nature-observation", "everyday"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "乾いた土や石と雨",
+    "mechanism": "土にたまった成分が、雨粒の衝撃で空気中に放たれる"
+  },
+  "description": [
+    "晴れが続いた後の雨の降り始めに、ふわりと匂いがします。乾いている間に土や石の表面にたまった油分などが、雨によって放たれるものと考えられています。"
+  ],
+  "examples": ["夏の夕立の直前、遠くで降る雨の匂いが風で運ばれてくる。"],
+  "history": [
+    "1964年、イザベル・ベアとリチャード・トーマスが『ネイチャー』の論文で、この匂いを調べて名付けました。[@bear-thomas-1964]"
+  ],
+  "research": [
+    "2015年の研究は、雨粒が土のような穴の多い表面に当たると、細かな粒子が空気中に飛び出すことを、高速で撮影して示しました。土の成分が運ばれる仕組みの一つと考えられます。[@joung-buie-2015]"
+  ],
+  "misconceptions": [
+    "雨水そのものの匂いではありません。雨が上がった後の土の匂いには、土の中の細菌が作るゲオスミンという物質も関わります。"
+  ],
+  "relations": [
+    {
+      "targetId": "coffee-ring-effect",
+      "type": "related",
+      "note": "どちらもしずくと表面の関わりから生じる身近な現象。ペトリコールは落ちた衝撃、コーヒーリング効果は乾く過程が鍵になる。"
+    }
+  ],
+  "sources": ["bear-thomas-1964", "joung-buie-2015"],
+  "lastReviewedAt": "2026-12-22"
+}

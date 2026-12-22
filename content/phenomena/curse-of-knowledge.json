@@ -1,0 +1,58 @@
+{
+  "id": "curse-of-knowledge",
+  "slug": "curse-of-knowledge",
+  "name": "知識の呪い",
+  "reading": "ちしきののろい",
+  "englishName": "Curse of knowledge",
+  "aliases": [
+    {
+      "name": "知識の呪縛",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分が知っていることを知らない人の立場を、うまく想像できなくなる傾向。",
+  "experience": "「簡単です」と渡した手順書が、誰にも通じなかった。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["communication", "judgment", "work"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分より知識の少ない人の理解",
+    "mechanism": "自分の知識を、いったん脇に置くことが難しい"
+  },
+  "description": [
+    "一度知ってしまうと、知らなかった頃の見え方には戻れません。専門家の説明が分かりにくいのは、意地悪だからではなく、どこが難しいのかが見えなくなっているためかもしれません。"
+  ],
+  "examples": [
+    "新人への説明で、略語を説明し忘れる。",
+    "頭の中で流れる曲を机でたたき、相手にも曲名が分かると思う。"
+  ],
+  "history": [
+    "1989年、コリン・キャメラーらが経済学の論文でこの名を用いました。情報を多く持つ人は、自分の利益になる場合でも、その情報を無視して他人の判断を予測することができませんでした。[@camerer-1989]"
+  ],
+  "research": [
+    "大人でも、出来事の結果を知っていると、それを知らない人が何を信じるかを正しく推測しにくくなることが示されています。[@birch-bloom-2007]"
+  ],
+  "misconceptions": [
+    "知識が多いことが悪いわけではありません。知らない人に実際に試してもらうことが、気づく助けになります。"
+  ],
+  "relations": [
+    {
+      "targetId": "hindsight-bias",
+      "type": "similar",
+      "note": "知識の呪いは知らない他人の立場、後知恵バイアスは知る前の自分の立場を想像しにくいことを指す。",
+      "common": "知ってしまった情報を、判断から取り除けない",
+      "difference": "知識の呪いは他人の知識、後知恵バイアスは過去の予測についての誤り"
+    },
+    {
+      "targetId": "false-consensus-effect",
+      "type": "related",
+      "note": "どちらも自分を基準に他人を推測する。知識の呪いは知識、偽の合意効果は意見や行動が対象になる。"
+    }
+  ],
+  "sources": ["camerer-1989", "birch-bloom-2007"],
+  "lastReviewedAt": "2026-12-22"
+}

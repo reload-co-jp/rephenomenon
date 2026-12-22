@@ -1,0 +1,65 @@
+{
+  "id": "overjustification-effect",
+  "slug": "overjustification-effect",
+  "name": "過剰正当化効果",
+  "reading": "かじょうせいとうかこうか",
+  "englishName": "Overjustification effect",
+  "aliases": [
+    {
+      "name": "アンダーマイニング効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Undermining effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "好きでしていたことに報酬が約束されると、その活動への自発的な意欲が下がることがある現象。",
+  "experience": "趣味で描いていた絵が、仕事になった途端につらい。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["work", "learning", "expectation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "報酬の種類や与え方によって、結果が変わる。"
+  },
+  "profile": {
+    "subject": "もともと興味のある活動",
+    "mechanism": "「報酬のためにしている」と、自分の動機を捉え直す"
+  },
+  "description": [
+    "好きだからしていたことに報酬がつくと、いつの間にか「報酬のため」に変わることがあります。報酬がなくなったとき、元の楽しさまで薄れてしまうのです。"
+  ],
+  "examples": [
+    "読書のたびに小遣いをもらっていた子どもが、もらえなくなると本を開かなくなる。",
+    "善意で手伝っていた作業に少額の謝礼がつき、割に合わないと感じ始める。"
+  ],
+  "history": [
+    "1973年、マーク・レッパーらは、絵を描くのが好きな子どもに、描けば賞をあげると約束しました。その後、自由な時間に描こうとする意欲は、予告なしに賞をもらった子や、賞のなかった子より低くなりました。[@lepper-1973]"
+  ],
+  "research": [
+    "128の研究をまとめた1999年の分析では、約束された物質的な報酬は自発的な意欲を下げていました。一方、肯定的な言葉によるフィードバックは意欲を高めていました。[@deci-1999]"
+  ],
+  "conditions": [
+    "もともと興味のある活動であること。報酬が前もって約束されていること。"
+  ],
+  "misconceptions": [
+    "「報酬はいつでも逆効果」という意味ではありません。もともと興味のない作業や、褒め言葉には、そのまま当てはまりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "goodharts-law",
+      "type": "related",
+      "note": "どちらも報酬や目標の設定が、意図しない結果を招くことを示す。過剰正当化効果は意欲、グッドハートの法則は指標の信頼性に関わる。"
+    },
+    {
+      "targetId": "cognitive-dissonance",
+      "type": "related",
+      "note": "どちらも、報酬の大きさが自分の行動の理由づけに影響することを扱う。"
+    }
+  ],
+  "sources": ["lepper-1973", "deci-1999"],
+  "lastReviewedAt": "2026-12-22"
+}

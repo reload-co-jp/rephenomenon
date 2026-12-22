@@ -1,0 +1,56 @@
+{
+  "id": "coffee-ring-effect",
+  "slug": "coffee-ring-effect",
+  "name": "コーヒーリング効果",
+  "reading": "こーひーりんぐこうか",
+  "englishName": "Coffee ring effect",
+  "aliases": [
+    {
+      "name": "コーヒーステイン効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "粒子を含む液体のしずくが乾くと、縁に粒子が集まり、輪の形の跡が残る現象。",
+  "experience": "こぼしたコーヒーの跡は、なぜか縁だけが濃い。",
+  "categories": ["physics"],
+  "tags": ["everyday", "nature-observation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "微粒子を含む液体の乾き方",
+    "mechanism": "縁で失われた水分を補う流れが、粒子を外へ運ぶ"
+  },
+  "description": [
+    "コーヒーのしみは、真ん中が濃くなりそうなのに、縁だけがくっきり残ります。乾く間に、しずくの中で目に見えない流れが起きているためです。"
+  ],
+  "examples": [
+    "窓についた雨粒の跡が、輪になって残る。",
+    "水彩絵の具のにじみの縁が、濃くなる。"
+  ],
+  "mechanism": [
+    "しずくの縁は面に固定され、広がりも縮みもしません。縁から蒸発した分を補うように、中心から縁へ液体が流れ、粒子を運んでためていきます。[@deegan-1997][@yunker-2011]"
+  ],
+  "research": [
+    "2011年の研究では、粒子を球ではなく細長い形にすると、輪ができにくくなることが示されました。均一に塗る技術が求められる印刷などへの応用が期待されています。[@yunker-2011]"
+  ],
+  "misconceptions": [
+    "コーヒーだけに起こるのではありません。さまざまな微粒子を含む液体で見られます。"
+  ],
+  "relations": [
+    {
+      "targetId": "marangoni-effect",
+      "type": "related",
+      "note": "どちらも蒸発するしずくの中の流れに関わる。マランゴニ効果による流れが強いと、コーヒーリング効果が弱まることがある。"
+    },
+    {
+      "targetId": "brownian-motion",
+      "type": "related",
+      "note": "どちらも液体の中の微粒子の動きを扱う。コーヒーリング効果は一方向の流れ、ブラウン運動は不規則な動きによる。"
+    }
+  ],
+  "sources": ["deegan-1997", "yunker-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

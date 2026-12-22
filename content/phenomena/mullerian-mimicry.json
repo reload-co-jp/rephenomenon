@@ -1,0 +1,55 @@
+{
+  "id": "mullerian-mimicry",
+  "slug": "mullerian-mimicry",
+  "name": "ミュラー型擬態",
+  "reading": "みゅらーがたぎたい",
+  "englishName": "Müllerian mimicry",
+  "aliases": [
+    {
+      "name": "ミューラー型擬態",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ミュラー擬態",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "毒やまずさを持つ複数の種が、互いに似た警告の模様になる現象。",
+  "experience": "スズメバチもアシナガバチも、そろって黄色と黒のしま模様。",
+  "categories": ["biology"],
+  "tags": ["evolution", "nature-observation"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "身を守る手段を持つ生き物どうし",
+    "mechanism": "捕食者に覚えてもらうための犠牲を、分け合える"
+  },
+  "description": [
+    "捕食者は、痛い目に遭って「この模様は危険だ」と学びます。毒のある種がみな違う模様だと、それぞれの種で犠牲が出ます。同じ模様なら、少ない犠牲で全員が避けられるようになります。"
+  ],
+  "examples": [
+    "毒を持つ別々の種のチョウが、同じ地域でそっくりの羽の模様をしている。"
+  ],
+  "history": ["1879年にフリッツ・ミュラーが提唱しました。[@kapan-2001]"],
+  "research": [
+    "2001年の野外研究では、ドクチョウの仲間を放し、その土地に多い毒チョウと同じ模様の個体の方が、生き残りやすいことを確かめました。[@kapan-2001]"
+  ],
+  "misconceptions": [
+    "無害な種が有毒な種をまねることとは異なります。それはベイツ型擬態です。"
+  ],
+  "relations": [
+    {
+      "targetId": "batesian-mimicry",
+      "type": "contrast",
+      "note": "ミュラー型擬態は身を守る手段を持つ種どうし、ベイツ型擬態は無害な種が有害な種に似る。",
+      "common": "警告の模様が似ることで、捕食者に避けられる",
+      "difference": "ミュラー型擬態では互いに利益があり、ベイツ型擬態では無害な種が相手の警告を利用する"
+    }
+  ],
+  "sources": ["kapan-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

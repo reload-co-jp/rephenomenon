@@ -1,0 +1,65 @@
+{
+  "id": "bandwagon-effect",
+  "slug": "bandwagon-effect",
+  "name": "バンドワゴン効果",
+  "reading": "ばんどわごんこうか",
+  "englishName": "Bandwagon effect",
+  "aliases": [
+    {
+      "name": "勝ち馬効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "多くの人が選んでいることで、その商品や意見を支持する人がさらに増える現象。",
+  "experience": "「売上No.1」の文字を見て、それを選んだ。",
+  "categories": ["economics", "psychology", "sociology"],
+  "tags": ["money", "social-influence"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "流行している商品や、優勢な意見",
+    "mechanism": "他の人と同じでいたい気持ちが、需要を増やす"
+  },
+  "description": [
+    "バンドワゴンは、行列の先頭を進む楽隊の車のことです。にぎやかな車に人々がついていくように、人気があること自体が、さらに人気を呼びます。"
+  ],
+  "examples": [
+    "周りが皆使っているアプリを、自分も入れる。",
+    "選挙で優勢と報じられた候補に、支持が集まる。"
+  ],
+  "history": [
+    "1950年、経済学者ハーヴェイ・ライベンシュタインが、他の人が買っているために需要が増えることを指す言葉として、消費者の需要の理論に取り入れました。[@leibenstein-1950]"
+  ],
+  "misconceptions": [
+    "人気のものを選ぶ人が、何も考えていないわけではありません。使う人が多いほど便利になる商品もあります。"
+  ],
+  "limitations": [
+    "選挙では、劣勢とされる側に同情が集まるという逆の現象も論じられています。"
+  ],
+  "relations": [
+    {
+      "targetId": "social-proof",
+      "type": "similar",
+      "note": "バンドワゴン効果は支持や需要がさらに増えること、社会的証明は他の人の行動を正しさの手がかりにすることを指す。",
+      "common": "多くの人の選択に、影響を受ける",
+      "difference": "バンドワゴン効果は集団全体の広がり、社会的証明は個人の判断の手がかりに注目する"
+    },
+    {
+      "targetId": "snob-effect",
+      "type": "contrast",
+      "note": "バンドワゴン効果では持つ人が増えると欲しくなり、スノッブ効果では持つ人が増えると欲しくなくなる。",
+      "common": "他の人の消費が、自分の需要を変える",
+      "difference": "バンドワゴン効果は他の人と同じであること、スノッブ効果は異なることを求める"
+    },
+    {
+      "targetId": "conformity",
+      "type": "related",
+      "note": "どちらも周囲に合わせることに関わる。バンドワゴン効果は需要や支持の広がりに注目する。"
+    }
+  ],
+  "sources": ["leibenstein-1950"],
+  "lastReviewedAt": "2026-12-22"
+}

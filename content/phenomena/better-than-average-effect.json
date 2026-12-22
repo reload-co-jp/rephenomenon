@@ -1,0 +1,68 @@
+{
+  "id": "better-than-average-effect",
+  "slug": "better-than-average-effect",
+  "name": "平均以上効果",
+  "reading": "へいきんいじょうこうか",
+  "englishName": "Better-than-average effect",
+  "aliases": [
+    {
+      "name": "レイク・ウォビゴン効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "優越の錯覚",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Illusory superiority",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "自分の能力や性格を、平均的な人より優れていると評価しやすい傾向。",
+  "experience": "運転の腕を聞かれたら、とりあえず「平均より上」。",
+  "categories": ["psychology"],
+  "tags": ["self-perception", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "平均的な人と比べた自分の評価",
+    "mechanism": "自分の長所に目が向きやすく、基準も自分に都合よく選べる"
+  },
+  "description": [
+    "多くの人が「自分は平均より上」と答えると、全員が正しいとは考えにくくなります。特に「誠実さ」のような、基準があいまいな性格の評価で現れやすくなります。"
+  ],
+  "examples": [
+    "自分は人の話をよく聞く方だと、部署のほぼ全員が答える。",
+    "交通事故は、自分より運転の下手な人が起こすものだと思う。"
+  ],
+  "history": [
+    "1981年、オーラ・スヴェンソンは、自分の運転の技能と安全性を他の運転者と比べてもらう調査を報告しました。[@svenson-1981]"
+  ],
+  "research": [
+    "95万人を超える参加者のデータをまとめた2020年の分析では、頑健な効果が確認されました。能力より性格の評価で大きく、東アジアの人よりヨーロッパ系アメリカ人で大きい傾向がありました。[@zell-2020]"
+  ],
+  "misconceptions": [
+    "平均より上の人が半数を超えること自体は、分布によっては起こりえます。問題は、実力と自己評価が食い違うことです。"
+  ],
+  "relations": [
+    {
+      "targetId": "dunning-kruger-effect",
+      "type": "similar",
+      "note": "平均以上効果は人々に広く見られる自己評価の高さ、ダニング＝クルーガー効果は成績の低い人ほど見積もりのずれが大きいという主張を指す。",
+      "common": "自分の能力を高く見積もることに関わる",
+      "difference": "平均以上効果は集団全体の傾向、ダニング＝クルーガー効果は実力による違いに注目する"
+    },
+    {
+      "targetId": "optimism-bias",
+      "type": "related",
+      "note": "平均以上効果は現在の能力や性格、楽観バイアスは将来の出来事について、自分を他人より有利に見る。"
+    }
+  ],
+  "sources": ["svenson-1981", "zell-2020"],
+  "lastReviewedAt": "2026-12-22"
+}

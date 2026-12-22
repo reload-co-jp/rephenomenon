@@ -1,0 +1,69 @@
+{
+  "id": "small-world-phenomenon",
+  "slug": "small-world-phenomenon",
+  "name": "スモールワールド現象",
+  "reading": "すもーるわーるどげんしょう",
+  "englishName": "Small-world phenomenon",
+  "aliases": [
+    {
+      "name": "六次の隔たり",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "Six degrees of separation",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "世間は狭い",
+      "type": "popular-name",
+      "language": "ja"
+    }
+  ],
+  "summary": "知り合いの知り合いをたどると、見知らぬ人にも、意外に少ない人数でつながる現象。",
+  "experience": "初対面の人が、いとこの同級生だった。",
+  "categories": ["sociology", "information-science", "mathematics-statistics"],
+  "tags": ["internet", "statistics"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "人と人とのつながり",
+    "mechanism": "仲間内の密な関係と、遠くをつなぐ少数の関係が共存する"
+  },
+  "description": [
+    "「世間は狭い」と感じる偶然には、理由があります。知人が100人いて、それぞれに別の知人が100人いれば、2人先には1万人。重なりを考えても、つながりは急速に広がります。"
+  ],
+  "examples": ["旅先で話した人と、共通の知人がいた。"],
+  "history": [
+    "1969年、ジェフリー・トラヴァースとスタンレー・ミルグラムは、296人に、知人を介して特定の人物へ文書を届けるよう頼みました。届いたのは64件で、間に入った人数は平均5.2人でした。[@travers-milgram-1969]"
+  ],
+  "research": [
+    "1998年、ダンカン・ワッツとスティーヴン・ストロガッツは、仲間どうしの密なつながりにわずかな近道を加えるだけで、全体の距離が短くなることをモデルで示しました。線虫の神経や送電網にも同じ特徴がありました。[@watts-strogatz-1998]"
+  ],
+  "misconceptions": ["誰とでもちょうど6人でつながるという法則ではありません。"],
+  "limitations": [
+    "1969年の研究では、多くの文書が途中で止まり、届いたものだけから人数を計算しています。"
+  ],
+  "relations": [
+    {
+      "targetId": "friendship-paradox",
+      "type": "related",
+      "note": "どちらも人のつながりの構造から生じる。スモールワールド現象はつながりの短さ、友人関係のパラドックスは友人の数の偏りを扱う。"
+    },
+    {
+      "targetId": "survivorship-bias",
+      "type": "related",
+      "note": "届いた文書だけから間の人数を計算したミルグラムらの実験には、生存者バイアスと似た問題がある。"
+    },
+    {
+      "targetId": "strength-of-weak-ties",
+      "type": "related",
+      "note": "離れた集団どうしをつなぐ弱い紐帯が、スモールワールド現象を支える近道になると考えられる。"
+    }
+  ],
+  "sources": ["travers-milgram-1969", "watts-strogatz-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

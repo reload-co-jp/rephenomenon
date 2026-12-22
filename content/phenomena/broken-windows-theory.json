@@ -1,0 +1,58 @@
+{
+  "id": "broken-windows-theory",
+  "slug": "broken-windows-theory",
+  "name": "割れ窓理論",
+  "reading": "われまどりろん",
+  "englishName": "Broken windows theory",
+  "aliases": [
+    {
+      "name": "ブロークン・ウィンドウ理論",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "割れた窓を放置するような小さな乱れが、さらなる乱れや犯罪を招くという理論。",
+  "experience": "誰かが置いたごみの横に、ごみ袋が増えていく。",
+  "categories": ["sociology", "psychology"],
+  "tags": ["social-influence", "everyday", "replication-debate"],
+  "classification": ["academic-concept", "hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "身近な規範への影響を示す実験がある一方、地域の乱れが攻撃性などを高めるという主張には否定的な分析がある。"
+  },
+  "profile": {
+    "subject": "地域や場所の小さな乱れ",
+    "mechanism": "「誰も気にしていない」という合図になる"
+  },
+  "description": [
+    "窓が一枚割れたままの建物は、誰も管理していないように見えます。すると、別の窓も割られ、やがて地域全体が荒れるという考えです。小さな違反の取り締まりを重視する政策の根拠にも使われました。"
+  ],
+  "examples": ["落書きのある壁に、新しい落書きが増える。"],
+  "history": [
+    "1982年、ジェームズ・Q・ウィルソンとジョージ・ケリングが、雑誌の記事で発表しました。"
+  ],
+  "research": [
+    "2008年の六つの野外実験では、落書きなど、他の人が決まりを破った跡があると、別の決まりも破られやすくなりました。[@keizer-2008]",
+    "一方、96の研究をまとめた2019年の分析では、地域の乱れが攻撃性や地域への否定的な態度を高めるという一貫した証拠は見つかりませんでした。効果を示した研究には、設計の弱いものが多く含まれていました。[@obrien-2019]"
+  ],
+  "misconceptions": [
+    "「小さな違反を厳しく取り締まれば犯罪が減る」と証明した理論ではありません。"
+  ],
+  "limitations": [
+    "貧困などの要因が、地域の乱れと犯罪の両方に関わっている可能性があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "social-proof",
+      "type": "related",
+      "note": "決まりを破った跡が「ここでは皆そうしている」という手がかりになる点で、社会的証明と関わる。"
+    },
+    {
+      "targetId": "tragedy-of-the-commons",
+      "type": "related",
+      "note": "どちらも共有の場所が荒れることに関わる。割れ窓理論は乱れの合図、共有地の悲劇は各自の利益に注目する。"
+    }
+  ],
+  "sources": ["keizer-2008", "obrien-2019"],
+  "lastReviewedAt": "2026-12-22"
+}

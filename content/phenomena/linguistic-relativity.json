@@ -1,0 +1,66 @@
+{
+  "id": "linguistic-relativity",
+  "slug": "linguistic-relativity",
+  "name": "言語相対論",
+  "reading": "げんごそうたいろん",
+  "englishName": "Linguistic relativity",
+  "aliases": [
+    {
+      "name": "サピア＝ウォーフの仮説",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Sapir–Whorf hypothesis",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "言語的相対性",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "話す言語の違いが、ものの見方や考え方に影響するという考え。",
+  "experience": "「木漏れ日」という言葉を知ってから、よく目に留まる。",
+  "categories": ["linguistics", "psychology", "cognition"],
+  "tags": ["language", "perception"],
+  "classification": ["academic-concept", "hypothesis", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "言語が思考を決めるという強い説は支持されていない。限られた影響を示す研究がある。"
+  },
+  "profile": {
+    "subject": "言語の区別と、知覚や思考",
+    "mechanism": "言葉の分類が、区別の手がかりになる"
+  },
+  "description": [
+    "日本語では「青」と「水色」を呼び分けますが、すべての言語が同じ場所で色を区切るわけではありません。言葉の区切りが違えば、見え方や考え方も違うのでしょうか。その影響の有無と大きさが、長く議論されてきました。"
+  ],
+  "examples": ["外国語にぴったりの訳語がなく、もどかしく感じる。"],
+  "history": [
+    "20世紀前半の言語学者エドワード・サピアとベンジャミン・リー・ウォーフの名と結びつけられています。"
+  ],
+  "research": [
+    "ロシア語では、明るい青と暗い青を別の基本的な言葉で呼び分けます。2007年の実験では、ロシア語話者は、二つの青が別の言葉に当たるときに素早く見分けました。英語話者にその傾向はなく、頭の中で言葉を使う課題を同時に行うと、ロシア語話者の利点も消えました。[@winawer-2007]"
+  ],
+  "misconceptions": [
+    "「言葉がなければ、その色は見えない」「その概念を考えられない」という意味ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "color-bath-effect",
+      "type": "related",
+      "note": "名前を知ると目に留まりやすくなるという体験は、言語相対論やカラーバス効果と結びつけて語られるが、説明の対象は異なる。"
+    },
+    {
+      "targetId": "bouba-kiki-effect",
+      "type": "contrast",
+      "note": "言語相対論は言語による違い、ブーバ／キキ効果は多くの言語に共通する傾向に注目する。",
+      "common": "言葉と知覚の関わりを扱う",
+      "difference": "言語相対論は言語ごとの違い、ブーバ／キキ効果は音と形の共通の結びつきに関わる"
+    }
+  ],
+  "sources": ["winawer-2007"],
+  "lastReviewedAt": "2026-12-22"
+}

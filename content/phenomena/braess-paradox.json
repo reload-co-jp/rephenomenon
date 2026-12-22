@@ -1,0 +1,43 @@
+{
+  "id": "braess-paradox",
+  "slug": "braess-paradox",
+  "name": "ブライスのパラドックス",
+  "reading": "ぶらいすのぱらどっくす",
+  "englishName": "Braess's paradox",
+  "aliases": [
+    {
+      "name": "ブレスのパラドックス",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "道路網に新しい道を加えると、かえって全員の移動時間が長くなることがあるという逆説。",
+  "experience": "便利な抜け道ができたのに、前より混んでいる。",
+  "categories": ["mathematics-statistics", "economics"],
+  "tags": ["decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "数学的に示されている。実際の道路でどれほど起こるかは条件による。"
+  },
+  "profile": {
+    "subject": "各自が最短の道を選ぶ交通網",
+    "mechanism": "全員が新しい近道に集まり、混雑が増える"
+  },
+  "description": [
+    "運転者は、自分にとって一番早い道を選びます。新しい近道ができると多くの車がそこへ向かい、前後の道まで混雑します。元の道に戻っても一人だけでは得をしないため、全員が前より遅い状態から抜け出せません。"
+  ],
+  "examples": ["ある道を通行止めにしたら、予想に反して渋滞が緩和された。"],
+  "history": [
+    "1968年にドイツの数学者ディートリヒ・ブライスが発表した論文に由来します。2005年に英訳が公表されました。[@braess-2005]"
+  ],
+  "research": [
+    "大都市の道路網を使った2008年のシミュレーションでは、特定の道を閉鎖するだけで、交通の状態が部分的に改善しうることが示されました。[@youn-2008]"
+  ],
+  "misconceptions": [
+    "「道路を作ると必ず渋滞する」という意味ではありません。交通量や道の配置によって決まります。"
+  ],
+  "relations": [],
+  "sources": ["braess-2005", "youn-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

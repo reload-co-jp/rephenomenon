@@ -1,0 +1,69 @@
+{
+  "id": "wisdom-of-crowds",
+  "slug": "wisdom-of-crowds",
+  "name": "群衆の知恵",
+  "reading": "ぐんしゅうのちえ",
+  "englishName": "Wisdom of crowds",
+  "aliases": [
+    {
+      "name": "集合知",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "集団の知恵",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "多くの人の見積もりを合わせると、個々の人や専門家より正確になることがある現象。",
+  "experience": "瓶のあめ玉の数。全員の平均が、ほぼ当たっていた。",
+  "categories": ["mathematics-statistics", "sociology"],
+  "tags": ["statistics", "judgment", "social-influence"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "各自が独立して判断するなどの条件が必要になる。"
+  },
+  "profile": {
+    "subject": "多くの人による独立した見積もり",
+    "mechanism": "ばらばらな誤差が、互いに打ち消し合う"
+  },
+  "description": [
+    "一人ひとりの見積もりは、高すぎたり低すぎたりします。その誤差が偏っていなければ、集めたときに打ち消し合い、真ん中の値は正解に近づきます。"
+  ],
+  "examples": [
+    "会議の前に各自の見積もりを紙に書き、平均を取ると、案外よく当たる。"
+  ],
+  "history": [
+    "1907年、フランシス・ゴルトンは、家畜の品評会で行われた、牛の重さを当てる催しの787枚の回答を分析しました。中央の値は1,207ポンドで、発表された重さ1,198ポンドとの差は1%未満でした。[@galton-1907]"
+  ],
+  "research": [
+    "2011年の実験では、他の人の答えを知らせるだけで、意見の多様さが失われ、全体の誤差は小さくならないのに、本人たちの自信だけが高まりました。[@lorenz-2011]"
+  ],
+  "conditions": [
+    "各自が独立して判断していること。",
+    "多様な知識や見方が含まれ、全員が同じ方向に誤っていないこと。"
+  ],
+  "misconceptions": [
+    "「多数派はいつも正しい」という意味ではありません。話し合って一つの結論にすることとも異なります。"
+  ],
+  "relations": [
+    {
+      "targetId": "group-polarization",
+      "type": "contrast",
+      "note": "群衆の知恵は独立した見積もりを合わせること、集団極性化は話し合いで意見が極端になることを扱う。",
+      "common": "多くの人の判断が集まる",
+      "difference": "群衆の知恵は互いに影響しないこと、集団極性化は影響し合うことで生じる"
+    },
+    {
+      "targetId": "conformity",
+      "type": "contrast",
+      "note": "群衆の知恵は各自の独立した判断に支えられ、同調が起こると誤差が打ち消し合わなくなる。",
+      "common": "集団の中での判断に関わる",
+      "difference": "群衆の知恵は多様さを生かし、同調は多様さを減らす"
+    }
+  ],
+  "sources": ["galton-1907", "lorenz-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

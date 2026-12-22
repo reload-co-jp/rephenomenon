@@ -1,0 +1,60 @@
+{
+  "id": "hot-hand-fallacy",
+  "slug": "hot-hand-fallacy",
+  "name": "ホットハンド",
+  "reading": "ほっとはんど",
+  "englishName": "Hot hand",
+  "aliases": [
+    {
+      "name": "ホットハンドの誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Hot-hand fallacy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "成功が続いている人は、次も成功しやすいという考え。錯覚とされてきたが、実際に存在する可能性も論じられている。",
+  "experience": "3本連続で決めた選手に、みんなボールを渡したくなる。",
+  "categories": ["mathematics-statistics", "psychology"],
+  "tags": ["probability", "statistics", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "長く錯覚とされてきたが、元の分析の偏りが指摘され、再検討が進んでいる。"
+  },
+  "profile": {
+    "subject": "連続した成功の後の結果",
+    "mechanism": "偶然の連なりにも、意味のある流れを見いだす"
+  },
+  "description": [
+    "「今日は当たっている」という感覚は、選手にも観客にもあります。それが本当に調子の波なのか、偶然の連続に意味を見ているだけなのかは、意外に難しい問題です。"
+  ],
+  "examples": [
+    "好調な販売員に、次の大口の客も任せる。",
+    "連勝中の投資家の助言を、そのまま信じる。"
+  ],
+  "history": [
+    "1985年、トーマス・ギロヴィッチらがバスケットボールのシュートを分析し、選手や観客が信じる「流れ」は偶然の並びの誤解だと論じました。[@gilovich-1985]"
+  ],
+  "research": [
+    "2018年、ジョシュア・ミラーとアダム・サンフルホは、連続した成功の後だけを取り出す計算方法に、見落とされていた偏りがあることを証明しました。その偏りを直すと、1985年の研究の結論は逆転すると報告しています。[@miller-sanjurjo-2018]"
+  ],
+  "misconceptions": [
+    "「ホットハンドは錯覚だと証明済み」とも、「流れは必ずある」とも言い切れません。"
+  ],
+  "limitations": [
+    "人の技能が関わる場面と、サイコロのような独立した偶然は別です。後者で「流れ」を信じれば誤りになります。"
+  ],
+  "relations": [
+    {
+      "targetId": "pareidolia",
+      "type": "related",
+      "note": "どちらも偶然の並びに意味を見いだすことに関わる。ホットハンドは出来事の連なり、パレイドリアは形や音が対象になる。"
+    }
+  ],
+  "sources": ["gilovich-1985", "miller-sanjurjo-2018"],
+  "lastReviewedAt": "2026-12-22"
+}

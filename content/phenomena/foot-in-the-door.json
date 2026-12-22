@@ -1,0 +1,61 @@
+{
+  "id": "foot-in-the-door",
+  "slug": "foot-in-the-door",
+  "name": "フット・イン・ザ・ドア",
+  "reading": "ふっといんざどあ",
+  "englishName": "Foot-in-the-door technique",
+  "aliases": [
+    {
+      "name": "段階的要請法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "フット・イン・ザ・ドア・テクニック",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "小さな頼みを聞いてもらうと、その後の大きな頼みも聞き入れられやすくなる現象。",
+  "experience": "アンケートに答えただけなのに、気づけば入会していた。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["social-influence", "decision-making", "money"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "小さな依頼に続く、大きな依頼",
+    "mechanism": "一度応じた自分と一貫していたい気持ちなど、複数の働き"
+  },
+  "description": [
+    "名前は、訪問販売で扉に足を挟んで話を聞いてもらう様子に由来します。最初の承諾が、次の承諾への入り口になります。"
+  ],
+  "examples": [
+    "無料体験に申し込んだ後、有料の契約を勧められる。",
+    "「少しだけ見て」と頼まれた資料を、最後まで直すことになる。"
+  ],
+  "history": [
+    "1966年、ジョナサン・フリードマンとスコット・フレイザーは、小さな依頼に応じた人の方が、後の大きな依頼にも応じやすいことを報告しました。依頼する人が別の人でも、この効果は見られました。[@freedman-fraser-1966]"
+  ],
+  "research": [
+    "1999年のレビューは、自分を「協力的な人」と見るようになること、一貫性、押しつけへの反発などが同時に働くため、効果が出ないことや逆効果になることもあるとしています。[@burger-1999]"
+  ],
+  "misconceptions": ["誰にでも通用する説得の技術ではありません。"],
+  "relations": [
+    {
+      "targetId": "door-in-the-face",
+      "type": "contrast",
+      "note": "フット・イン・ザ・ドアは小さな頼みから、ドア・イン・ザ・フェイスは大きな頼みから始める。",
+      "common": "二つの依頼を続けて行う",
+      "difference": "フット・イン・ザ・ドアは承諾させてから要求を上げ、ドア・イン・ザ・フェイスは断らせてから下げる"
+    },
+    {
+      "targetId": "cognitive-dissonance",
+      "type": "related",
+      "note": "一度応じた行動と自分の考えを一致させようとする働きが、フット・イン・ザ・ドアの説明の一つとされる。"
+    }
+  ],
+  "sources": ["freedman-fraser-1966", "burger-1999"],
+  "lastReviewedAt": "2026-12-22"
+}

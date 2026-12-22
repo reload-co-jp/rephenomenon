@@ -1,0 +1,62 @@
+{
+  "id": "tragedy-of-the-commons",
+  "slug": "tragedy-of-the-commons",
+  "name": "共有地の悲劇",
+  "reading": "きょうゆうちのひげき",
+  "englishName": "Tragedy of the commons",
+  "aliases": [
+    {
+      "name": "コモンズの悲劇",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "誰でも使える共有の資源を、各自が自分の利益のために使った結果、使いすぎで失われてしまうこと。",
+  "experience": "共用の冷蔵庫は、誰も片づけず荒れていく。",
+  "categories": ["economics", "sociology", "nature"],
+  "tags": ["decision-making", "social-influence"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "必ず起こるわけではなく、利用者の取り決めによって防げた例も多い。"
+  },
+  "profile": {
+    "subject": "誰もが利用でき、使えば減る資源",
+    "mechanism": "利益は自分のもの、損失は全員で分け合うことになる"
+  },
+  "description": [
+    "村人が共有の牧草地に牛を1頭増やせば、その利益は自分のものです。草が減る損失は全員で分け合います。全員が同じように考えて牛を増やせば、牧草地は荒れ果てます。"
+  ],
+  "examples": [
+    "漁師が競って魚を取り、魚がいなくなる。",
+    "全員が少しずつ大音量にして、誰の声も聞こえなくなる。"
+  ],
+  "history": [
+    "1968年、生物学者ギャレット・ハーディンが『サイエンス』の論文で広めました。[@hardin-1968]"
+  ],
+  "research": [
+    "エリノア・オストロムらは1999年の論文で、ハーディンが「避けられない」とした見方を再検討し、共有の資源を長く利用できる条件を論じました。大規模な資源では、国際的な協力が課題になるとしています。[@ostrom-1999]"
+  ],
+  "misconceptions": [
+    "「共有すると必ず失敗する」という意味ではありません。問題になるのは、利用の決まりがない状態です。"
+  ],
+  "limitations": [
+    "ハーディンの論文は人口問題を論じたもので、その主張や提案には多くの批判があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "prisoners-dilemma",
+      "type": "similar",
+      "note": "共有地の悲劇は多くの人が使う資源、囚人のジレンマは互いの協力と裏切りの選択を扱う。",
+      "common": "それぞれに合理的な選択が、全体に悪い結果を招く",
+      "difference": "共有地の悲劇は資源の使いすぎ、囚人のジレンマは相手の選択が分からない状況に注目する"
+    },
+    {
+      "targetId": "social-loafing",
+      "type": "related",
+      "note": "どちらも、個人の負担や利益と全体の結果のずれから生じる問題に関わる。"
+    }
+  ],
+  "sources": ["hardin-1968", "ostrom-1999"],
+  "lastReviewedAt": "2026-12-22"
+}

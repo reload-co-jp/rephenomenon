@@ -1,0 +1,58 @@
+{
+  "id": "self-serving-bias",
+  "slug": "self-serving-bias",
+  "name": "自己奉仕バイアス",
+  "reading": "じこほうしばいあす",
+  "englishName": "Self-serving bias",
+  "aliases": [
+    {
+      "name": "自己奉仕的バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Self-serving attributional bias",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "成功は自分の力、失敗は外の事情によるものと考えやすい傾向。",
+  "experience": "テストの高得点は努力の成果、低い点は問題が悪かったせい。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "self-perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "自分の成功と失敗の原因",
+    "mechanism": "自分をよく見たい気持ちや、成功を予想していることが関わる"
+  },
+  "description": [
+    "良い結果の理由は自分の中に、悪い結果の理由は自分の外に見つけたくなります。気持ちを守る面がある一方、改善のきっかけを見逃すこともあります。"
+  ],
+  "examples": [
+    "企画が当たれば自分の発案のおかげ、外れれば時期のせいだと考える。",
+    "勝った試合は実力、負けた試合は審判のせいにする。"
+  ],
+  "research": [
+    "266の研究をまとめた2004年の分析では、大きな偏りがほぼすべての集団で見られました。ただし、アジアの集団では比較的小さく、うつや不安のある人でも小さくなっていました。[@mezulis-2004]"
+  ],
+  "misconceptions": [
+    "意図的な言い訳とは限りません。本人が心からそう感じている場合もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "better-than-average-effect",
+      "type": "related",
+      "note": "どちらも自分を好意的に見る傾向に関わる。自己奉仕バイアスは結果の原因、平均以上効果は能力や性格の評価に現れる。"
+    },
+    {
+      "targetId": "cognitive-dissonance",
+      "type": "related",
+      "note": "失敗を外の事情で説明することは、自分への肯定的な見方との食い違いを減らす働きと結びつけて論じられる。"
+    }
+  ],
+  "sources": ["mezulis-2004"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "conjunction-fallacy",
+  "slug": "conjunction-fallacy",
+  "name": "連言錯誤",
+  "reading": "れんげんさくご",
+  "englishName": "Conjunction fallacy",
+  "aliases": [
+    {
+      "name": "合接の誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "リンダ問題",
+      "type": "popular-name",
+      "language": "ja"
+    }
+  ],
+  "summary": "条件が一つの場合より、二つが同時に成り立つ場合の方が起こりやすいと判断してしまう誤り。",
+  "experience": "作り込まれた詳しい筋書きほど、本当に起こりそうに思える。",
+  "categories": ["mathematics-statistics", "psychology"],
+  "tags": ["probability", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "現象は繰り返し示されているが、問題文の受け取り方がどこまで影響するかには議論がある。"
+  },
+  "profile": {
+    "subject": "複数の条件が重なる確率",
+    "mechanism": "人物像や筋書きに合う方を、起こりやすいと感じる"
+  },
+  "description": [
+    "社会問題に関心の深い女性について読み、「銀行員である」と「銀行員で、女性の権利の運動をしている」のどちらがありそうかを考えます。後者を選びたくなりますが、後者の人は必ず前者にも含まれるため、確率が高くなることはありません。"
+  ],
+  "examples": [
+    "「来年、大洪水が起こる」より「来年、地震で堤防が壊れて大洪水が起こる」の方がありそうに感じる。",
+    "細かな根拠が並ぶ予測を、単純な予測より信用する。"
+  ],
+  "mechanism": [
+    "具体的な組み合わせの方が典型的に見えたり、思い浮かべやすかったりするためと説明されます。[@tversky-kahneman-1983]"
+  ],
+  "history": [
+    "1983年、エイモス・トベルスキーとダニエル・カーネマンが、性格の判断、医療の見通し、犯罪の推理など、さまざまな場面でこの誤りが起こることを示しました。[@tversky-kahneman-1983]"
+  ],
+  "misconceptions": [
+    "詳しい説明が間違いだという意味ではありません。詳しくなるほど、すべてが当たる確率は下がるということです。"
+  ],
+  "relations": [
+    {
+      "targetId": "availability-heuristic",
+      "type": "related",
+      "note": "連言錯誤の一因として、具体的な例ほど思い浮かべやすいという利用可能性ヒューリスティックが挙げられる。"
+    }
+  ],
+  "sources": ["tversky-kahneman-1983"],
+  "lastReviewedAt": "2026-12-22"
+}

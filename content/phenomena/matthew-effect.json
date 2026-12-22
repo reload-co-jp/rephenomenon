@@ -1,0 +1,61 @@
+{
+  "id": "matthew-effect",
+  "slug": "matthew-effect",
+  "name": "マタイ効果",
+  "reading": "またいこうか",
+  "englishName": "Matthew effect",
+  "aliases": [
+    {
+      "name": "累積的優位",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "すでに名声や資源を持つ人ほど、さらに多くを得やすく、差が広がっていく現象。",
+  "experience": "フォロワーの多い人の投稿ばかりが、さらに広まる。",
+  "categories": ["sociology", "economics"],
+  "tags": ["social-influence", "work"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "評価や資源の分配",
+    "mechanism": "最初の優位が注目を集め、次の機会を生む"
+  },
+  "description": [
+    "名前は、新約聖書のマタイによる福音書の「持っている人はさらに与えられ」という趣旨の一節に由来します。能力の差だけでなく、先に注目されたことが次の成功を呼びます。"
+  ],
+  "examples": [
+    "受賞歴のある作家の新作は、内容が知られる前から話題になる。",
+    "口コミの多い店に客が集まり、さらに口コミが増える。"
+  ],
+  "history": [
+    "1968年、社会学者ロバート・K・マートンが、共同研究や同時発見では、有名な研究者が実際以上に功績を認められやすいことを論じました。[@merton-1968]"
+  ],
+  "research": [
+    "マートンは、有名な研究者の貢献は見つけられやすく、無名の著者の貢献は見えにくくなるとして、科学の情報の伝わり方への影響も指摘しました。[@merton-1968]"
+  ],
+  "misconceptions": [
+    "成功した人に実力がないという意味ではありません。わずかな差や偶然が、大きな差になりうることを示しています。"
+  ],
+  "relations": [
+    {
+      "targetId": "social-proof",
+      "type": "related",
+      "note": "人気が次の人気を呼ぶとき、多くの人の選択を手がかりにする社会的証明が、マタイ効果を強めることがある。"
+    },
+    {
+      "targetId": "pareto-principle",
+      "type": "related",
+      "note": "先に得た優位が差を広げるマタイ効果は、一部に大きく偏る分布が生じる仕組みの一つと考えられている。"
+    },
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "過去の名声が新しい仕事の評価を高めるという点で、ハロー効果とも関わる。"
+    }
+  ],
+  "sources": ["merton-1968"],
+  "lastReviewedAt": "2026-12-22"
+}

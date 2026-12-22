@@ -1,0 +1,58 @@
+{
+  "id": "cross-race-effect",
+  "slug": "cross-race-effect",
+  "name": "他人種効果",
+  "reading": "たじんしゅこうか",
+  "englishName": "Cross-race effect",
+  "aliases": [
+    {
+      "name": "自人種バイアス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Own-race bias",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Other-race effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "見慣れた自分と同じ人種の人の顔に比べ、他の人種の人の顔を見分けたり覚えたりしにくい現象。",
+  "experience": "海外ドラマの登場人物が、最初は見分けられなかった。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "人の顔の記憶",
+    "mechanism": "見慣れた顔の違いに、より細かく気づけるようになる"
+  },
+  "description": [
+    "「外国の人の顔はみな似て見える」という感覚は、世界のさまざまな集団で互いに起こります。顔が実際に似ているのではなく、どこを見れば区別できるかに慣れていないためだと考えられています。"
+  ],
+  "examples": ["留学したばかりの頃は、同級生の顔と名前が一致しなかった。"],
+  "research": [
+    "5,000人近い参加者のデータをまとめた2001年のメタ分析では、自分と同じ人種の顔は正しく思い出されやすく、見ていない顔を見たと答える誤りも少ないことが示されました。[@meissner-brigham-2001]"
+  ],
+  "misconceptions": [
+    "特定の人種の顔が見分けにくいという意味ではありません。見る側の経験による違いです。"
+  ],
+  "limitations": [
+    "目撃証言での人違いにつながる恐れがあるため、司法の場面でも注意が必要とされます。"
+  ],
+  "relations": [
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "related",
+      "note": "どちらも見慣れることの影響に関わる。他人種効果は顔の見分けやすさ、単純接触効果は好ましさの変化を扱う。"
+    }
+  ],
+  "sources": ["meissner-brigham-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

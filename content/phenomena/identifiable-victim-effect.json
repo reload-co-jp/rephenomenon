@@ -1,0 +1,54 @@
+{
+  "id": "identifiable-victim-effect",
+  "slug": "identifiable-victim-effect",
+  "name": "身元の分かる犠牲者効果",
+  "reading": "みもとのわかるぎせいしゃこうか",
+  "englishName": "Identifiable victim effect",
+  "aliases": [
+    {
+      "name": "特定可能な犠牲者効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "数字で示された大勢の人より、顔や名前の分かる一人に対して、助けたいと強く思う傾向。",
+  "experience": "「5万人が困窮」より、一人の少女の写真に心が動いた。",
+  "categories": ["psychology", "economics"],
+  "tags": ["decision-making", "communication", "money"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "効果は平均すると小さい。"
+  },
+  "profile": {
+    "subject": "助けを必要とする人の示され方",
+    "mechanism": "一人の具体的な姿が、感情を動かす"
+  },
+  "description": [
+    "一人の物語は心を動かしますが、統計は頭に入るだけで終わりがちです。募金の広告が一人の人物を紹介するのは、このためでもあります。"
+  ],
+  "examples": [
+    "迷子の犬一匹の捜索には、多くの寄付が集まる。",
+    "救助される一人の映像に見入るが、被害の合計人数は覚えていない。"
+  ],
+  "research": [
+    "41の研究をまとめた2016年のメタ分析では、効果は認められたものの、小さなものでした。貧困に苦しむ一人の子どもの写真を示し、金銭の寄付を求める場合などに、はっきり現れました。[@lee-feeley-2016]"
+  ],
+  "misconceptions": [
+    "感情で動くことが悪いという意味ではありません。ただし、注目されにくい大きな問題を見落とす恐れがあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "framing-effect",
+      "type": "related",
+      "note": "どちらも同じ問題の示し方が判断を変えることに関わる。身元の分かる犠牲者効果は、個人として示すか統計として示すかに注目する。"
+    },
+    {
+      "targetId": "availability-heuristic",
+      "type": "related",
+      "note": "具体的な一人の姿は思い出しやすく、問題の大きさの見積もりにも影響しうる。"
+    }
+  ],
+  "sources": ["lee-feeley-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "social-facilitation",
+  "slug": "social-facilitation",
+  "name": "社会的促進",
+  "reading": "しゃかいてきそくしん",
+  "englishName": "Social facilitation",
+  "aliases": [
+    {
+      "name": "社会的促進と抑制",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "他人がいると、簡単な作業や慣れた作業がはかどりやすくなる現象。難しい作業では逆に妨げられることがある。",
+  "experience": "家では進まないのに、カフェだと作業がはかどる。",
+  "categories": ["psychology", "behavior"],
+  "tags": ["social-influence", "work"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "影響は平均すると小さく、作業の難しさによって向きが変わる。"
+  },
+  "profile": {
+    "subject": "他人の前で行う作業",
+    "mechanism": "他人の存在が、慣れた反応を出やすくする"
+  },
+  "description": [
+    "見られていると力が出ることもあれば、緊張して失敗することもあります。その違いは、作業に慣れているかどうかで整理できると考えられています。"
+  ],
+  "examples": [
+    "一緒に走る人がいると、いつもより速く走れる。",
+    "一人なら弾ける難しい曲を、人前では間違える。"
+  ],
+  "history": [
+    "1965年、ロバート・ザイアンスは、他人の存在は身についた反応を出やすくするため、慣れた課題は促進され、新しい課題の学習は妨げられるという説明を示しました。[@zajonc-1965]"
+  ],
+  "research": [
+    "241の研究をまとめた1983年の分析では、他人の存在は、簡単な作業の速さを上げ、複雑な作業の速さと正確さを下げていました。ただし、影響は小さなものでした。[@bond-titus-1983]"
+  ],
+  "misconceptions": ["「人に見られれば必ず成績が上がる」わけではありません。"],
+  "relations": [
+    {
+      "targetId": "social-loafing",
+      "type": "contrast",
+      "note": "社会的促進は個人の作業を他人が見ている場面、社会的手抜きは成果をまとめて評価される共同作業で起こりやすい。",
+      "common": "他人の存在が、作業の成績を変える",
+      "difference": "社会的促進では自分の成績が見え、社会的手抜きでは個人の貢献が見えにくい"
+    },
+    {
+      "targetId": "hawthorne-effect",
+      "type": "similar",
+      "note": "どちらも他人の目が行動を変えることに関わる。社会的促進は作業の難しさ、ホーソン効果は調査で観察されている意識に注目する。",
+      "common": "人に見られることで、行動が変わる",
+      "difference": "社会的促進は課題の成績、ホーソン効果は調査への参加や観察への反応を扱う"
+    }
+  ],
+  "sources": ["zajonc-1965", "bond-titus-1983"],
+  "lastReviewedAt": "2026-12-22"
+}

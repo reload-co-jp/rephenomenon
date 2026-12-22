@@ -1,0 +1,58 @@
+{
+  "id": "just-world-hypothesis",
+  "slug": "just-world-hypothesis",
+  "name": "公正世界仮説",
+  "reading": "こうせいせかいかせつ",
+  "englishName": "Just-world hypothesis",
+  "aliases": [
+    {
+      "name": "公正世界信念",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "公正世界誤謬",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "世の中は公正で、良い人には良いことが、悪い人には悪いことが起こると信じようとする傾向。",
+  "experience": "だまされた人の話に、「本人も不注意だ」と思った。",
+  "categories": ["psychology"],
+  "tags": ["judgment", "social-influence"],
+  "classification": ["academic-concept", "hypothesis"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "他人の幸運や不幸の理由",
+    "mechanism": "理不尽な不幸を認めると、自分も安全ではなくなる"
+  },
+  "description": [
+    "努力は報われると信じることは、日々の支えになります。その一方で、理由のない不幸を受け入れられず、「何か落ち度があったはずだ」と被害を受けた人を責めることにつながります。"
+  ],
+  "examples": [
+    "災害に遭った人に、備えが足りなかったと言う。",
+    "成功した人は、それだけの努力をしたはずだと考える。"
+  ],
+  "history": [
+    "社会心理学者メルヴィン・ラーナーらが研究を進めました。1978年には、ラーナーとデール・ミラーが、それまでの研究を振り返る論文を発表しています。[@lerner-miller-1978]"
+  ],
+  "misconceptions": [
+    "「世の中は実際に公正だ」という仮説ではありません。人がそう信じようとする傾向についての仮説です。"
+  ],
+  "relations": [
+    {
+      "targetId": "fundamental-attribution-error",
+      "type": "related",
+      "note": "どちらも不幸の原因を本人に求めることにつながる。公正世界仮説は公正さを信じたい気持ち、根本的な帰属の誤りは状況の見落としで説明される。"
+    },
+    {
+      "targetId": "cognitive-dissonance",
+      "type": "related",
+      "note": "公正な世の中という信念と理不尽な出来事の食い違いを減らすため、被害者の見方を変えることがあると論じられる。"
+    }
+  ],
+  "sources": ["lerner-miller-1978"],
+  "lastReviewedAt": "2026-12-22"
+}

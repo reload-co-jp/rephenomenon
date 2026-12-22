@@ -1,0 +1,54 @@
+{
+  "id": "ego-depletion",
+  "slug": "ego-depletion",
+  "name": "自我消耗",
+  "reading": "じがしょうもう",
+  "englishName": "Ego depletion",
+  "aliases": [
+    {
+      "name": "自我枯渇",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "意志力の枯渇",
+      "type": "popular-name",
+      "language": "ja"
+    }
+  ],
+  "summary": "自制心は使うと一時的に減り、続く場面で我慢しにくくなるという考え。大規模な追試では確認されていない。",
+  "experience": "一日中我慢した夜に限って、お菓子に手が伸びる。",
+  "categories": ["psychology"],
+  "tags": ["decision-making", "work", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "23の研究室による追試では、効果はほぼゼロだった。"
+  },
+  "profile": {
+    "subject": "自制心を続けて使う場面",
+    "mechanism": "限りある力を使い果たす、という説が唱えられた"
+  },
+  "description": [
+    "「意志力は筋肉や電池のように減る」という説明で広まりました。疲れて我慢できなくなる実感はありますが、短い課題で自制心が減るという実験の結果は、確かなものとはいえなくなっています。"
+  ],
+  "examples": ["難しい会議の後、夕食はつい出前を頼む。"],
+  "research": [
+    "2016年、23の研究室が2,141人を対象に同じ手順で行った追試では、効果は非常に小さく、ゼロと区別できませんでした。[@hagger-2016]"
+  ],
+  "misconceptions": [
+    "「意志力は使うと減ると科学的に証明されている」という説明は正確ではありません。"
+  ],
+  "limitations": [
+    "この追試が調べたのは特定の手順です。長時間の労働や睡眠不足による疲れの影響まで否定するものではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "choice-overload",
+      "type": "related",
+      "note": "選ぶことで疲れるという説明でともに語られるが、どちらも効果の大きさや条件に議論がある。"
+    }
+  ],
+  "sources": ["hagger-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

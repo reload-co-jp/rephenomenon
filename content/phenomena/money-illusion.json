@@ -1,0 +1,55 @@
+{
+  "id": "money-illusion",
+  "slug": "money-illusion",
+  "name": "貨幣錯覚",
+  "reading": "かへいさっかく",
+  "englishName": "Money illusion",
+  "aliases": [
+    {
+      "name": "貨幣幻想",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "物価の変化を考えた実質的な価値ではなく、見た目の金額でお金の価値を判断する傾向。",
+  "experience": "給料が2%上がって喜んだ。物価は3%上がっていた。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "給料、価格、貯金などの金額",
+    "mechanism": "額面は分かりやすく、実質的な価値は計算が必要になる"
+  },
+  "description": [
+    "給料が2%増えても、物価が3%上がれば、買えるものは減っています。それでも、給料が増えたという事実の方が印象に残ります。"
+  ],
+  "examples": [
+    "昔の値段を聞いて「安い」と驚くが、当時の給料は考えない。",
+    "利息がついて増えた預金を、物価と比べずに喜ぶ。"
+  ],
+  "research": [
+    "1997年、エルダー・シャフィール、ピーター・ダイアモンド、エイモス・トベルスキーは、物価や価格の変化についての調査をもとに、人は額面と実質の両方で考えるものの、額面の方へ判断が偏ると論じました。[@shafir-1997]"
+  ],
+  "misconceptions": [
+    "物価の変化をまったく知らないという意味ではありません。知っていても、額面に引きずられます。"
+  ],
+  "relations": [
+    {
+      "targetId": "framing-effect",
+      "type": "similar",
+      "note": "貨幣錯覚は額面と実質、フレーミング効果は表現全般の違いによって、同じ価値への判断が変わる。",
+      "common": "示され方によって、価値の感じ方が変わる",
+      "difference": "貨幣錯覚は物価の変化を伴う金額、フレーミング効果は得と損などの表現を扱う"
+    },
+    {
+      "targetId": "anchoring",
+      "type": "related",
+      "note": "見慣れた金額が基準になるという点で、どちらも数値への引きずられ方に関わる。"
+    }
+  ],
+  "sources": ["shafir-1997"],
+  "lastReviewedAt": "2026-12-22"
+}

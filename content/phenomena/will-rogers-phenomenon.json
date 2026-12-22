@@ -1,0 +1,55 @@
+{
+  "id": "will-rogers-phenomenon",
+  "slug": "will-rogers-phenomenon",
+  "name": "ウィル・ロジャース現象",
+  "reading": "うぃるろじゃーすげんしょう",
+  "englishName": "Will Rogers phenomenon",
+  "aliases": [
+    {
+      "name": "ステージ・マイグレーション",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Stage migration",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "ある集団から別の集団へ一部を移すだけで、両方の集団の平均が上がる現象。",
+  "experience": "一人が異動しただけで、両方の部署の平均点が上がった。",
+  "categories": ["mathematics-statistics"],
+  "tags": ["statistics", "data", "medicine"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "二つの集団の平均の比較",
+    "mechanism": "元の集団では低く、移った先では高い値を持つものが動く"
+  },
+  "description": [
+    "Aの点数が5、6、7、8、Bの点数が1、2、3、4だとします。Aの5をBに移すと、Aの平均は6.5から7に、Bの平均は2.5から3に上がります。誰の点数も変わっていません。",
+    "名前は、移住者について同じ理屈の冗談を言ったとされる、米国の喜劇俳優ウィル・ロジャースに由来します。"
+  ],
+  "examples": [
+    "成績上位クラスの最下位の生徒を下のクラスに移すと、両方のクラスの平均が上がる。"
+  ],
+  "research": [
+    "1985年の研究は、肺がんの患者の生存率が段階ごとに向上したように見えた理由を調べました。新しい検査で小さな転移が見つかるようになり、以前なら軽い段階とされた人が重い段階に分類されたため、個々の経過は変わらなくても、各段階の生存率が上がっていました。[@feinstein-1985]"
+  ],
+  "misconceptions": [
+    "医療の進歩がすべて見せかけだという意味ではありません。分類の基準が変わった時期をまたぐ比較には、注意が必要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "simpsons-paradox",
+      "type": "similar",
+      "note": "ウィル・ロジャース現象は分類の変更、シンプソンのパラドックスはグループの構成の違いによって、平均や割合の印象が変わる。",
+      "common": "分け方によって、統計の見え方が変わる",
+      "difference": "ウィル・ロジャース現象は対象の移動、シンプソンのパラドックスは合算によって生じる"
+    }
+  ],
+  "sources": ["feinstein-1985"],
+  "lastReviewedAt": "2026-12-22"
+}

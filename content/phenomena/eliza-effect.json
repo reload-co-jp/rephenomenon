@@ -1,0 +1,58 @@
+{
+  "id": "eliza-effect",
+  "slug": "eliza-effect",
+  "name": "イライザ効果",
+  "reading": "いらいざこうか",
+  "englishName": "ELIZA effect",
+  "aliases": [
+    {
+      "name": "ELIZA効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "コンピューターの受け答えに、実際以上の理解や感情があるように感じてしまう現象。",
+  "experience": "AIに「大変でしたね」と言われ、本当に慰められた。",
+  "categories": ["information-science", "psychology"],
+  "tags": ["internet", "communication", "language"],
+  "classification": ["academic-concept", "popular-term"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "人間のように応答するプログラム",
+    "mechanism": "言葉のやり取りから、相手の心を自然に想像する"
+  },
+  "description": [
+    "相手が機械だと分かっていても、返事が自然だと「分かってくれている」と感じます。人との会話で身につけた、言葉の奥に心を読み取る習慣が、機械にも働くためだと考えられます。"
+  ],
+  "examples": [
+    "掃除ロボットが引っかかると、「頑張れ」と声をかける。",
+    "チャットの返事に丁寧にお礼を言う。"
+  ],
+  "history": [
+    "名前は、1966年にジョセフ・ワイゼンバウムが発表した対話プログラム「ELIZA」に由来します。入力された文から鍵になる言葉を見つけ、決まった規則で文を組み替えて返す仕組みでした。[@weizenbaum-1966]"
+  ],
+  "misconceptions": [
+    "利用者がだまされやすいという意味ではありません。仕組みを知っていても起こりえます。"
+  ],
+  "limitations": [
+    "現在の対話AIはELIZAとは仕組みが大きく異なります。それでも、自然な返事をすることと、人と同じ理解や感情を持つことは、分けて考える必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "pareidolia",
+      "type": "similar",
+      "note": "イライザ効果は言葉のやり取り、パレイドリアは形や音に、実際にはない人らしさや意味を見いだす。",
+      "common": "人ではないものに、人らしさを感じる",
+      "difference": "イライザ効果は相手の理解や感情、パレイドリアは顔や声などを感じ取る"
+    },
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "どちらも、あいまいで一般的な言葉を、自分に向けられた意味のあるものとして受け取ることに関わる。"
+    }
+  ],
+  "sources": ["weizenbaum-1966"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "phantom-vibration",
+  "slug": "phantom-vibration",
+  "name": "ファントム・バイブレーション",
+  "reading": "ふぁんとむばいぶれーしょん",
+  "englishName": "Phantom vibration",
+  "aliases": [
+    {
+      "name": "幻想振動症候群",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ファントム・バイブレーション・シンドローム",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Phantom vibration syndrome",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "携帯電話が振動していないのに、振動したように感じる現象。",
+  "experience": "ポケットが震えた気がしたのに、通知はゼロ。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["perception", "everyday", "work"],
+  "classification": ["empirical-effect", "popular-term"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "身につけた携帯電話などの振動",
+    "mechanism": "通知を予期し、ほかの感覚を振動と取り違えるという説がある"
+  },
+  "description": [
+    "ポケットの中で確かに震えたと思ったのに、画面を見ても何も届いていない。服のこすれや筋肉の動きを、待っている通知と受け取ってしまうのかもしれません。"
+  ],
+  "examples": [
+    "電話を持っていない日にも、腰のあたりが震えた気がする。",
+    "返事を待っていると、何度も震えた気がする。"
+  ],
+  "research": [
+    "2010年に発表された医療機関の職員への調査では、答えた169人のうち68%が経験していました。胸ポケットに入れている人や、振動の機能をよく使う人に多く見られました。[@rothberg-2010]",
+    "2012年には、大学生を対象に、広がりと性格などの関係を調べた研究も発表されました。[@drouin-2012]"
+  ],
+  "misconceptions": [
+    "「症候群」と呼ばれることがありますが、それだけで病気を意味するわけではありません。"
+  ],
+  "limitations": [
+    "調査の対象は医療職や大学生などに限られ、一般の人での割合をそのまま示すものではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "pareidolia",
+      "type": "similar",
+      "note": "ファントム・バイブレーションは体の感覚、パレイドリアは主に見えるものや聞こえるものに、意味のある信号を見いだす。",
+      "common": "あいまいな刺激を、なじみのあるものとして受け取る",
+      "difference": "ファントム・バイブレーションは通知の振動、パレイドリアは顔や言葉などを感じ取る"
+    }
+  ],
+  "sources": ["rothberg-2010", "drouin-2012"],
+  "lastReviewedAt": "2026-12-22"
+}
