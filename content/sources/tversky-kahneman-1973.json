@@ -1,0 +1,9 @@
+{
+  "id": "tversky-kahneman-1973",
+  "type": "paper",
+  "title": "Availability: A heuristic for judging frequency and probability",
+  "authors": ["Amos Tversky", "Daniel Kahneman"],
+  "publication": "Cognitive Psychology",
+  "publishedAt": "1973",
+  "doi": "10.1016/0010-0285(73)90033-9"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "tip-of-the-tongue",
+  "slug": "tip-of-the-tongue",
+  "name": "舌先現象",
+  "reading": "したさきげんしょう",
+  "englishName": "Tip of the tongue",
+  "aliases": [
+    {
+      "name": "TOT現象",
+      "type": "abbreviation",
+      "language": "ja"
+    },
+    {
+      "name": "喉まで出かかる現象",
+      "type": "popular-name",
+      "language": "ja"
+    }
+  ],
+  "summary": "知っているはずの言葉が、今にも出てきそうなのに思い出せない現象。",
+  "experience": "顔も出演作も浮かぶのに、俳優の名前だけ出てこない。",
+  "categories": ["cognition", "linguistics", "psychology"],
+  "tags": ["memory", "language", "everyday"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "知っている言葉や名前の思い出し",
+    "mechanism": "意味は浮かんでいるのに、音の情報を引き出しきれないという説が代表的"
+  },
+  "description": [
+    "日本語では「喉まで出かかっている」、英語では「舌の先にある」と表します。まったく知らないのとは違い、「知っている」という確信があり、最初の音や文字数の見当がつくこともあります。"
+  ],
+  "examples": [
+    "人に説明しようとした途端、店の名前が出てこない。",
+    "思い出すのを諦めて風呂に入っていると、急に答えが浮かぶ。"
+  ],
+  "mechanism": [
+    "目当ての言葉が十分に呼び起こされていないという説と、似た別の言葉が邪魔をするという説があり、どちらがどの程度関わるかは議論されてきました。[@brown-1991]"
+  ],
+  "history": [
+    "1966年、ロジャー・ブラウンとデイヴィッド・マクニールが、この体験を初めて本格的に調べた研究を発表しました。[@brown-mcneill-1966]"
+  ],
+  "research": [
+    "1991年のレビューによると、ほとんどの人が経験し、頻度は週に1回ほどで、年齢とともに増えます。人名などの固有名詞で起こりやすく、最初の文字が分かることが多く、約半分はその場で思い出せます。[@brown-1991]"
+  ],
+  "misconceptions": [
+    "ときどき起こるだけなら、認知症の兆候とは限りません。若い人を含め、広く見られる体験です。"
+  ],
+  "limitations": [
+    "体験の報告に頼る研究が多く、何を舌先現象と数えるかによって頻度は変わります。急に言葉が出なくなった場合は別の原因も考えられるため、早めに医療機関へ相談してください。"
+  ],
+  "relations": [
+    {
+      "targetId": "semantic-satiation",
+      "type": "contrast",
+      "note": "舌先現象では意味は分かるのに言葉が出ず、意味飽和では言葉は目の前にあるのに意味が感じにくい。",
+      "common": "言葉と意味の結びつきが、一時的にうまく働かない",
+      "difference": "舌先現象は意味から言葉へ、意味飽和は言葉から意味への道筋に現れる"
+    },
+    {
+      "targetId": "doorway-effect",
+      "type": "similar",
+      "note": "どちらも覚えているはずのことが一時的に取り出せない。舌先現象は言葉や名前、ドアウェイ効果は直前の用件や物の情報を扱う。",
+      "common": "記憶が消えたのではなく、取り出しにくくなる",
+      "difference": "舌先現象は特定の言葉、ドアウェイ効果は場所の移動がきっかけになる"
+    }
+  ],
+  "sources": ["brown-1991", "brown-mcneill-1966"],
+  "lastReviewedAt": "2026-12-22"
+}

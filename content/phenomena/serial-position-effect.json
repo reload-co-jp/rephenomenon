@@ -1,0 +1,74 @@
+{
+  "id": "serial-position-effect",
+  "slug": "serial-position-effect",
+  "name": "系列位置効果",
+  "reading": "けいれついちこうか",
+  "englishName": "Serial position effect",
+  "aliases": [
+    {
+      "name": "初頭効果",
+      "type": "synonym",
+      "language": "ja",
+      "note": "一覧の最初の方が記憶に残りやすい部分を指す。人の印象形成についても使われる。"
+    },
+    {
+      "name": "新近効果",
+      "type": "synonym",
+      "language": "ja",
+      "note": "一覧の最後の方が記憶に残りやすい部分を指す。"
+    },
+    {
+      "name": "親近効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "一覧を覚えるとき、最初と最後の項目は思い出しやすく、中ほどの項目は思い出しにくい現象。",
+  "experience": "自己紹介が終わって、覚えているのは最初と最後の人だけ。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "順番に示された項目の記憶",
+    "mechanism": "最初の項目は繰り返し覚えられ、最後の項目はまだ頭に残っている"
+  },
+  "description": [
+    "買い物を口頭で10個頼まれると、真ん中あたりの品を忘れがちです。最初の方がよく思い出されることを初頭効果、最後の方がよく思い出されることを新近効果と呼びます。"
+  ],
+  "examples": [
+    "長い会議の議題のうち、中盤に話したことだけが抜け落ちる。",
+    "歌の歌い出しと終わりは歌えるのに、2番の途中が出てこない。"
+  ],
+  "mechanism": [
+    "最初の項目は頭の中で繰り返す機会が多く、最後の項目は直前に聞いたばかりで残っているため、と説明されます。二つの異なる記憶の仕組みが関わるという説が代表的です。[@glanzer-cunitz-1966]"
+  ],
+  "history": [
+    "1962年、ベネット・マードックは、自由に思い出させる課題の成績を位置ごとに示しました。よく思い出されたのは最初の3〜4語と最後の8語ほどで、その間は平らでした。[@murdock-1962]"
+  ],
+  "research": [
+    "覚えた後に数を数える課題を30秒ほど挟むと、最後の項目の有利さは消えましたが、最初の項目の有利さは残りました。[@glanzer-cunitz-1966]"
+  ],
+  "conditions": [
+    "順番に示された項目を、覚えた直後に思い出すとき。間に別の作業が入ると、最後の項目の有利さは弱まる。"
+  ],
+  "misconceptions": [
+    "「面接は最初か最後が必ず有利」という法則ではありません。項目を思い出しやすいことと、高く評価されることは別です。"
+  ],
+  "relations": [
+    {
+      "targetId": "anchoring",
+      "type": "related",
+      "note": "どちらも先に示された情報が影響を持つ。系列位置効果は思い出しやすさ、アンカリングは判断の基準に関わる。"
+    },
+    {
+      "targetId": "spacing-effect",
+      "type": "related",
+      "note": "系列位置効果は一度に覚えるときの順番、分散効果は学ぶ時期の間隔が、記憶の残り方に関わることを示す。"
+    }
+  ],
+  "sources": ["glanzer-cunitz-1966", "murdock-1962"],
+  "lastReviewedAt": "2026-12-22"
+}

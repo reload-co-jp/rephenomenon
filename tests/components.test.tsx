@@ -67,8 +67,11 @@ describe("getOnwardPaths", () => {
 
 describe("PhenomenonExplorer", () => {
   it("検索語で絞り込み、一致した名称の種類を示してURLに残す", () => {
-    render(<PhenomenonExplorer entries={getSearchEntries()} />)
-    expect(screen.getByRole("status")).toHaveTextContent("50件の現象")
+    const entries = getSearchEntries()
+    render(<PhenomenonExplorer entries={entries} />)
+    expect(screen.getByRole("status")).toHaveTextContent(
+      `${entries.length}件の現象`
+    )
     fireEvent.change(screen.getByLabelText("検索語"), {
       target: { value: "フォアラー効果" },
     })

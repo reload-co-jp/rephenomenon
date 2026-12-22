@@ -1,0 +1,67 @@
+{
+  "id": "availability-heuristic",
+  "slug": "availability-heuristic",
+  "name": "利用可能性ヒューリスティック",
+  "reading": "りようかのうせいひゅーりすてぃっく",
+  "englishName": "Availability heuristic",
+  "aliases": [
+    {
+      "name": "想起ヒューリスティック",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "利用可能性バイアス",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "思い出しやすい事柄ほど、よく起こる、または起こりやすいと判断する傾向。",
+  "experience": "飛行機事故のニュースを見た週は、車の方が安全に思える。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["judgment", "memory", "probability"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "物事の頻度や確率の見積もり",
+    "mechanism": "例の思い出しやすさを、起こりやすさの手がかりにする"
+  },
+  "description": [
+    "どれくらい起こりやすいかを考えるとき、私たちは統計を調べる代わりに、思い浮かぶ例を手がかりにします。よくあることは思い出しやすいので、たいていは役に立つ方法です。",
+    "ただし、思い出しやすさは頻度だけでは決まりません。印象の強さや報道の量にも左右されるため、見積もりがずれることがあります。"
+  ],
+  "examples": [
+    "知人が空き巣に遭った話を聞き、近所の治安が急に悪くなったように感じる。",
+    "最近の失敗ばかりが浮かび、自分は失敗の多い人間だと思う。"
+  ],
+  "mechanism": [
+    "思い出した内容だけでなく、「思い出すのが簡単だった」という感覚そのものが判断材料になると考えられています。[@schwarz-1991]"
+  ],
+  "history": [
+    "1973年、エイモス・トベルスキーとダニエル・カーネマンが論文で提唱しました。英語でKから始まる単語と3文字目がKの単語では後者の方が多いのに、思い出しやすい前者の方が多いと答える人が目立ちました。[@tversky-kahneman-1973]"
+  ],
+  "research": [
+    "自分がはっきり自己主張した例を思い出させる実験では、6個挙げた人の方が、12個挙げた人より自分を自己主張の強い人だと評価しました。12個を挙げる難しさが、「自分はそれほど自己主張が強くない」という手がかりになったと解釈されています。[@schwarz-1991]"
+  ],
+  "misconceptions": [
+    "常に誤りを生む悪い癖ではありません。手早く見積もるための方法で、偏りはその副作用です。"
+  ],
+  "relations": [
+    {
+      "targetId": "baader-meinhof-phenomenon",
+      "type": "related",
+      "note": "どちらも頻度の見積もりに関わる。バーダー・マインホフ現象では気づきやすさ、利用可能性ヒューリスティックでは思い出しやすさが手がかりになる。"
+    },
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "similar",
+      "note": "利用可能性ヒューリスティックは思い出しやすさ、真実性の錯覚は処理のしやすさを手がかりにする。",
+      "common": "頭の中での扱いやすさを、判断の根拠として使う",
+      "difference": "利用可能性ヒューリスティックは頻度や確率、真実性の錯覚は正しさの判断に影響する"
+    }
+  ],
+  "sources": ["tversky-kahneman-1973", "schwarz-1991"],
+  "lastReviewedAt": "2026-12-22"
+}

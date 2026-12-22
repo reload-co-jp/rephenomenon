@@ -1,0 +1,65 @@
+{
+  "id": "spacing-effect",
+  "slug": "spacing-effect",
+  "name": "分散効果",
+  "reading": "ぶんさんこうか",
+  "englishName": "Spacing effect",
+  "aliases": [
+    {
+      "name": "間隔効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "分散学習効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Distributed practice effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "まとめて学ぶより、間隔を空けて繰り返し学ぶ方が、後まで記憶に残りやすい現象。",
+  "experience": "一夜漬けの内容は、試験の翌週にはきれいに消えていた。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "繰り返し学ぶときの時間の間隔",
+    "mechanism": "複数の説があり、一つには決まっていない"
+  },
+  "description": [
+    "同じ1時間でも、一度にまとめるか、数日に分けるかで、後に残る量が変わります。詰め込みは直後の成績には役立つことがありますが、長く覚えておくには不利です。"
+  ],
+  "examples": [
+    "楽器の練習を日曜に3時間するより、毎日30分ずつ続けた方が身につく。",
+    "覚えた英単語を、翌日と翌週にもう一度確かめる。"
+  ],
+  "research": [
+    "184本の論文にある317の実験をまとめた分析では、覚えておきたい期間が長いほど、効果的な間隔も長くなりました。[@cepeda-2006]",
+    "1,350人以上が参加した研究では、最適な間隔は、1週間後のテストでは期間の約20〜40%、1年後のテストでは約5〜10%でした。[@cepeda-2008]"
+  ],
+  "conditions": [
+    "長く覚えておきたい内容であること。間隔は長いほどよいわけではなく、空けすぎると効果は下がる。"
+  ],
+  "misconceptions": [
+    "「24時間以内に復習しないと無意味」といった決まった間隔はありません。適した間隔は、いつまで覚えておきたいかによって変わります。"
+  ],
+  "limitations": [
+    "事実や言葉を覚える研究が中心です。あらゆる技能の習得に、同じ間隔が当てはまるとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "related",
+      "note": "どちらも繰り返しが影響を持つが、分散効果は記憶の残り方、単純接触効果は好ましさの変化を扱う。"
+    }
+  ],
+  "sources": ["cepeda-2006", "cepeda-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

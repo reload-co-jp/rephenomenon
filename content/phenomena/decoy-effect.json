@@ -1,0 +1,81 @@
+{
+  "id": "decoy-effect",
+  "slug": "decoy-effect",
+  "name": "おとり効果",
+  "reading": "おとりこうか",
+  "englishName": "Decoy effect",
+  "aliases": [
+    {
+      "name": "デコイ効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "魅力効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Attraction effect",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Asymmetric dominance effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "明らかに見劣りする選択肢が加わることで、それより優れた特定の選択肢が選ばれやすくなる現象。",
+  "experience": "Mが400円、Lが420円。気づけばLを頼んでいた。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making", "replication-debate"],
+  "classification": ["empirical-effect", "academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "数値で比べる課題では報告が多いが、実際の買い物でどれほど起こるかには疑問がある。"
+  },
+  "profile": {
+    "subject": "三つ以上の選択肢の比較",
+    "mechanism": "比べやすい「負け役」があると、勝っている方が引き立つ"
+  },
+  "description": [
+    "AとBのどちらにも良い点があると、選ぶのは難しくなります。そこに、Bよりあらゆる面で劣るCを加えます。Cを選ぶ人はほとんどいなくても、Cに勝っているBが魅力的に見えてきます。"
+  ],
+  "examples": [
+    "電子版だけの購読と、同じ値段の紙版だけの購読、紙と電子のセットが並ぶと、セットが得に見える。",
+    "少し高いだけで大幅に性能の良い機種が、隣の割高な機種のおかげで目立つ。"
+  ],
+  "history": [
+    "1982年、ジョエル・ヒューバーらが、一方の選択肢にだけ劣る選択肢を加えると、それに勝る選択肢が選ばれる割合が高まりうることを示しました。[@huber-1982]"
+  ],
+  "research": [
+    "2014年の研究は、この効果は品質などがすべて数値で示された場合に限られる可能性があると論じました。飲み物を実際に味わう場合や、部屋の質を写真で見る場合には、通常は現れませんでした。[@frederick-2014]"
+  ],
+  "conditions": [
+    "加える選択肢が、一方には明らかに劣り、もう一方とは優劣をつけにくいこと。",
+    "特徴を数値で比べられること。"
+  ],
+  "misconceptions": [
+    "三つ並べると必ず真ん中が選ばれる、という「松竹梅」の話とは異なります。おとり効果では、特定の選択肢に劣ることが鍵になります。"
+  ],
+  "limitations": [
+    "価格表の例がよく紹介されますが、売り上げの違いには、内容や値段そのものの影響も含まれます。"
+  ],
+  "relations": [
+    {
+      "targetId": "anchoring",
+      "type": "related",
+      "note": "どちらも比べる対象によって評価が変わる。おとり効果は見劣りする選択肢、アンカリングは先に示された基準が影響する。"
+    },
+    {
+      "targetId": "choice-overload",
+      "type": "contrast",
+      "note": "おとり効果は選択肢を加えることで一方を選びやすくなる現象、選択肢過多は選択肢が多いことで選びにくくなるという現象である。",
+      "common": "選択肢の並べ方が、選択に影響する",
+      "difference": "おとり効果では比較の手がかりが、選択肢過多では選択肢の多さが問題になる"
+    }
+  ],
+  "sources": ["huber-1982", "frederick-2014"],
+  "lastReviewedAt": "2026-12-22"
+}

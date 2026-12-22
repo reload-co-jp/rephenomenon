@@ -1,0 +1,70 @@
+{
+  "id": "testing-effect",
+  "slug": "testing-effect",
+  "name": "テスト効果",
+  "reading": "てすとこうか",
+  "englishName": "Testing effect",
+  "aliases": [
+    {
+      "name": "検索練習効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Retrieval practice effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "読み返すより、思い出す練習をした方が、後まで記憶に残りやすい現象。",
+  "experience": "何度も読んだ範囲より、小テストで間違えた問題を覚えている。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["memory", "learning"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "学んだ内容の長期的な記憶",
+    "mechanism": "思い出す努力が、記憶を引き出しやすくする"
+  },
+  "description": [
+    "テストは学習の成果を測るものと思われがちですが、思い出すこと自体が学習になります。教科書を閉じて内容を書き出す、問題を自分に出す、といった方法でも起こります。"
+  ],
+  "examples": [
+    "単語帳を眺めるより、意味を隠して答える方が覚えられる。",
+    "人に説明しようとした内容は、翌週も覚えている。"
+  ],
+  "mechanism": [
+    "思い出すために努力することが、効果に関わると考えられています。選択肢から選ぶテストより、自力で思い出すテストの方が効果が大きい傾向があります。[@rowland-2014]"
+  ],
+  "history": [
+    "2006年、ヘンリー・ローディガーとジェフリー・カーピキは、文章を読み返した学生と、思い出すテストを受けた学生を比べました。5分後の成績は読み返した方が上でしたが、2日後と1週間後ではテストを受けた方が上でした。[@roediger-karpicke-2006]"
+  ],
+  "research": [
+    "読み返した学生の方が、覚えていられるという自信は強くなっていました。自信と実際の成績は一致していませんでした。[@roediger-karpicke-2006]"
+  ],
+  "conditions": ["しばらく時間を置いた後の記憶で、効果が現れやすい。"],
+  "misconceptions": [
+    "難しい試験を増やせば学力が上がる、という意味ではありません。大切なのは成績をつけることではなく、思い出す機会です。"
+  ],
+  "limitations": [
+    "直後の成績だけを見ると、読み返しの方が優れて見えることがあります。ほとんど思い出せない段階では、まず学び直しや答えの確認が必要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "spacing-effect",
+      "type": "similar",
+      "note": "テスト効果は思い出すこと、分散効果は間隔を空けることに注目する。両者は組み合わせて使える。",
+      "common": "同じ学習時間でも、やり方によって記憶の残り方が変わる",
+      "difference": "テスト効果は学習の方法、分散効果は学習の時期に関わる"
+    },
+    {
+      "targetId": "dunning-kruger-effect",
+      "type": "related",
+      "note": "自分の理解度の見積もりが、実際の成績と食い違うことがある点で共通する。"
+    }
+  ],
+  "sources": ["rowland-2014", "roediger-karpicke-2006"],
+  "lastReviewedAt": "2026-12-22"
+}

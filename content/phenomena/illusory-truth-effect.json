@@ -1,0 +1,81 @@
+{
+  "id": "illusory-truth-effect",
+  "slug": "illusory-truth-effect",
+  "name": "真実性の錯覚",
+  "reading": "しんじつせいのさっかく",
+  "englishName": "Illusory truth effect",
+  "aliases": [
+    {
+      "name": "真実錯覚効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "真理の錯誤効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Truth effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "同じ主張に繰り返し触れると、正しいかどうかにかかわらず、本当らしく感じやすくなる現象。",
+  "experience": "何度も見かけた健康法を、いつの間にか信じていた。",
+  "categories": ["psychology", "cognition", "information-science"],
+  "tags": ["judgment", "communication", "internet"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "繰り返し見聞きした主張の正しさ",
+    "mechanism": "繰り返しで処理しやすくなり、その滑らかさを正しさの手がかりにする"
+  },
+  "description": [
+    "初めて聞く話より、どこかで聞いた話の方が本当らしく感じられます。確かめた覚えがなくても、なじみがあること自体が信頼の手がかりになるためです。うわさや誤情報が広まる仕組みの一つとして注目されています。"
+  ],
+  "examples": [
+    "広告で何度も聞いた宣伝文句を、事実のように人に話す。",
+    "誤りだと訂正された話も、数か月後には内容だけを覚えている。"
+  ],
+  "mechanism": [
+    "一度触れた文は楽に処理でき、その滑らかさが「正しい」という感覚につながると説明されます。[@dechene-2010]"
+  ],
+  "history": [
+    "1977年、リン・ハッシャーらが、もっともらしい文を期間を空けて繰り返し見せ、繰り返された文ほど正しいと評価されることを報告しました。[@hasher-1977]"
+  ],
+  "research": [
+    "51の研究をまとめた2010年のメタ分析でも、繰り返しによって正しさの評価が高まることが確認されました。[@dechene-2010]",
+    "2015年の研究では、正しい答えを知っている人でも、誤った文を繰り返し読むと、本当らしく感じる傾向が見られました。[@fazio-2015]"
+  ],
+  "misconceptions": [
+    "「何でも繰り返せば必ず信じる」という意味ではありません。本当らしさの評価が、いくらか上がる傾向を指します。",
+    "知識があれば防げるとも限りません。[@fazio-2015]"
+  ],
+  "limitations": [
+    "実験の多くは雑学のような文を使っています。政治や宗教のように強い信念が関わる事柄に、同じ大きさで現れるとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "similar",
+      "note": "どちらも繰り返しによる処理のしやすさで説明されるが、真実性の錯覚は正しさ、単純接触効果は好ましさの評価に現れる。",
+      "common": "繰り返し触れることで、評価が良い方へ変わる",
+      "difference": "真実性の錯覚は主張の正しさ、単純接触効果は対象の好ましさに影響する"
+    },
+    {
+      "targetId": "echo-chamber",
+      "type": "related",
+      "note": "エコーチェンバーの中では同じ主張に何度も触れるため、真実性の錯覚によって本当らしく感じやすくなることが考えられる。"
+    },
+    {
+      "targetId": "mandela-effect",
+      "type": "related",
+      "note": "誤った情報に繰り返し触れることは、マンデラ効果のような共有された誤りを支える要因の一つとして考えられる。"
+    }
+  ],
+  "sources": ["dechene-2010", "hasher-1977", "fazio-2015"],
+  "lastReviewedAt": "2026-12-22"
+}
