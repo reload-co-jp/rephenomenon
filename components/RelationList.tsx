@@ -8,7 +8,6 @@ import { theme } from "@/lib/theme"
 import { Citation } from "./RichText"
 
 const List = styled("ul")`
-  max-width: ${theme.measure};
   list-style: none;
   & li {
     padding-block: 0.875rem;

@@ -7,7 +7,6 @@ const List = styled("dl")`
   display: grid;
   grid-template-columns: minmax(6.5rem, auto) 1fr;
   gap: 0.5rem 1.25rem;
-  max-width: ${theme.measure};
   & dt {
     color: ${theme.muted};
     font-size: 0.875rem;

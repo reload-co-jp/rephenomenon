@@ -17,7 +17,6 @@ const Card = styled("article")`
     color: ${theme.ink};
   }
   & p {
-    max-width: ${theme.measure};
     margin-top: 0.375rem;
   }
   & small {

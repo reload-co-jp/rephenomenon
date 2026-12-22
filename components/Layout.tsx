@@ -10,7 +10,6 @@ export const Container = styled("div")`
 `
 
 const Lead = styled("p")`
-  max-width: ${theme.measure};
   margin-top: 0.75rem;
   color: ${theme.muted};
 `
@@ -45,7 +44,6 @@ const BlockTitle = styled("h2")`
 `
 
 const BlockLead = styled("p")`
-  max-width: ${theme.measure};
   margin: -0.75rem 0 1.25rem;
   color: ${theme.muted};
 `
@@ -75,7 +73,6 @@ export const CardGrid = styled("ul")`
 `
 
 export const Prose = styled("div")`
-  max-width: ${theme.measure};
   & > * + * {
     margin-top: 1.25em;
   }
@@ -101,8 +98,7 @@ export const Prose = styled("div")`
     color: ${theme.muted};
   }
   & table {
-    display: block;
-    overflow-x: auto;
+    width: 100%;
     border-collapse: collapse;
     font-size: 0.9375rem;
   }

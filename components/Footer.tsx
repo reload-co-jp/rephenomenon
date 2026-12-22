@@ -9,7 +9,7 @@ import { Container } from "./Layout"
 const Bar = styled("footer")`
   margin-top: 6rem;
   padding-block: 2.5rem;
-  background: ${theme.surface};
+  background: ${theme.accentSoft};
   border-top: 1px solid ${theme.line};
   font-size: 0.875rem;
   & ul {
