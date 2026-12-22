@@ -14,6 +14,7 @@ const sitemap = (): MetadataRoute.Sitemap => {
       "/about/",
       "/about/editorial-policy/",
       "/about/references/",
+      "/about/privacy/",
     ].map((path) => ({ url: absoluteUrl(path) })),
     ...phenomena.map(({ slug, lastReviewedAt }) => ({
       url: absoluteUrl(paths.phenomenon(slug)),
