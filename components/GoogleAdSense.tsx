@@ -1,4 +1,4 @@
-const clientId = "ca-pub-6542845006087970"
+export const adClientId = "ca-pub-6542845006087970"
 
 /**
  * 開発中の広告表示を避けるため、本番ビルドでだけ読み込む。
@@ -8,7 +8,7 @@ export const GoogleAdSense = () =>
   process.env.NODE_ENV === "production" ? (
     <script
       async
-      src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${clientId}`}
+      src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adClientId}`}
       crossOrigin="anonymous"
     />
   ) : null
