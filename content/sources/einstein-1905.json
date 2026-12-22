@@ -1,0 +1,9 @@
+{
+  "id": "einstein-1905",
+  "type": "historical-source",
+  "title": "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
+  "authors": ["A. Einstein"],
+  "publication": "Annalen der Physik",
+  "publishedAt": "1905",
+  "doi": "10.1002/andp.19053220806"
+}

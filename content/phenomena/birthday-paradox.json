@@ -1,0 +1,68 @@
+{
+  "id": "birthday-paradox",
+  "slug": "birthday-paradox",
+  "name": "誕生日のパラドックス",
+  "reading": "たんじょうびのぱらどっくす",
+  "englishName": "Birthday paradox",
+  "aliases": [
+    {
+      "name": "誕生日問題",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Birthday problem",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "23人いれば、同じ誕生日の二人がいる確率が50%を超えるという、直感に反する確率の事実。",
+  "experience": "40人のクラスに同じ誕生日の二人。奇跡ではなかった。",
+  "categories": ["mathematics-statistics"],
+  "tags": ["probability", "everyday"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "数学的に証明できる結果。[@mathworld-birthday]"
+  },
+  "profile": {
+    "subject": "集団の中での一致の確率",
+    "mechanism": "人数ではなく、二人の組み合わせの数が効く"
+  },
+  "description": [
+    "366人いれば確実に誰かと誰かの誕生日が重なる（うるう日を除く）ことから、50%には180人ほど必要だと考えがちです。実際には23人で約50.7%、40人で約89%になります。",
+    "矛盾があるわけではなく、直感と計算結果が食い違うために「パラドックス」と呼ばれます。"
+  ],
+  "examples": [
+    "サッカーの両チームの先発22人に審判1人を加えた23人に、同じ誕生日の二人がいる確率は半分を超える。",
+    "無作為に割り当てた短い番号が、予想より早く重複する。"
+  ],
+  "mechanism": [
+    "23人から二人を選ぶ組み合わせは253通りあります。全員の誕生日が異なる確率は、365/365 × 364/365 × … × 343/365 と計算でき、約49.3%です。これを1から引くと約50.7%になります。[@mathworld-birthday]"
+  ],
+  "history": [
+    "数学教育の題材として長く使われ、フレデリック・モステラーは1962年に、人が問題をどう取り違えるかを解説しています。[@mosteller-1962]"
+  ],
+  "conditions": [
+    "誕生日が365日に均等に散らばり、互いに無関係だと仮定した計算。実際の偏りは、一致の確率をわずかに高める方向に働く。"
+  ],
+  "misconceptions": [
+    "「自分と同じ誕生日の人がいる確率」ではありません。それが50%を超えるには、自分以外に253人が必要です。[@mosteller-1962]"
+  ],
+  "relations": [
+    {
+      "targetId": "monty-hall-problem",
+      "type": "similar",
+      "note": "どちらも正しい計算結果が直感と食い違う確率の問題だが、誕生日のパラドックスは組み合わせの数、モンティ・ホール問題は司会者の行動が持つ情報を見落としやすい。",
+      "common": "確率について、直感と正しい答えが大きく食い違う",
+      "difference": "誕生日のパラドックスは組み合わせの多さ、モンティ・ホール問題は条件付き確率が鍵になる"
+    },
+    {
+      "targetId": "baader-meinhof-phenomenon",
+      "type": "related",
+      "note": "偶然の一致を特別な出来事と感じる体験に、誕生日のパラドックスは「機会の多さ」、バーダー・マインホフ現象は「気づきやすさ」から説明を与える。"
+    }
+  ],
+  "sources": ["mathworld-birthday", "mosteller-1962"],
+  "lastReviewedAt": "2026-12-22"
+}

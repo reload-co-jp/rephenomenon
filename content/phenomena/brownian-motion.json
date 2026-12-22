@@ -1,0 +1,48 @@
+{
+  "id": "brownian-motion",
+  "slug": "brownian-motion",
+  "name": "ブラウン運動",
+  "reading": "ぶらうんうんどう",
+  "englishName": "Brownian motion",
+  "aliases": [
+    {
+      "name": "Brownian movement",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "液体や気体の中に浮かぶ微小な粒子が、周囲の分子の衝突によって不規則に動き続ける現象。",
+  "experience": "顕微鏡で見た小さな粒が、生き物のように震えていた。",
+  "categories": ["physics", "nature", "mathematics-statistics"],
+  "tags": ["probability", "nature-observation"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "液体や気体に浮かぶ微小な粒子",
+    "mechanism": "熱運動する分子が、あらゆる方向から不規則に衝突する"
+  },
+  "description": [
+    "水に浮かぶ微粒子を顕微鏡で見ると、止まることなく細かく動いています。粒子が自ら動いているのではなく、目に見えない水の分子が絶えずぶつかっているためです。分子の存在を示す手がかりとして、科学史上でも重要な現象です。"
+  ],
+  "examples": [
+    "薄めた牛乳を顕微鏡で見ると、脂肪の粒が細かく揺れている。",
+    "線香の煙の粒子を暗い箱で横から照らし、顕微鏡で見ると不規則に動いて見える。"
+  ],
+  "mechanism": [
+    "分子の衝突は、各瞬間に各方向で完全には釣り合いません。その差によって粒子が押され、向きを変え続けます。粒子の広がりは、平均すると経過時間の平方根に比例します。[@einstein-1905]"
+  ],
+  "history": [
+    "1827年、植物学者ロバート・ブラウンが、花粉から出た微粒子の動きを観察しました。生物に由来しない粒子でも同じ動きが見られることを確かめ、翌年に報告しました。[@brown-1828]",
+    "1905年にアルベルト・アインシュタインが理論を示し[@einstein-1905]、1908年以降のジャン・ペランの実験が、分子が実在することの裏づけとなりました。[@nobel-perrin]"
+  ],
+  "conditions": [
+    "粒子が十分に小さいこと。大きな物体では衝突が平均化され、動きがほとんど見えない。"
+  ],
+  "misconceptions": [
+    "動いていたのは花粉そのものだとよく誤解されます。ブラウンが見たのは、花粉の中から出た、さらに小さな粒子です。[@pearle-2010]"
+  ],
+  "sources": ["einstein-1905", "brown-1828", "nobel-perrin", "pearle-2010"],
+  "lastReviewedAt": "2026-12-22"
+}

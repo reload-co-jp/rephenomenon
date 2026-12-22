@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "psychology",
+    "name": "心理学",
+    "description": "人の感情、判断、対人関係など、心の働きに現れる現象です。"
+  },
+  {
+    "slug": "cognition",
+    "name": "認知・記憶",
+    "description": "見る、聞く、覚える、思い出すといった情報の受け取り方に関わる現象です。"
+  },
+  {
+    "slug": "behavior",
+    "name": "行動",
+    "description": "人や動物の選択や習慣、集団の中でのふるまいに現れる現象です。"
+  },
+  {
+    "slug": "economics",
+    "name": "経済・行動経済学",
+    "description": "お金、価格、時間の使い方など、選択と価値の判断に関わる現象です。"
+  },
+  {
+    "slug": "sociology",
+    "name": "社会学",
+    "description": "集団や制度、人と人とのつながりの中で生まれる現象です。"
+  },
+  {
+    "slug": "neuroscience",
+    "name": "脳科学",
+    "description": "感覚、記憶、体の感覚などを、脳や神経の働きから捉える現象です。"
+  },
+  {
+    "slug": "biology",
+    "name": "生物学",
+    "description": "生き物の体、行動、進化に関わる現象です。"
+  },
+  {
+    "slug": "physics",
+    "name": "物理学",
+    "description": "光、音、熱、物質の運動など、自然の法則から説明される現象です。"
+  },
+  {
+    "slug": "linguistics",
+    "name": "言語学",
+    "description": "言葉の音、意味、使われ方に関わる現象です。"
+  },
+  {
+    "slug": "information-science",
+    "name": "情報科学",
+    "description": "インターネットやデータの中で、情報が広まり、偏り、分布するときに現れる現象です。"
+  },
+  {
+    "slug": "mathematics-statistics",
+    "name": "数学・統計学",
+    "description": "確率やデータについて、直感とのずれや規則性が現れる現象です。"
+  },
+  {
+    "slug": "nature",
+    "name": "自然現象",
+    "description": "空や水、生き物など、身の回りの自然で観察できる現象です。"
+  }
+]

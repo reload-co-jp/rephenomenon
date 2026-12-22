@@ -1,0 +1,57 @@
+{
+  "id": "filter-bubble",
+  "slug": "filter-bubble",
+  "name": "フィルターバブル",
+  "reading": "ふぃるたーばぶる",
+  "englishName": "Filter bubble",
+  "aliases": [
+    {
+      "name": "フィルターバブル現象",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "検索やSNSが利用者に合わせて情報を選別し、自分の好みや考えに合わない情報が届きにくくなるとされる状態。",
+  "experience": "同じ言葉を検索したのに、友人とは違う結果が出てきた。",
+  "categories": ["information-science", "sociology"],
+  "tags": ["internet", "communication", "data"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "影響の大きさについて、実証的な裏づけが乏しいとする批判がある。[@bruns-2019]"
+  },
+  "profile": {
+    "subject": "検索結果や投稿の表示",
+    "mechanism": "過去の行動にもとづく個人化が、表示される情報を絞る"
+  },
+  "description": [
+    "活動家のイーライ・パリサーが、2011年の著書で提唱しました。[@pariser-2011] 自分専用の情報の泡（バブル）に包まれ、何が除かれたのかを知ることもできない、という問題提起です。"
+  ],
+  "examples": [
+    "動画を一つ見ただけで、似た内容の動画ばかり勧められるようになる。",
+    "関心のない分野の大きなニュースを、まったく知らずに過ごす。"
+  ],
+  "mechanism": [
+    "クリックや閲覧の履歴から好みを推定し、反応しそうな情報を優先して表示することで、情報の幅が狭まると説明されます。"
+  ],
+  "research": [
+    "Facebookの利用者1,010万人の分析では、意見の異なるニュースに触れる機会を狭める要因として、表示順のアルゴリズムより本人の選択の方が大きく働いていました。[@bakshy-2015]",
+    "米国の5万人の閲覧履歴の分析では、SNSと検索は、意見の隔たりを広げる一方、自分とは異なる立場の情報に触れる機会も増やしていました。[@flaxman-2016]"
+  ],
+  "misconceptions": [
+    "「アルゴリズムが社会の分断の主な原因だ」と確かめられているわけではありません。[@bruns-2019]"
+  ],
+  "limitations": [
+    "Facebookの分析は同社の研究者によるもので、対象も政治的な立場を登録した利用者に限られます。[@bakshy-2015]",
+    "サービスの仕組みは頻繁に変わるため、過去の結果が現在にも当てはまるとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "個人化による選別は機械の側で、確証バイアスによる選別は人の側で起こる。両方が重なると、見たい情報に偏りやすくなる。"
+    }
+  ],
+  "sources": ["bruns-2019", "pariser-2011", "bakshy-2015", "flaxman-2016"],
+  "lastReviewedAt": "2026-12-22"
+}

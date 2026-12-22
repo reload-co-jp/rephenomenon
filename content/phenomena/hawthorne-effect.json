@@ -1,0 +1,79 @@
+{
+  "id": "hawthorne-effect",
+  "slug": "hawthorne-effect",
+  "name": "ホーソン効果",
+  "reading": "ほーそんこうか",
+  "englishName": "Hawthorne effect",
+  "aliases": [
+    {
+      "name": "ホーソーン効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "観察者効果",
+      "type": "synonym",
+      "language": "ja",
+      "ambiguous": true,
+      "note": "観察されることで行動が変わるという意味での呼び方。"
+    },
+    {
+      "name": "Observer effect",
+      "type": "english-name",
+      "language": "en",
+      "ambiguous": true
+    }
+  ],
+  "summary": "研究や調査の対象として観察されていると意識することで、人の行動が変わるとされる現象。",
+  "experience": "見学者が来た日だけ、職場がいつもより整然としている。",
+  "categories": ["psychology", "behavior", "sociology"],
+  "tags": ["work", "expectation", "replication-debate"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "名称の由来となった研究の解釈は疑われており、効果の条件や大きさも明確ではない。[@mccambridge-2014][@levitt-list-2011]"
+  },
+  "profile": {
+    "subject": "観察や調査を受けている人の行動",
+    "mechanism": "見られている意識、注目への反応、期待への同調など複数が考えられる"
+  },
+  "description": [
+    "調査や実験では、対象者が普段と違う行動をとることがあります。ホーソン効果はその代表的な名前ですが、注目されたうれしさ、評価への警戒、研究者の期待に応えたい気持ちなど、異なる要因をまとめて指しているという批判があります。"
+  ],
+  "examples": [
+    "歩数を記録し始めた週だけ、よく歩く。",
+    "授業参観の日、子どもも先生も普段より張り切る。"
+  ],
+  "mechanism": [
+    "一つの仕組みは確立していません。研究への参加が行動に影響することは認められても、その過程を説明するには新しい概念が必要だとするレビューがあります。[@mccambridge-2014]"
+  ],
+  "history": [
+    "1920年代から米国のホーソン工場で行われた研究に由来します。照明を明るくしても暗くしても作業の能率が上がった、という話で有名になりました。"
+  ],
+  "research": [
+    "失われたと思われていた照明実験の記録を分析した2011年の研究は、広く語られてきた劇的な結果は記録に見られないと報告しました。ただし、わずかな影響の可能性は残るとしています。[@levitt-list-2011]",
+    "19の研究を調べた2014年のレビューは、研究参加の影響はあるとしつつ、条件や仕組み、大きさはほとんど分かっていないとしました。[@mccambridge-2014]"
+  ],
+  "misconceptions": [
+    "「照明を暗くしても生産性が上がり続けた」という有名な逸話は、元の記録では裏づけられていません。[@levitt-list-2011]"
+  ],
+  "limitations": [
+    "他の要因と区別しにくく、「なぜか成果が上がった」ことの説明として安易に使われやすい用語です。"
+  ],
+  "relations": [
+    {
+      "targetId": "observer-effect-physics",
+      "type": "confused-with",
+      "note": "どちらも「観察者効果」と呼ばれることがあるが、ホーソン効果は人が見られていると意識することによる変化、物理学の観測者効果は測定の相互作用による変化である。",
+      "common": "観察や測定が、対象の状態に影響する",
+      "difference": "ホーソン効果は人の意識を介し、物理学の観測者効果は意識と関係なく物理的な作用で生じる"
+    },
+    {
+      "targetId": "placebo-effect",
+      "type": "related",
+      "note": "どちらも試験の結果に影響し、比較対照を設ける理由になる。ホーソン効果は観察されること、プラセボ効果は治療を受けているという状況に注目する。"
+    }
+  ],
+  "sources": ["mccambridge-2014", "levitt-list-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

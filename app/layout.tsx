@@ -1,24 +1,29 @@
-import { Footer, Header, Main, Title } from "@/components/elements/layout"
-import "./reset.css"
+import type { Metadata } from "next"
+import type { ReactNode } from "react"
+import { Footer } from "@/components/Footer"
+import { Header } from "@/components/Header"
+import { Container } from "@/components/Layout"
+import { site } from "@/lib/site"
+import { GlobalStyle } from "@/lib/styled"
+import { globalCss } from "@/lib/theme"
 
-export const metadata = {
-  title: "Page title",
-  description: "Page description",
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: { default: site.name, template: `%s｜${site.name}` },
+  description: site.description,
 }
 
-const RootLayout = ({ children }: { children: React.ReactNode }) => {
-  return (
-    <html lang="ja">
-      <body>
-        <Header>
-          <Title>Page title</Title>
-        </Header>
-        <Main>{children}</Main>
-        <Footer>
-          <p>&copy; My organization</p>
-        </Footer>
-      </body>
-    </html>
-  )
-}
+const RootLayout = ({ children }: { children: ReactNode }) => (
+  <html lang="ja">
+    <body>
+      <GlobalStyle css={globalCss} />
+      <Header />
+      <main id="main">
+        <Container style={{ paddingTop: "2rem" }}>{children}</Container>
+      </main>
+      <Footer />
+    </body>
+  </html>
+)
+
 export default RootLayout

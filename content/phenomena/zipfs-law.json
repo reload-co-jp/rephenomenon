@@ -1,0 +1,55 @@
+{
+  "id": "zipfs-law",
+  "slug": "zipfs-law",
+  "name": "ジップの法則",
+  "reading": "じっぷのほうそく",
+  "englishName": "Zipf's law",
+  "aliases": [
+    {
+      "name": "ジフの法則",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "文章中の単語などを頻度の高い順に並べると、頻度が順位にほぼ反比例するという経験的な法則。",
+  "experience": "少しの単語を覚えただけで、文章のかなりの部分が読めた。",
+  "categories": [
+    "linguistics",
+    "mathematics-statistics",
+    "information-science"
+  ],
+  "tags": ["language", "statistics", "data"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "近似として広く成り立つが、なぜ成り立つかには定説がない。[@piantadosi-2014]"
+  },
+  "profile": {
+    "subject": "単語の出現頻度など、順位をつけられる量",
+    "mechanism": "複数の説が提案され、決着していない"
+  },
+  "description": [
+    "最もよく使われる単語の頻度を1とすると、2位は約1/2、3位は約1/3になります。ごく少数の語が文章の大部分を占め、残りの膨大な語はまれにしか現れません。都市の人口などでも、似た関係が報告されています。[@newman-2005]"
+  ],
+  "examples": [
+    "文章を集計すると、「の」「に」などの少数の語が上位を占める。",
+    "検索される言葉は、少数の人気語と、無数の珍しい語に分かれる。"
+  ],
+  "mechanism": [
+    "話し手と聞き手の労力の釣り合い、よく使われるものがさらに使われる過程など、多くの説があります。どの説も、関連する事実を十分に説明できていないと指摘されています。[@piantadosi-2014]"
+  ],
+  "history": [
+    "言語学者ジョージ・キングズリー・ジップが広く紹介し、1949年の著書で「最小努力の原理」と結びつけて論じました。[@zipf-1949]"
+  ],
+  "conditions": [
+    "単語の頻度では、十分に大きな文章の集まりで近似的に成り立つ。"
+  ],
+  "misconceptions": [
+    "厳密な等式ではありません。詳しく調べると、単純な反比例からの系統的なずれがあります。[@piantadosi-2014]"
+  ],
+  "limitations": [
+    "「べき乗則」に見えるデータでも、別の分布の方がよく合う場合があり、確かめるには慎重な統計処理が必要です。"
+  ],
+  "sources": ["piantadosi-2014", "newman-2005", "zipf-1949"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "pareidolia",
+  "slug": "pareidolia",
+  "name": "パレイドリア",
+  "reading": "ぱれいどりあ",
+  "englishName": "Pareidolia",
+  "aliases": [
+    {
+      "name": "パレイドリア現象",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "シミュラクラ現象",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "三つの点が顔に見えることを指す日本の通称。パレイドリアのうち、顔に見える場合に当たる。"
+    }
+  ],
+  "summary": "雲や壁の染みなど、意味のない模様の中に、顔や動物といった見慣れた形を見いだす現象。",
+  "experience": "コンセントの差し込み口が、驚いた顔に見えた。",
+  "categories": ["psychology", "cognition", "neuroscience"],
+  "tags": ["perception", "vision", "illusion"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "あいまいな模様や物の形",
+    "mechanism": "顔などを素早く検出する仕組みが、似た配置にも反応する"
+  },
+  "description": [
+    "車の正面が顔に見える、雲が動物に見える。実際には顔ではないと分かっていても、見え方は消えません。知覚が受け身の記録ではなく、意味のある形を積極的に探す働きであることをよく示しています。"
+  ],
+  "examples": [
+    "木目や天井の染みが人の顔に見える。",
+    "月の模様を、餅つきをするうさぎに見立てる。"
+  ],
+  "mechanism": [
+    "人にとって顔を素早く見つけることは重要です。顔らしい配置に反応する仕組みが、顔でないものにも働くと考えられています。脳の活動を調べた研究では、錯覚の顔は初めに本物の顔に近い形で処理され、その後すぐに物として処理されました。[@wardle-2020]"
+  ],
+  "research": [
+    "ただのノイズ画像の中に顔が見えると答えたとき、顔の処理に関わる脳の領域が活動しました。[@liu-2014]",
+    "アカゲザルも、顔のように見える物の写真を、そう見えない物より長く見つめました。[@taubert-2017]"
+  ],
+  "misconceptions": [
+    "病気の兆候とは限りません。多くの人に日常的に起こる、正常な知覚の働きです。"
+  ],
+  "limitations": ["見え方には、文化や事前の期待、見る人の知識も影響します。"],
+  "relations": [
+    {
+      "targetId": "false-memory",
+      "type": "related",
+      "note": "どちらも足りない情報を既存の知識で補う働きが関わるとされるが、パレイドリアは今見ているもの、虚偽記憶は過去の思い出しに現れる。"
+    },
+    {
+      "targetId": "barnum-effect",
+      "type": "similar",
+      "note": "どちらもあいまいなものに意味を見いだす点が共通し、パレイドリアは模様に形を、バーナム効果は文章に自分の姿を見いだす。",
+      "common": "はっきりしない情報に、意味のあるまとまりを読み取る",
+      "difference": "パレイドリアは知覚に現れ、バーナム効果は自分についての記述の評価に現れる"
+    }
+  ],
+  "sources": ["wardle-2020", "liu-2014", "taubert-2017"],
+  "lastReviewedAt": "2026-12-22"
+}

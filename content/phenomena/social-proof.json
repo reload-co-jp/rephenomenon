@@ -1,0 +1,59 @@
+{
+  "id": "social-proof",
+  "slug": "social-proof",
+  "name": "社会的証明",
+  "reading": "しゃかいてきしょうめい",
+  "englishName": "Social proof",
+  "aliases": [
+    {
+      "name": "社会的証明の原理",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "どう行動すべきか迷うとき、他の人が実際にしていることを、正しい行動の手がかりとして使う傾向。",
+  "experience": "知らない町で、行列のある店をつい選んでしまう。",
+  "categories": ["psychology", "sociology", "economics"],
+  "tags": ["social-influence", "decision-making", "everyday"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分の行動に確信が持てない場面",
+    "mechanism": "他人の行動を、正しさを示す情報として読み取る"
+  },
+  "description": [
+    "「売れています」「利用者の8割が選択」といった表示は、他の人の選択を判断材料として示すものです。社会心理学者ロバート・チャルディーニが、著書で説得の原理の一つとして紹介し、広く知られるようになりました。[@cialdini-influence]"
+  ],
+  "examples": [
+    "レビューの件数が多い商品を、中身をよく読まずに選ぶ。",
+    "通りで何人かが空を見上げていると、自分も見上げる。"
+  ],
+  "mechanism": [
+    "他の人は自分の知らない情報を持っているかもしれない、と考えれば、行動をまねるのは手間の少ない合理的な方法です。ただし、全員が互いをまねているだけなら、情報は増えていません。"
+  ],
+  "history": [
+    "1969年の実験では、路上で立ち止まって建物を見上げる人の数を増やすほど、通行人も見上げるようになりました。[@milgram-1969]"
+  ],
+  "research": [
+    "ホテルでタオルの再利用を呼びかける実験では、「多くの宿泊客が再利用しています」という文の方が、環境保護だけを訴える文より効果がありました。[@goldstein-2008]",
+    "架空の音楽市場の実験では、他人のダウンロード数が見えると、人気の偏りが大きくなり、どの曲が売れるかの予測も難しくなりました。[@salganik-2006]"
+  ],
+  "conditions": [
+    "状況が不確かなときや、行動している人が自分と似ていると感じるときに働きやすいとされる。[@cialdini-influence]"
+  ],
+  "misconceptions": [
+    "「証明」という名前ですが、多くの人がしていることは、それが正しいことの証明にはなりません。"
+  ],
+  "limitations": [
+    "人気のある選択肢が実際に優れている場合もあり、行動を合わせたことだけから判断の誤りとはいえません。"
+  ],
+  "sources": [
+    "cialdini-influence",
+    "milgram-1969",
+    "goldstein-2008",
+    "salganik-2006"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

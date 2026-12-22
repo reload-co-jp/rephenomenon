@@ -1,0 +1,76 @@
+{
+  "id": "pygmalion-effect",
+  "slug": "pygmalion-effect",
+  "name": "ピグマリオン効果",
+  "reading": "ぴぐまりおんこうか",
+  "englishName": "Pygmalion effect",
+  "aliases": [
+    {
+      "name": "教師期待効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ローゼンタール効果",
+      "type": "synonym",
+      "language": "ja",
+      "note": "研究者ロバート・ローゼンタールにちなむ。実験者の期待が結果に影響する「実験者効果」を指して使われることもある。"
+    },
+    {
+      "name": "Rosenthal effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "教師や上司など他者から高い期待を寄せられることで、学習や仕事の成果が向上するとされる現象。",
+  "experience": "「君ならできる」と任されて、いつもより頑張れた。",
+  "categories": ["psychology", "sociology", "behavior"],
+  "tags": ["expectation", "learning", "work", "replication-debate"],
+  "classification": ["empirical-effect", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "期待の影響は確認されているが、元の研究の規模や知能への影響には議論がある。[@jussim-harber-2005]"
+  },
+  "profile": {
+    "subject": "期待される側の成果や行動",
+    "mechanism": "期待する側の接し方が変わり、相手の行動に影響する"
+  },
+  "description": [
+    "名前は、自分の彫った像に恋をし、その像が人間になったというギリシャ神話の王ピグマリオンにちなみます。期待が魔法のように伝わるのではなく、期待する人の声かけや機会の与え方が変わることが経路だと考えられています。"
+  ],
+  "examples": [
+    "将来有望だと紹介された新人に、上司が丁寧に指導し、結果として成長が早まる。",
+    "教師が「伸びる」と思う生徒に、答えるまで長く待ってあげる。"
+  ],
+  "mechanism": [
+    "期待が高い相手には、温かい接し方、多くの教材、発言の機会、具体的な助言が与えられやすく、それが成果に影響すると説明されます。"
+  ],
+  "history": [
+    "1968年、ローゼンタールとジェイコブソンが小学校での実験を発表しました。無作為に選んだ児童を「今後伸びる」と教師に伝えたところ、とくに低学年で知能検査の得点の伸びが大きかったと報告しました。[@rosenthal-jacobson-1968]"
+  ],
+  "research": [
+    "18の実験の統合分析では、教師が児童をまだよく知らない時期に期待を伝えられた場合に、効果が大きくなりました。[@raudenbush-1984]",
+    "35年間の研究をまとめたレビューは、影響は通常小さく、教師の期待が成績と一致する主な理由は、期待がもともと正確であることだと結論づけています。[@jussim-harber-2005]"
+  ],
+  "misconceptions": [
+    "「褒めれば必ず伸びる」という法則ではありません。また、期待だけで能力の差がなくなることを示した研究でもありません。"
+  ],
+  "limitations": [
+    "元の実験には、測定方法や結果のばらつきについて批判があります。知能に影響するかどうかは明確になっていません。[@jussim-harber-2005]"
+  ],
+  "relations": [
+    {
+      "targetId": "hawthorne-effect",
+      "type": "similar",
+      "note": "どちらも周囲との関わりが成果に影響するとされるが、ピグマリオン効果は期待、ホーソン効果は観察や注目を受けることに注目する。",
+      "common": "他者の関わりによって、行動や成果が変わるとされる",
+      "difference": "ピグマリオン効果は期待する側の接し方、ホーソン効果は観察されているという本人の意識が焦点になる"
+    }
+  ],
+  "sources": [
+    "jussim-harber-2005",
+    "rosenthal-jacobson-1968",
+    "raudenbush-1984"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

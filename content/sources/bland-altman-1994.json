@@ -1,0 +1,9 @@
+{
+  "id": "bland-altman-1994",
+  "type": "paper",
+  "title": "Statistics Notes: Regression towards the mean",
+  "authors": ["J M Bland", "D G Altman"],
+  "publication": "BMJ",
+  "publishedAt": "1994",
+  "doi": "10.1136/bmj.308.6942.1499"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "planning-fallacy",
+  "slug": "planning-fallacy",
+  "name": "計画錯誤",
+  "reading": "けいかくさくご",
+  "englishName": "Planning fallacy",
+  "aliases": [
+    {
+      "name": "計画の誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "プランニング・ファラシー",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "過去に同じような作業が長引いた経験があっても、自分の作業にかかる時間を短く見積もってしまう傾向。",
+  "experience": "「30分で終わる」と言った作業が、毎回2時間かかる。",
+  "categories": ["psychology", "economics", "cognition"],
+  "tags": ["judgment", "work", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "自分の作業や計画の所要時間",
+    "mechanism": "理想的な手順に注目し、過去の実績を参照しない"
+  },
+  "description": [
+    "計画錯誤は、単に予測が外れることではありません。似た作業が予定より遅れたことを知りながら、「今回は違う」と考える点に特徴があります。"
+  ],
+  "examples": [
+    "夏休みの宿題の計画を立て、毎年最後の3日に追い込む。",
+    "引っ越しの荷造りを1日で終えるつもりが、前夜になっても終わらない。"
+  ],
+  "mechanism": [
+    "人は、目の前の計画がうまく進む筋書きに注目し、過去の経験を見落としやすいとされます。過去の遅れは特別な事情のせいだと考えられ、次の予測に生かされません。[@buehler-1994]"
+  ],
+  "history": [
+    "ダニエル・カーネマンとエイモス・トベルスキーが提唱しました。のちに、個別の事情から考える「内側からの視点」と、類似例の統計から考える「外側からの視点」の違いとして整理されました。[@kahneman-lovallo-1993]"
+  ],
+  "research": [
+    "学生に課題の完了時期を予測させた研究では、予測は実際より楽観的でした。一方、過去の経験を今回の予測に結びつけるよう指示すると、楽観的な偏りは見られなくなりました。他人の作業については、逆に長く見積もる傾向がありました。[@buehler-1994]"
+  ],
+  "conditions": ["自分が行う作業を予測するときに現れやすい。"],
+  "misconceptions": [
+    "「時間管理が下手な人」だけの問題ではありません。大規模な公共事業の計画でも、類似事業の実績にもとづいて予測を補正する方法が使われています。[@flyvbjerg-2008]"
+  ],
+  "limitations": [
+    "事業計画の超過には、承認を得るために費用を意図的に低く示すといった要因もあり、すべてを錯誤では説明できません。[@flyvbjerg-2008]"
+  ],
+  "sources": ["buehler-1994", "kahneman-lovallo-1993", "flyvbjerg-2008"],
+  "lastReviewedAt": "2026-12-22"
+}

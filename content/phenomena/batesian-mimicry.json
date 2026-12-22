@@ -1,0 +1,55 @@
+{
+  "id": "batesian-mimicry",
+  "slug": "batesian-mimicry",
+  "name": "ベイツ型擬態",
+  "reading": "べいつがたぎたい",
+  "englishName": "Batesian mimicry",
+  "aliases": [
+    {
+      "name": "ベーツ型擬態",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ベイツ擬態",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "毒や針を持たない生物が、それらを持つ危険な生物に似た姿になることで、捕食を免れる現象。",
+  "experience": "ハチだと思って逃げたら、針のないアブの仲間だった。",
+  "categories": ["biology", "nature"],
+  "tags": ["evolution", "nature-observation"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "無害な生物と、それが似る有害な生物",
+    "mechanism": "捕食者が有害な生物を避ける学習や性質を、似た姿が利用する"
+  },
+  "description": [
+    "黄色と黒のしま模様は、「刺すぞ」という警告として働きます。その模様を、針を持たない昆虫がまとっていることがあります。捕食者がハチを避けることを覚えているほど、よく似た無害な昆虫も襲われにくくなります。"
+  ],
+  "examples": [
+    "ハナアブの仲間は、針がないのにハチに似た模様を持つ。",
+    "毒ヘビに似た色の輪を持つ、毒のないヘビがいる。"
+  ],
+  "mechanism": [
+    "捕食者は、有害な獲物の見た目を避けます。似た個体ほど食べられにくく、子孫を残しやすいため、世代を重ねるうちに似た姿が広まると説明されます。生物が意図してまねているわけではありません。[@ruxton-2004]"
+  ],
+  "history": [
+    "ヘンリー・ウォルター・ベイツが、アマゾンのチョウの観察にもとづき、1862年に発表しました。[@bates-1862]"
+  ],
+  "research": [
+    "毒のあるサンゴヘビに似た無毒のヘビの模型を野外に置いた実験では、サンゴヘビがいる地域でだけ、似た模様の模型が襲われにくいという結果が得られました。[@pfennig-2001]"
+  ],
+  "conditions": [
+    "捕食者が、手本となる有害な生物を避けること。手本がまれな地域では効果が弱まりやすい。[@pfennig-2001]"
+  ],
+  "misconceptions": [
+    "葉や枝に似て目立たなくなることとは異なります。ベイツ型擬態は、危険な生物と間違えさせることで身を守ります。"
+  ],
+  "sources": ["ruxton-2004", "bates-1862", "pfennig-2001"],
+  "lastReviewedAt": "2026-12-22"
+}

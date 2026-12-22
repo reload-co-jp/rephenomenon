@@ -1,0 +1,74 @@
+{
+  "id": "endowment-effect",
+  "slug": "endowment-effect",
+  "name": "保有効果",
+  "reading": "ほゆうこうか",
+  "englishName": "Endowment effect",
+  "aliases": [
+    {
+      "name": "授かり効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "賦与効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分が所有しているものを、所有していないときよりも高く評価し、手放しにくくなる現象。",
+  "experience": "フリマに出そうとしたら、思い出が邪魔して値段が高くなった。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making", "judgment"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "売値と買値の差は繰り返し報告されているが、その原因には議論がある。[@plott-zeiler-2005]"
+  },
+  "profile": {
+    "subject": "自分の所有物の価値",
+    "mechanism": "手放すことを損失と感じる、所有物を自分と結びつける"
+  },
+  "description": [
+    "同じ品物でも、「手放すなら最低いくら欲しいか」という金額は、「手に入れるならいくら払うか」という金額を上回る傾向があります。標準的な経済学では、この二つは大きく違わないはずだと考えられてきました。"
+  ],
+  "examples": [
+    "無料でもらったグッズでも、譲ってほしいと言われると惜しくなる。",
+    "無料お試し期間が終わるころ、解約するのがもったいなく感じる。"
+  ],
+  "mechanism": [
+    "手放すことを損失と捉え、[[loss-aversion]]が働くという説明が代表的です。[@kahneman-1991] 所有物と自分自身との結びつきや、市場価格との比較など、複数の要因を統合する説明も提案されています。[@morewedge-giblin-2015]"
+  ],
+  "history": [
+    "1980年にリチャード・セイラーが「endowment effect」と名づけました。[@thaler-1980] 1990年の実験では、学生の半数にマグカップを配って市場を開いたところ、取引は理論上の予測より大幅に少なくなりました。[@kahneman-1990]"
+  ],
+  "research": [
+    "手続きの誤解を防ぐ説明や練習を十分に行うと、売値と買値の差が見られなくなったとする実験があり、差のすべてを所有の効果とみなせるかが論点になっています。[@plott-zeiler-2005]"
+  ],
+  "conditions": [
+    "転売や交換のために持っている物では起こりにくい。引換券のような、価値の決まった品では取引が予測どおりに行われた。[@kahneman-1990]"
+  ],
+  "misconceptions": [
+    "長く持って愛着がわくことだけを指すのではありません。受け取ってすぐの品物でも報告されています。[@kahneman-1990]"
+  ],
+  "limitations": [
+    "実験の説明方法や取引の経験によって結果が変わるため、すべての売買に一律に当てはめることはできません。"
+  ],
+  "relations": [
+    {
+      "targetId": "sunk-cost-effect",
+      "type": "confused-with",
+      "note": "どちらも「もったいない」と感じて手放せない状況で語られるが、保有効果は今持っている物の評価、サンクコスト効果は過去に費やしたものへのこだわりを指す。",
+      "common": "合理的な損得だけでは説明しにくい「手放せなさ」が現れる",
+      "difference": "保有効果は所有していることが価値の評価を高め、サンクコスト効果は過去の投資が継続の判断に影響する"
+    }
+  ],
+  "sources": [
+    "plott-zeiler-2005",
+    "kahneman-1991",
+    "morewedge-giblin-2015",
+    "thaler-1980",
+    "kahneman-1990"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

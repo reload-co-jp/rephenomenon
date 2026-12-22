@@ -1,0 +1,67 @@
+{
+  "id": "stroop-effect",
+  "slug": "stroop-effect",
+  "name": "ストループ効果",
+  "reading": "すとるーぷこうか",
+  "englishName": "Stroop effect",
+  "aliases": [
+    {
+      "name": "ストループ干渉",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Stroop interference",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "文字の意味と文字の色が食い違うとき、色を答えるのが遅くなる現象。",
+  "experience": "青いインクで書かれた「赤」の色を聞かれ、つい詰まる。",
+  "categories": ["cognition", "psychology", "neuroscience"],
+  "tags": ["attention", "language", "vision"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "文字の色と意味が食い違う課題",
+    "mechanism": "読もうとしなくても単語の意味が処理され、色名の回答と競合する"
+  },
+  "description": [
+    "青いインクで「赤」と書かれた文字を見て、色の方（青）を答えようとすると、色だけの図形を見て答えるより時間がかかります。反対に、色を無視して文字を読むのは比較的簡単です。二つの情報を同時に受け取ったときの競合を示す、認知心理学の代表的な課題です。"
+  ],
+  "examples": [
+    "青い字で「止まれ」と書かれた看板に、一瞬戸惑う。",
+    "「押」と書かれたドアの取っ手を見て、引いてしまう。文字と形が食い違う、似た種類の競合。"
+  ],
+  "mechanism": [
+    "大人にとって文字を読むことは高度に習慣化しています。以前は「読む方が速いから」「読むことが自動的だから」と説明されましたが、どちらか一つでは不十分で、複数の情報が並行して処理されるという説明が有望とされています。[@macleod-1991]"
+  ],
+  "history": [
+    "1935年、ジョン・リドリー・ストループが、色名の文字を使った一連の実験を発表しました。[@stroop-1935]"
+  ],
+  "research": [
+    "1991年のレビューは、約400の研究を整理し、理論が説明すべき18の確実な知見をまとめました。[@macleod-1991]"
+  ],
+  "conditions": [
+    "その言語を十分に読めること。読めない文字では、意味による競合は起こりにくい。"
+  ],
+  "misconceptions": [
+    "性格や知能の診断ではありません。注意や制御の働きを調べる課題として使われます。"
+  ],
+  "limitations": [
+    "課題の成績には、色覚、読みの習熟度、年齢、回答方法なども影響します。"
+  ],
+  "relations": [
+    {
+      "targetId": "mcgurk-effect",
+      "type": "similar",
+      "note": "どちらも二つの情報が食い違うときに現れるが、ストループ効果では反応が遅れ、マガーク効果では知覚の内容が変わる。",
+      "common": "食い違う二つの情報を同時に処理したときに現れる",
+      "difference": "ストループ効果は答えるまでの遅れ、マガーク効果は聞こえ方そのものの変化"
+    }
+  ],
+  "sources": ["macleod-1991", "stroop-1935"],
+  "lastReviewedAt": "2026-12-22"
+}

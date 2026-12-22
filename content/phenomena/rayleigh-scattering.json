@@ -1,0 +1,52 @@
+{
+  "id": "rayleigh-scattering",
+  "slug": "rayleigh-scattering",
+  "name": "レイリー散乱",
+  "reading": "れいりーさんらん",
+  "englishName": "Rayleigh scattering",
+  "summary": "光の波長よりずっと小さな粒子によって光が散らされる現象。波長の短い光ほど強く散乱され、空が青く見える主な理由となる。",
+  "experience": "昼の空は青いのに、夕方になると赤く染まる。",
+  "categories": ["physics", "nature"],
+  "tags": ["light-and-sound", "nature-observation", "vision"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "微小な粒子に当たった光",
+    "mechanism": "散乱の強さが、波長の4乗に反比例する"
+  },
+  "description": [
+    "太陽の光にはさまざまな色が含まれています。空気の分子に当たると、波長の短い青い側の光ほど強く四方へ散らされ、空のあらゆる方向から目に届きます。夕方は光が大気の中を長く通るため、青い光が途中で散って減り、赤みのある光が多く残ります。"
+  ],
+  "examples": [
+    "遠くの山並みほど、青くかすんで見える。",
+    "晴れた日の日陰は、青い空からの光を受けて少し青みを帯びる。"
+  ],
+  "mechanism": [
+    "散乱の強さは波長の4乗に反比例します。[@young-1981] 波長450ナノメートルの青い光は、650ナノメートルの赤い光より約4.4倍強く散乱される計算です。"
+  ],
+  "history": [
+    "1871年、のちのレイリー卿であるジョン・ウィリアム・ストラットが、空の光の色と偏光を論じました。[@strutt-1871]"
+  ],
+  "research": [
+    "最も短い波長の紫ではなく青に見えるのは、太陽光や大気の性質に加え、人の目の感度が関わるためです。空の光は、青と白を混ぜた光と同じ色に見えることが説明されています。[@smith-2005]"
+  ],
+  "conditions": ["粒子の大きさが、光の波長よりずっと小さいこと。"],
+  "misconceptions": [
+    "「空が海の青を映している」わけではありません。",
+    "雲が白いのはレイリー散乱ではありません。雲の水滴は光の波長より大きく、どの色もほぼ同じように散乱するためです。"
+  ],
+  "limitations": [
+    "空の色には、ちりや水蒸気、光が何度も散乱されること、夕暮れ時のオゾンによる吸収なども関わります。[@bohren-fraser-1985]"
+  ],
+  "relations": [
+    {
+      "targetId": "doppler-effect",
+      "type": "related",
+      "note": "どちらも光の色に関わるが、レイリー散乱は波長ごとの散らばりやすさ、ドップラー効果は動きによる波長の変化によって生じる。"
+    }
+  ],
+  "sources": ["young-1981", "strutt-1871", "smith-2005", "bohren-fraser-1985"],
+  "lastReviewedAt": "2026-12-22"
+}

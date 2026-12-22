@@ -1,0 +1,103 @@
+import { fireEvent, render, screen, within } from "@testing-library/react"
+import { afterEach, describe, expect, it } from "vitest"
+import { PhenomenonComparison } from "@/components/PhenomenonComparison"
+import { PhenomenonExplorer } from "@/components/PhenomenonExplorer"
+import { RichText } from "@/components/RichText"
+import {
+  getOnwardPaths,
+  getPhenomenonById,
+  getRelations,
+  getSearchEntries,
+} from "@/lib/content"
+
+afterEach(() => window.history.replaceState(null, "", "/"))
+
+describe("RichText", () => {
+  it("現象リンクと出典番号を展開する", () => {
+    render(
+      <p>
+        <RichText text="[[anchoring|基準]]の影響[@b]" sourceIds={["a", "b"]} />
+      </p>
+    )
+    expect(screen.getByRole("link", { name: "基準" })).toHaveAttribute(
+      "href",
+      expect.stringMatching(/^\/phenomena\/anchoring\/?$/)
+    )
+    expect(screen.getByRole("link", { name: "出典2" })).toHaveAttribute(
+      "href",
+      "#source-b"
+    )
+  })
+})
+
+describe("PhenomenonComparison", () => {
+  it("登録した側と逆側の両方で比較表を表示する", () => {
+    for (const [id, other] of [
+      ["echo-chamber", "フィルターバブル"],
+      ["filter-bubble", "エコーチェンバー"],
+    ]) {
+      const { unmount } = render(
+        <PhenomenonComparison
+          phenomenon={getPhenomenonById(id)}
+          relations={getRelations(id)}
+        />
+      )
+      expect(
+        screen.getByRole("columnheader", { name: new RegExp(other) })
+      ).toBeInTheDocument()
+      expect(screen.getByRole("row", { name: /^相違点/ })).toBeInTheDocument()
+      unmount()
+    }
+  })
+})
+
+describe("getOnwardPaths", () => {
+  it("直接の関係と自分自身を含めない", () => {
+    const direct = getRelations("confirmation-bias").map(
+      ({ targetId }) => targetId
+    )
+    const onward = getOnwardPaths("confirmation-bias").map(
+      ({ target }) => target.id
+    )
+    expect(onward.length).toBeGreaterThan(0)
+    expect(onward).not.toContain("confirmation-bias")
+    expect(onward.filter((id) => direct.includes(id))).toEqual([])
+  })
+})
+
+describe("PhenomenonExplorer", () => {
+  it("検索語で絞り込み、一致した名称の種類を示してURLに残す", () => {
+    render(<PhenomenonExplorer entries={getSearchEntries()} />)
+    expect(screen.getByRole("status")).toHaveTextContent("50件の現象")
+    fireEvent.change(screen.getByLabelText("検索語"), {
+      target: { value: "フォアラー効果" },
+    })
+    const card = screen.getByRole("article")
+    expect(within(card).getByRole("link")).toHaveTextContent("バーナム効果")
+    expect(card).toHaveTextContent("別名に一致：フォアラー効果")
+    expect(new URLSearchParams(window.location.search).get("q")).toBe(
+      "フォアラー効果"
+    )
+  })
+
+  it("関係性の種類で絞り込める", () => {
+    render(<PhenomenonExplorer entries={getSearchEntries()} />)
+    fireEvent.change(screen.getByLabelText("他の現象との関係"), {
+      target: { value: "broader" },
+    })
+    expect(
+      screen.getAllByRole("article").map((card) => card.textContent)
+    ).toEqual([
+      expect.stringContaining("ピグマリオン効果"),
+      expect.stringContaining("マンデラ効果"),
+    ])
+  })
+
+  it("曖昧な名称では複数の候補を知らせる", () => {
+    window.history.replaceState(null, "", "/phenomena/?q=観察者効果")
+    render(<PhenomenonExplorer entries={getSearchEntries()} />)
+    expect(
+      screen.getByText(/複数の異なる現象を指す名称です/)
+    ).toBeInTheDocument()
+  })
+})

@@ -1,0 +1,73 @@
+{
+  "id": "placebo-effect",
+  "slug": "placebo-effect",
+  "name": "プラセボ効果",
+  "reading": "ぷらせぼこうか",
+  "englishName": "Placebo effect",
+  "aliases": [
+    {
+      "name": "プラシーボ効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "偽薬効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "有効成分を含まない薬や処置を受けたことに伴って、症状などに改善が見られる現象。",
+  "experience": "薬を飲んだ直後なのに、もう頭痛が楽になった気がする。",
+  "categories": ["neuroscience", "psychology", "biology"],
+  "tags": ["medicine", "expectation"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "痛みなど本人が感じる症状への影響は示されているが、治療全般での重要な効果は確認されていない。[@hrobjartsson-gotzsche-2010]"
+  },
+  "profile": {
+    "subject": "治療を受けた人の症状や反応",
+    "mechanism": "期待、条件づけ、医療者との関わりなど"
+  },
+  "description": [
+    "有効成分がなくても、治療を受けるという状況そのものが、痛みや吐き気などの感じ方に影響することがあります。",
+    "ただし、偽薬を飲んだ後の改善がすべてプラセボ効果とは限りません。自然な回復や[[regression-toward-the-mean|平均への回帰]]によって、何もしなくても良くなることがあるためです。"
+  ],
+  "examples": [
+    "痛み止めをもらって安心し、薬が効く前から楽に感じる。",
+    "子どもの「痛いの痛いの飛んでいけ」で、痛みが和らいだように見える。安心感も関わる身近な例。"
+  ],
+  "mechanism": [
+    "治ることへの期待、過去の治療経験による条件づけ、医療者との関係などが関わり、痛みなどでは脳内の変化も報告されています。単一の効果ではなく、複数の仕組みがあると考えられています。[@finniss-2010]"
+  ],
+  "history": [
+    "1955年、ヘンリー・ビーチャーの論文「The Powerful Placebo」によって、臨床試験で偽薬と比べる必要性が広く認識されました。[@beecher-1955]"
+  ],
+  "research": [
+    "偽薬を使う群と何もしない群を比べた試験のレビューでは、全般的に重要な臨床効果は見られませんでした。痛みや吐き気など、本人が報告する症状には影響する可能性があります。[@hrobjartsson-gotzsche-2010]",
+    "過敏性腸症候群の患者80人の試験では、偽薬だと正直に伝えても、何もしない群より症状が改善しました。[@kaptchuk-2010]"
+  ],
+  "misconceptions": [
+    "「気のせい」や「うその症状」という意味ではありません。",
+    "偽薬で症状が軽くなっても、病気の原因が治ったことにはなりません。"
+  ],
+  "limitations": [
+    "本人が評価する症状では、良くなったと答えたくなる気持ちなどの影響を取り除くことが難しい。[@hrobjartsson-gotzsche-2010]"
+  ],
+  "relations": [
+    {
+      "targetId": "regression-toward-the-mean",
+      "type": "confused-with",
+      "note": "症状がひどいときに治療を始めると、平均への回帰だけでも改善して見える。偽薬後の改善から、この分を除かなければプラセボ効果を測れない。",
+      "common": "治療の後に、症状が改善したように見える",
+      "difference": "プラセボ効果は治療を受ける状況による変化、平均への回帰は極端な値の後に普段の値へ近づく統計的な現象"
+    }
+  ],
+  "sources": [
+    "hrobjartsson-gotzsche-2010",
+    "finniss-2010",
+    "beecher-1955",
+    "kaptchuk-2010"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

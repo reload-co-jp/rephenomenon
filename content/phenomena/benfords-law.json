@@ -1,0 +1,65 @@
+{
+  "id": "benfords-law",
+  "slug": "benfords-law",
+  "name": "ベンフォードの法則",
+  "reading": "べんふぉーどのほうそく",
+  "englishName": "Benford's law",
+  "aliases": [
+    {
+      "name": "第一数字の法則",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "First-digit law",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "ニューカム＝ベンフォードの法則",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自然に集まった多くの数値では、最初の桁が1である割合が約30%と最も高く、9に近づくほど低くなるという法則。",
+  "experience": "川の長さや人口の表を眺めると、1で始まる数がやけに多い。",
+  "categories": ["mathematics-statistics", "information-science"],
+  "tags": ["statistics", "data"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established",
+    "note": "幅広いデータに当てはまるが、すべての数値の集まりに当てはまるわけではない。"
+  },
+  "profile": {
+    "subject": "幅広い桁にまたがる数値の集まり",
+    "mechanism": "対数の目盛りで均等に散らばる数値では、1で始まる範囲が最も広い"
+  },
+  "description": [
+    "最初の桁がdである確率は、log₁₀(1 + 1/d) で表されます。1は約30.1%、2は約17.6%、9は約4.6%です。1から9が均等に現れるという直感とは大きく異なります。"
+  ],
+  "examples": [
+    "国別の人口や川の流域面積など、桁の異なる数値を集めた表。",
+    "会計データの不自然さを調べる手がかりの一つとして使われる。"
+  ],
+  "mechanism": [
+    "たとえば毎年一定の割合で増える数は、100から200になるまで（2倍）の期間が、900から1000になるまで（約1.1倍）の期間より長く、1で始まる時間が長くなります。1995年には、さまざまな分布から無作為に集めた数値が、この法則に近づくことが数学的に示されました。[@hill-1995]"
+  ],
+  "history": [
+    "1881年、天文学者サイモン・ニューカムが、対数表の最初の方のページほど汚れていることから気づきました。[@newcomb-1881] 1938年、物理学者フランク・ベンフォードが、多くの種類のデータで確かめました。[@benford-1938]"
+  ],
+  "conditions": [
+    "数値が何桁にもわたって分布していること。身長のように範囲が狭い数や、電話番号のように割り当てられた番号には当てはまらない。"
+  ],
+  "misconceptions": [
+    "法則から外れていることだけで、不正の証拠にはなりません。データの性質による場合があり、詳しい調査のきっかけにとどまります。"
+  ],
+  "relations": [
+    {
+      "targetId": "zipfs-law",
+      "type": "related",
+      "note": "どちらも身近な数の偏りを表す法則だが、ベンフォードの法則は最初の桁の割合、ジップの法則は順位と頻度の関係を扱う。"
+    }
+  ],
+  "sources": ["hill-1995", "newcomb-1881", "benford-1938"],
+  "lastReviewedAt": "2026-12-22"
+}

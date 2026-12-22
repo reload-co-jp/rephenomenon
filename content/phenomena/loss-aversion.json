@@ -1,0 +1,70 @@
+{
+  "id": "loss-aversion",
+  "slug": "loss-aversion",
+  "name": "損失回避",
+  "reading": "そんしつかいひ",
+  "englishName": "Loss aversion",
+  "aliases": [
+    {
+      "name": "損失回避性",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "損失回避バイアス",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "同じ大きさなら、得をする喜びよりも損をする苦痛の方を強く感じ、損失を避けようとする傾向。",
+  "experience": "千円拾った喜びより、千円落とした悔しさが長引く。",
+  "categories": ["economics", "psychology"],
+  "tags": ["money", "decision-making", "judgment", "replication-debate"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "メタ分析で平均的な傾向は支持されているが、一般的な原理とみなすことには反論もある。[@brown-2024][@gal-rucker-2018]"
+  },
+  "profile": {
+    "subject": "基準点から見た得と損",
+    "mechanism": "損失が、同じ額の利得より重く評価される"
+  },
+  "description": [
+    "50%の確率で1万円もらえ、50%の確率で1万円払う賭け。期待値は0ですが、多くの人は気が進みません。人は最終的な財産の額だけでなく、基準点からの増減で価値を感じ、減る方をより重く受け止める、というのがプロスペクト理論の考え方です。[@kahneman-tversky-1979]"
+  ],
+  "examples": [
+    "「今なら500円得」より「今日を過ぎると500円損」と言われる方が気になる。",
+    "値下がりした株を、損を確定させたくなくて売れない。"
+  ],
+  "mechanism": [
+    "利得と損失で傾きの異なる価値関数として表されます。損失側の傾きが急であるため、同じ額でも心理的な影響が大きくなります。[@tversky-kahneman-1991]"
+  ],
+  "history": [
+    "1979年、ダニエル・カーネマンとエイモス・トベルスキーがプロスペクト理論の一部として示しました。[@kahneman-tversky-1979] 1991年には、リスクのない選択にも拡張されました。[@tversky-kahneman-1991]"
+  ],
+  "research": [
+    "150本の論文の607の推定値をまとめた2024年のメタ分析では、損失は利得の約1.96倍の重みで評価されていました。[@brown-2024]",
+    "プロスペクト理論の元の研究を各国で追試した2020年の研究でも、多くの結果が再現されました。[@ruggeri-2020]"
+  ],
+  "misconceptions": [
+    "「損失は必ず2倍つらい」という定数ではありません。約2倍というのは多くの研究の平均で、人や状況によって異なります。"
+  ],
+  "limitations": [
+    "利得と損失の影響に一般的な差はないとする批判的なレビューがあります。小さな金額での扱いや、測定方法が論点です。[@gal-rucker-2018]"
+  ],
+  "relations": [
+    {
+      "targetId": "endowment-effect",
+      "type": "cause-effect",
+      "note": "手放すことが損失と感じられるため、損失回避は保有効果を引き起こす主な要因の一つとして提案されてきた。ただし、保有効果には他の説明もある。"
+    }
+  ],
+  "sources": [
+    "brown-2024",
+    "gal-rucker-2018",
+    "kahneman-tversky-1979",
+    "tversky-kahneman-1991",
+    "ruggeri-2020"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

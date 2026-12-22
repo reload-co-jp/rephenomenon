@@ -1,0 +1,70 @@
+{
+  "id": "anchoring",
+  "slug": "anchoring",
+  "name": "アンカリング",
+  "reading": "あんかりんぐ",
+  "englishName": "Anchoring",
+  "aliases": [
+    {
+      "name": "アンカリング効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "係留効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Anchoring effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "最初に示された数値などが基準となり、その後の見積もりや判断が基準の方向へ引き寄せられる現象。",
+  "experience": "「通常3万円」の横に「1万5千円」。急に安く見えてくる。",
+  "categories": ["economics", "cognition", "psychology"],
+  "tags": ["judgment", "money", "decision-making"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "36の参加者集団による追試でも一貫して確認された。[@klein-2014]"
+  },
+  "profile": {
+    "subject": "数量や価格などの見積もり",
+    "mechanism": "基準からの調整不足や、基準に合う情報の思い出しやすさ"
+  },
+  "description": [
+    "船が錨（アンカー）を下ろすとその周辺にとどまるように、最初の数値が判断をつなぎとめます。基準となる数値が、判断したい内容と無関係であっても影響することがあります。"
+  ],
+  "examples": [
+    "中古品の交渉で、売り手が最初に言った金額の近くで話がまとまる。",
+    "「1日30分以上か以下か」と聞かれた後に答えると、30分に近い数字を挙げる。"
+  ],
+  "mechanism": [
+    "基準から出発して調整するものの、もっともらしい範囲に入ったところでやめてしまうという説明があります。[@epley-gilovich-2006] 基準に合う情報が思い浮かびやすくなるという説明もあり、一つの仕組みに限られないと考えられています。[@furnham-boo-2011]"
+  ],
+  "history": [
+    "1974年、エイモス・トベルスキーとダニエル・カーネマンの論文で広く知られました。数字の出る円盤を回して見せ、その数より大きいか小さいかを答えさせた後に割合を推定させると、出た数字に答えが引き寄せられました。[@tversky-kahneman-1974]"
+  ],
+  "research": [
+    "自分の社会保障番号の下2桁を価格と見立てて考えさせる実験では、その数字が、商品に払ってもよい金額に影響しました。[@ariely-2003]"
+  ],
+  "conditions": [
+    "正解に自信がなく、判断の手がかりが少ないときに影響を受けやすい。"
+  ],
+  "misconceptions": [
+    "NLP（神経言語プログラミング）で使われる「アンカリング」は、合図と感情を結びつける技法を指す別の用語です。"
+  ],
+  "limitations": [
+    "専門知識や動機づけによって効果が弱まるかどうかは、研究によって結果が異なります。[@furnham-boo-2011]"
+  ],
+  "sources": [
+    "klein-2014",
+    "epley-gilovich-2006",
+    "furnham-boo-2011",
+    "tversky-kahneman-1974",
+    "ariely-2003"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

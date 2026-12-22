@@ -1,0 +1,80 @@
+{
+  "id": "conformity",
+  "slug": "conformity",
+  "name": "同調",
+  "reading": "どうちょう",
+  "englishName": "Conformity",
+  "aliases": [
+    {
+      "name": "同調圧力",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "厳密には、同調を促す圧力の側を指す。英語では peer pressure などと呼ばれる。"
+    },
+    {
+      "name": "同調効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "同調行動",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "集団の多数派や規範に合わせて、自分の意見や行動を変えること。そのように促す力は同調圧力と呼ばれる。",
+  "experience": "反対だったのに、全員が賛成したので手を挙げた。",
+  "categories": ["psychology", "sociology", "behavior"],
+  "tags": ["social-influence", "work"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "集団の中での意見や行動",
+    "mechanism": "正しい情報を得たい気持ちと、受け入れられたい気持ち"
+  },
+  "description": [
+    "人が周囲に合わせる理由は一つではありません。「みんなが正しいのだろう」と考える場合（情報的影響）と、「浮きたくない」と考える場合（規範的影響）が区別されます。[@deutsch-gerard-1955] 前者では考えそのものが変わりやすく、後者では表向きだけ合わせることがあります。"
+  ],
+  "examples": [
+    "会議で違和感があっても、誰も指摘しないので黙っている。",
+    "周囲がまだ仕事をしているため、帰りづらい。"
+  ],
+  "mechanism": [
+    "他人の判断を情報として使うことと、集団から受け入れられたい、罰を避けたいという動機が働きます。[@deutsch-gerard-1955]"
+  ],
+  "history": [
+    "ソロモン・アッシュの実験では、線の長さを比べる簡単な課題で、周囲の協力者がそろって誤答すると、参加者も誤答に合わせることがありました。[@asch-1956]"
+  ],
+  "research": [
+    "17か国の133研究をまとめたメタ分析では、米国での同調は1950年代以降に低下し、集団主義的とされる国で高い傾向がありました。[@bond-smith-1996]",
+    "一方、日本の大学生を対象にアッシュの実験を再現した研究では、米国より同調しやすいという結果は得られませんでした。[@takano-sogon-2008]"
+  ],
+  "conditions": [
+    "多数派が全員一致しているときに影響が強く、一人でも別の意見を言う人がいると弱まりやすい。"
+  ],
+  "misconceptions": [
+    "アッシュの実験は「人は必ず多数派に従う」ことを示したのではありません。研究の題名のとおり、独立を保つ行動も主題でした。[@asch-1956]",
+    "「日本人は同調しやすい」という通説は、実験による裏づけが一貫していません。[@takano-sogon-2008]"
+  ],
+  "limitations": [
+    "線の長さを答える課題の結果が、価値観や政治的な意見にもそのまま当てはまるとは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "social-proof",
+      "type": "confused-with",
+      "note": "社会的証明は、他人の行動を正しさの手がかりにすること。同調のうち情報的影響と重なるが、同調には仲間外れを避けるための行動も含まれる。",
+      "common": "周囲の人の行動に合わせる",
+      "difference": "社会的証明は「正しそうだから」合わせること、同調は「浮きたくないから」合わせることも含む"
+    }
+  ],
+  "sources": [
+    "deutsch-gerard-1955",
+    "asch-1956",
+    "bond-smith-1996",
+    "takano-sogon-2008"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

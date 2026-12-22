@@ -1,0 +1,59 @@
+{
+  "id": "streisand-effect",
+  "slug": "streisand-effect",
+  "name": "ストライサンド効果",
+  "reading": "すとらいさんどこうか",
+  "englishName": "Streisand effect",
+  "aliases": [
+    {
+      "name": "ストライザンド効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "情報を隠したり削除させたりしようとしたことで、かえって注目が集まり、広く知られてしまう現象。",
+  "experience": "「この記事は削除されました」と聞いて、逆に読みたくなった。",
+  "categories": ["information-science", "sociology"],
+  "tags": ["internet", "communication"],
+  "classification": ["internet-origin", "popular-term"],
+  "confidence": {
+    "level": "supported",
+    "note": "事例は豊富にあり、検閲が情報への接触を増やした実証研究もあるが、常に起こるわけではない。[@hobbs-roberts-2018]"
+  },
+  "profile": {
+    "subject": "公開された情報の削除や制限",
+    "mechanism": "隠そうとする行為自体が話題になり、関心と拡散を生む"
+  },
+  "description": [
+    "隠そうとしなければほとんど知られなかった情報が、抗議や訴訟、削除要求をきっかけに広まることを指します。単に情報が広まることではなく、抑え込む行為が拡散の原因になっている点が重要です。"
+  ],
+  "examples": [
+    "店が低評価の口コミに強く抗議し、そのやり取りが話題になって口コミが広く読まれる。",
+    "販売を差し止められた本に注文が集まる。"
+  ],
+  "mechanism": [
+    "制限されたものへの関心、不当だという反発、そして複製が簡単なインターネットの性質が重なると説明されます。検閲する側は、存在を隠したり、言い方を和らげたりして反発を抑えようとすることも指摘されています。[@jansen-martin-2015]"
+  ],
+  "history": [
+    "2003年、歌手のバーブラ・ストライサンドが、海岸線の記録写真に自宅が写っているとして、撮影者らを相手に訴訟を起こしました。[@california-coastal] 2005年1月、技術系ブログ「Techdirt」のマイク・マスニックが、この出来事にちなんで名付けました。[@merriam-streisand]"
+  ],
+  "research": [
+    "中国で画像共有サービスInstagramが突然遮断された際の分析では、多くの利用者が遮断を避ける手段を手に入れ、それまで規制されていた他の情報にも触れるようになったことが示されました。[@hobbs-roberts-2018]"
+  ],
+  "conditions": [
+    "すでにその情報に触れていた人が多いこと、制限が突然で目立つことが、反発を招きやすい。[@hobbs-roberts-2018]"
+  ],
+  "misconceptions": [
+    "「削除を求めると必ず逆効果になる」という法則ではありません。静かに削除され、話題にならなかった例は、そもそも目に入りにくいものです。"
+  ],
+  "limitations": [
+    "成功した情報制限は観察しにくいため、事例の多さから発生率を判断することはできません。"
+  ],
+  "sources": [
+    "hobbs-roberts-2018",
+    "jansen-martin-2015",
+    "california-coastal",
+    "merriam-streisand"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

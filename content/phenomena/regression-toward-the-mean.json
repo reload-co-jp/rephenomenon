@@ -1,0 +1,61 @@
+{
+  "id": "regression-toward-the-mean",
+  "slug": "regression-toward-the-mean",
+  "name": "平均への回帰",
+  "reading": "へいきんへのかいき",
+  "englishName": "Regression toward the mean",
+  "aliases": [
+    {
+      "name": "平均回帰",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "回帰効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Regression to the mean",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "極端な測定値が出た後に再び測ると、偶然の影響により、平均に近い値が出やすい統計的な現象。",
+  "experience": "絶好調だった選手が、表彰された翌月に急に打てなくなる。",
+  "categories": ["mathematics-statistics"],
+  "tags": ["statistics", "data", "probability"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "偶然のばらつきを含む、繰り返しの測定",
+    "mechanism": "極端な値には偶然の寄与が大きく、次は同じ偶然が続きにくい"
+  },
+  "description": [
+    "試験で飛び抜けて良い点を取ったとき、そこには実力だけでなく幸運も含まれていることが多いものです。次の試験で同じ幸運が重なるとは限らないため、点は平均の側に近づきやすくなります。何か特別な原因が働いたわけではありません。"
+  ],
+  "examples": [
+    "体調が最悪の日に民間療法を試すと、翌日は良くなって効いたように見える。",
+    "叱った後には成績が上がり、褒めた後には下がるように見える。"
+  ],
+  "mechanism": [
+    "測定値が「本来の値」と「偶然のずれ」から成るとき、極端な値だけを選ぶと、偶然のずれが同じ方向に大きかったものが多く含まれます。次の測定では、ずれは平均するとゼロに近づきます。[@barnett-2005]"
+  ],
+  "history": [
+    "1886年、フランシス・ゴルトンが親子の身長を調べ、背の高い親の子は、平均より高いものの親ほどではない傾向を報告しました。[@galton-1886] 「回帰分析」という統計用語の由来でもあります。[@bland-altman-1994]"
+  ],
+  "conditions": [
+    "二回の測定の間の相関が完全ではないこと。極端な値を選んで追跡したときに目立つ。"
+  ],
+  "misconceptions": [
+    "「不調の次は好調が来る」という意味ではありません。平均に近づきやすいのであって、反対側に振れるわけではありません。",
+    "世代を重ねると全員が平均になる、という意味でもありません。全体のばらつきは保たれます。"
+  ],
+  "limitations": [
+    "実際の変化には、回帰に加えて本当の効果が含まれることもあります。区別するには、比較のためのグループが必要です。[@barnett-2005]"
+  ],
+  "sources": ["barnett-2005", "galton-1886", "bland-altman-1994"],
+  "lastReviewedAt": "2026-12-22"
+}

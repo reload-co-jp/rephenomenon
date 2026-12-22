@@ -1,0 +1,69 @@
+{
+  "id": "monty-hall-problem",
+  "slug": "monty-hall-problem",
+  "name": "モンティ・ホール問題",
+  "reading": "もんてぃほーるもんだい",
+  "englishName": "Monty Hall problem",
+  "aliases": [
+    {
+      "name": "モンティ・ホール・ジレンマ",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Monty Hall dilemma",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "三つの扉の問題",
+      "type": "popular-name",
+      "language": "ja"
+    }
+  ],
+  "summary": "三つの扉から当たりを選ぶとき、司会者が外れの扉を一つ開けた後に選び直すと、当たる確率が2倍になるという問題。",
+  "experience": "残り二つなら五分五分のはず。なのに、変えた方が得だという。",
+  "categories": ["mathematics-statistics", "psychology"],
+  "tags": ["probability", "decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "標準的な前提のもとでの数学的な結論。"
+  },
+  "profile": {
+    "subject": "情報が加わった後の選択",
+    "mechanism": "司会者が外れを選んで開けるため、残った扉に確率が集まる"
+  },
+  "description": [
+    "三つの扉の一つに賞品があります。あなたが一つを選ぶと、答えを知っている司会者が、残りから外れの扉を一つ開けます。ここで扉を変えると当たる確率は2/3、変えなければ1/3です。",
+    "「残り二つだから1/2」と感じやすいのは、司会者が無作為に扉を開けたわけではないことを見落とすためです。"
+  ],
+  "examples": [
+    "扉が100枚で、司会者が98枚の外れを開けたと考えると、変えた方がよいことが分かりやすい。",
+    "友人とトランプ3枚で30回ほど試すと、変えた方が多く当たる傾向が見えてくる。"
+  ],
+  "mechanism": [
+    "最初の選択が外れである確率は2/3です。外れを選んでいた場合、司会者がもう一方の外れを開けるので、残る扉は必ず当たりです。したがって、変えると2/3の確率で当たります。"
+  ],
+  "history": [
+    "1975年、統計学者スティーブ・セルヴィンが学術誌への投書で紹介しました。[@selvin-1975] 1990年に雑誌のコラムで正解が示されると、多くの抗議の手紙が寄せられ、有名になりました。[@rosenhouse-2009]"
+  ],
+  "research": [
+    "実験では、最初に扉を変えた人は12%にとどまり、繰り返すと55%まで増えました。[@granberg-brown-1995] ハトを使った実験では、繰り返すうちに、ほぼ最適な選び方を身につけました。[@herbranson-schroeder-2010]"
+  ],
+  "conditions": [
+    "司会者が当たりの場所を知っており、必ず外れの扉を開けること。",
+    "司会者が必ず選び直す機会を与えること。"
+  ],
+  "misconceptions": [
+    "前提が変われば答えも変わります。司会者が何も知らずに偶然外れを開けた場合は、変えても変えなくても1/2です。[@morgan-1991]"
+  ],
+  "sources": [
+    "selvin-1975",
+    "rosenhouse-2009",
+    "granberg-brown-1995",
+    "herbranson-schroeder-2010",
+    "morgan-1991"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}
