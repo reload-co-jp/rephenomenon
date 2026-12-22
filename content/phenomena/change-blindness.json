@@ -1,0 +1,72 @@
+{
+  "id": "change-blindness",
+  "slug": "change-blindness",
+  "name": "変化盲",
+  "reading": "へんかもう",
+  "englishName": "Change blindness",
+  "aliases": [
+    {
+      "name": "変化の見落とし",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "チェンジ・ブラインドネス",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "視界に入っているものの大きな変化に、場面の切り替わりや一瞬の中断が重なると気づけない現象。",
+  "experience": "間違い探しの答えを見て、こんなに大きな違いだったのかと驚く。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["attention", "vision", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "場面の前後で起きた変化",
+    "mechanism": "変化の合図が隠れ、前後の比較に必要な注意が向かない"
+  },
+  "description": [
+    "私たちは景色を隅々まで見ているつもりですが、変化に気づくには、その場所に注意を向けて前後を比べる必要があります。まばたきや映像のカットで変化の瞬間が隠れると、大きな違いでも見落とします。"
+  ],
+  "examples": [
+    "映画で、カットごとにグラスの中身の量が変わっていても気づかない。",
+    "家族が眼鏡を替えたことを、指摘されるまで分からない。"
+  ],
+  "mechanism": [
+    "通常は、変化に伴う動きの信号が注意を引きます。画面の点滅などでその信号が隠れると、注意を向けたものの変化しか捉えられなくなると説明されます。[@rensink-1997]"
+  ],
+  "history": [
+    "1997年、ロナルド・レンシンクらは、元の画像と一部を変えた画像を、空白をはさんで交互に見せる方法で、変化の発見が難しくなることを示しました。[@rensink-1997] 1998年には、道を尋ねている途中で相手が別人に入れ替わっても、多くの人が気づかないという実験が報告されました。[@simons-levin-1998]"
+  ],
+  "research": [
+    "人は、自分なら変化に気づけると過大に予想します。この思い込みは「変化盲の見落とし（change blindness blindness）」と呼ばれています。[@levin-2000]"
+  ],
+  "conditions": [
+    "変化の瞬間が、まばたき、視線の移動、画面の切り替えなどで隠れること。非常にゆっくりした変化でも起こりうる。"
+  ],
+  "misconceptions": [
+    "視力の問題ではありません。変化した物そのものは見えていることがあります。"
+  ],
+  "limitations": [
+    "気づかなかったことは、前の場面の情報が頭の中にまったく残っていない証拠にはなりません。比較に失敗しただけの可能性もあります。[@simons-rensink-2005]"
+  ],
+  "relations": [
+    {
+      "targetId": "inattentional-blindness",
+      "type": "confused-with",
+      "note": "どちらも注意が関わる見落としだが、変化盲は前後の違いに気づけないこと、非注意性盲目は目の前にある物そのものに気づけないことを指す。",
+      "common": "目に入っているのに気づけず、注意の向け方が関わる",
+      "difference": "変化盲は二つの時点の比較が必要だが、非注意性盲目はその瞬間に存在する物を見落とす"
+    }
+  ],
+  "sources": [
+    "rensink-1997",
+    "simons-levin-1998",
+    "levin-2000",
+    "simons-rensink-2005"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

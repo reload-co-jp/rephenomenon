@@ -1,0 +1,73 @@
+{
+  "id": "false-memory",
+  "slug": "false-memory",
+  "name": "虚偽記憶",
+  "reading": "きょぎきおく",
+  "englishName": "False memory",
+  "aliases": [
+    {
+      "name": "過誤記憶",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "虚記憶",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "フォールスメモリー",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "実際には起きていないことや、事実と異なる内容を、本当にあったこととして思い出すこと。",
+  "experience": "確かに自分の思い出なのに、家族に「それは弟の話」と言われた。",
+  "categories": ["psychology", "cognition", "neuroscience"],
+  "tags": ["memory"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "過去の出来事の記憶",
+    "mechanism": "思い出すたびに、関連知識や後からの情報を使って組み立てられる"
+  },
+  "description": [
+    "記憶は録画のように保存されるのではなく、思い出すときに組み立て直されると考えられています。そのため、後から聞いた話や、似た経験、もっともらしい推測が混ざることがあります。うそと違い、本人は本当だと信じています。"
+  ],
+  "examples": [
+    "何度も聞かされた幼いころの話を、自分で覚えているように感じる。",
+    "会議で言おうと思っていたことを、実際に言ったと記憶している。"
+  ],
+  "mechanism": [
+    "関連する内容が結びついて思い出されることや、情報の出どころを取り違えることが関わります。後から得た誤った情報が記憶に取り込まれることもあります。[@loftus-2005]"
+  ],
+  "history": [
+    "1974年の実験では、自動車事故の映像を見た人に速度を尋ねる際、「ぶつかった」より「激突した」という言葉を使った方が、速い速度が答えられました。[@loftus-palmer-1974]"
+  ],
+  "research": [
+    "「ベッド」「休む」「目覚める」など関連語の一覧を覚えさせると、一覧にない「眠る」を、実験によって40〜55%の割合で思い出しました。[@roediger-mcdermott-1995]",
+    "家族から聞いたとして架空の出来事を示すと、一部の参加者が、幼いころにショッピングモールで迷子になったという偽の記憶を語りました。[@loftus-pickrell-1995]"
+  ],
+  "misconceptions": [
+    "鮮明さや自信の強さは、記憶が正しいことの保証にはなりません。"
+  ],
+  "limitations": [
+    "虚偽記憶が起こりうることは、特定の人の証言や記憶が誤りだという証拠にはなりません。個別の判断には別の裏づけが必要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "mandela-effect",
+      "type": "narrower",
+      "note": "マンデラ効果は、多くの人が同じ内容の虚偽記憶を共有している場合を指す。"
+    }
+  ],
+  "sources": [
+    "loftus-2005",
+    "loftus-palmer-1974",
+    "roediger-mcdermott-1995",
+    "loftus-pickrell-1995"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

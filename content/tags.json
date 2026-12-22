@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "memory",
+    "name": "記憶"
+  },
+  {
+    "slug": "perception",
+    "name": "知覚"
+  },
+  {
+    "slug": "vision",
+    "name": "見え方"
+  },
+  {
+    "slug": "illusion",
+    "name": "錯覚"
+  },
+  {
+    "slug": "attention",
+    "name": "注意"
+  },
+  {
+    "slug": "judgment",
+    "name": "判断の偏り"
+  },
+  {
+    "slug": "decision-making",
+    "name": "意思決定"
+  },
+  {
+    "slug": "money",
+    "name": "お金・買い物"
+  },
+  {
+    "slug": "self-perception",
+    "name": "自分の見え方"
+  },
+  {
+    "slug": "personality",
+    "name": "性格・診断"
+  },
+  {
+    "slug": "social-influence",
+    "name": "周囲の影響"
+  },
+  {
+    "slug": "expectation",
+    "name": "期待と思い込み"
+  },
+  {
+    "slug": "learning",
+    "name": "学習"
+  },
+  {
+    "slug": "work",
+    "name": "仕事"
+  },
+  {
+    "slug": "everyday",
+    "name": "身近な体験"
+  },
+  {
+    "slug": "internet",
+    "name": "インターネット"
+  },
+  {
+    "slug": "communication",
+    "name": "情報の伝わり方"
+  },
+  {
+    "slug": "language",
+    "name": "言葉"
+  },
+  {
+    "slug": "probability",
+    "name": "確率"
+  },
+  {
+    "slug": "statistics",
+    "name": "統計"
+  },
+  {
+    "slug": "data",
+    "name": "データの読み方"
+  },
+  {
+    "slug": "light-and-sound",
+    "name": "光と音"
+  },
+  {
+    "slug": "nature-observation",
+    "name": "自然観察"
+  },
+  {
+    "slug": "evolution",
+    "name": "進化"
+  },
+  {
+    "slug": "medicine",
+    "name": "医療"
+  },
+  {
+    "slug": "replication-debate",
+    "name": "再現性に議論",
+    "description": "追試の結果や解釈について、研究者の間で見解が分かれている現象です。"
+  }
+]

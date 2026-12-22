@@ -1,94 +1,73 @@
-# Next.js Static Site Template
+# rephenomenon
 
-Next.js 16 + React 19 + TypeScript を使用した静的サイト生成のテンプレートリポジトリです。GitHub Pages へのデプロイが自動化されています。
+名前のついた現象・効果・法則・錯覚・パラドックスの辞典サイトです。別名、似ている概念との違い、出典をたどれます。
 
-## 技術スタック
+- 公開先: https://rephenomenon.reload.co.jp/
+- 構成: Next.js（App Router、静的書き出し）/ React / TypeScript / Zod / MDX
 
-- **Next.js** 16 - App Router / Static Export
-- **React** 19
-- **TypeScript** 5
-- **ESLint** 9 - Flat Config
-- **Prettier** 3
+## 開発
 
-## このテンプレートの使い方
-
-1. **「Use this template」ボタン**をクリックして新しいリポジトリを作成
-2. リポジトリをクローン
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   cd YOUR_REPO
-   ```
-3. 依存関係をインストール
-   ```bash
-   pnpm install
-   ```
-4. 開発サーバーを起動
-   ```bash
-   pnpm dev
-   ```
-
-## セットアップ後にやること
-
-### 1. `next.config.js` の修正
-
-`basePath` をリポジトリ名に変更してください：
-
-```js
-basePath: process.env.NODE_ENV === "production" ? "/YOUR_REPO_NAME" : "",
+```bash
+pnpm install
+pnpm dev
 ```
 
-### 2. `app/layout.tsx` の修正
+| コマンド                       | 説明                                                              |
+| ------------------------------ | ----------------------------------------------------------------- |
+| `pnpm build`                   | コンテンツ検証、`out/` への書き出し、内部リンクと孤立ページの検査 |
+| `pnpm validate`                | コンテンツの検証のみ                                              |
+| `pnpm check:links`             | 書き出し済みの `out/` の検査のみ                                  |
+| `pnpm test`                    | テスト                                                            |
+| `pnpm lint` / `pnpm typecheck` | ESLint / 型検査                                                   |
+| `pnpm format`                  | Prettier による整形                                               |
 
-メタデータとサイト情報を更新してください：
+## コンテンツの追加
 
-```tsx
-export const metadata: Metadata = {
-  title: "Your Site Title",
-  description: "Your site description",
-}
-```
+`content/` にファイルを追加するだけで、ページ、検索、一覧、サイトマップに反映されます。形式の定義は `lib/content/schema.ts` にあります。
 
-### 3. GitHub Pages の設定
+| 場所                       | 内容                                   |
+| -------------------------- | -------------------------------------- |
+| `content/phenomena/*.json` | 現象。ファイル名は `slug` と同じにする |
+| `content/articles/*.mdx`   | 読み物。ファイル名は `slug` と同じ     |
+| `content/sources/*.json`   | 出典。ファイル名は `id` と同じ         |
+| `content/categories.json`  | カテゴリー                             |
+| `content/tags.json`        | タグ                                   |
+| `content/home.json`        | トップページで紹介する現象と読み物     |
 
-1. リポジトリの **Settings** → **Pages** へ移動
-2. **Source** を「GitHub Actions」に設定
+### 本文の記法
 
-## ディレクトリ構成
+| 用途           | 現象のJSON                             | 読み物のMDX                                                   |
+| -------------- | -------------------------------------- | ------------------------------------------------------------- |
+| 現象へのリンク | `[[anchoring]]`、`[[anchoring\|基準]]` | `<Term id="anchoring" />`、`<Term id="anchoring">基準</Term>` |
+| 出典番号       | `[@asch-1956]`                         | `<Cite id="asch-1956" />`                                     |
 
-```
-.
-├── app/
-│   ├── layout.tsx      # ルートレイアウト
-│   ├── page.tsx        # ホームページ
-│   └── reset.css       # CSSリセット
-├── .github/
-│   └── workflows/
-│       ├── lint.yml    # リント自動実行
-│       └── deploy.yml  # GitHub Pages 自動デプロイ
-├── next.config.js      # Next.js 設定
-├── tsconfig.json       # TypeScript 設定
-├── eslint.config.mjs   # ESLint 設定
-└── .prettierrc.json    # Prettier 設定
-```
+本文で使ったIDは、`sources` や `relatedPhenomena` にも登録します。漏れは検証で検出します。
 
-## スクリプト
+### 関係性
 
-| コマンド         | 説明                                |
-| ---------------- | ----------------------------------- |
-| `pnpm dev`       | 開発サーバーを起動                  |
-| `pnpm build`     | 静的サイトをビルド（`/out` に出力） |
-| `pnpm lint`      | ESLint を実行                       |
-| `pnpm format`    | Prettier でコードをフォーマット     |
-| `pnpm typecheck` | TypeScript の型チェック             |
+`relations` は片方の現象にだけ登録します。相手側のページには、意味を反転した関係が自動で表示されます。
 
-## 機能
+| `type`          | 意味                  | 相手側での表示 |
+| --------------- | --------------------- | -------------- |
+| `similar`       | 類似する現象          | 同じ           |
+| `contrast`      | 対照的な現象          | 同じ           |
+| `confused-with` | 混同されやすい現象    | 同じ           |
+| `related`       | その他の関連          | 同じ           |
+| `broader`       | `targetId` が上位概念 | 下位概念       |
+| `narrower`      | `targetId` が下位概念 | 上位概念       |
+| `cause-effect`  | `targetId` が結果     | 原因           |
 
-- **静的サイト生成** - `next build` で `/out` に HTML を出力
-- **自動デプロイ** - main ブランチへの push で GitHub Pages に自動デプロイ
-- **自動リント** - push 時に ESLint / Prettier チェックを実行
-- **依存関係の自動更新** - Dependabot による週次チェック
-- **エディタ設定** - VS Code での自動フォーマット設定済み
+- `note` は両方のページに表示されるため、「この現象」ではなく現象名で書きます。
+- `similar`、`contrast`、`confused-with` には、比較表に使う `common` と `difference` が必要です。
 
-## ライセンス
+### 別名
 
-ISC
+同じ現象を指す名称だけを `aliases` に登録します。複数の現象を指す名称には、該当するすべての別名に `ambiguous: true` を付けます。
+
+## スタイル
+
+`lib/styled.tsx` の `styled` を使います。React 標準の `<style href precedence>` による CSS-in-JS で、色などの共通の値は `lib/theme.ts` にあります。
+
+## デプロイ
+
+`main` への push で GitHub Pages に公開されます。独自ドメインのルートで公開する前提のため、`basePath` は設定していません。リポジトリの Settings → Pages で、Source を GitHub Actions、Custom domain を `rephenomenon.reload.co.jp` に設定してください。

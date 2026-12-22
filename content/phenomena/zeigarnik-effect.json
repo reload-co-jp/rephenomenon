@@ -1,0 +1,71 @@
+{
+  "id": "zeigarnik-effect",
+  "slug": "zeigarnik-effect",
+  "name": "ツァイガルニク効果",
+  "reading": "つぁいがるにくこうか",
+  "englishName": "Zeigarnik effect",
+  "aliases": [
+    {
+      "name": "ゼイガルニク効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ツァイガルニック効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "完了した課題より、中断した課題や未完了の課題の方が記憶に残りやすいとされる現象。近年の分析では支持されていない。",
+  "experience": "途中で終わったドラマの続きが、ずっと頭から離れない。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["memory", "work", "replication-debate"],
+  "classification": ["empirical-effect", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "2025年のメタ分析では、未完了の課題が記憶されやすいという効果は確認されなかった。[@ghibellini-meier-2025]"
+  },
+  "profile": {
+    "subject": "中断された課題や未完了の課題の記憶",
+    "mechanism": "未完了の目標が緊張として残ると説明されてきた"
+  },
+  "description": [
+    "やりかけの仕事や、結末の分からない話が気になり続ける。そうした体験を説明する言葉としてよく使われます。もともとは、中断した課題を後からよく思い出せるという「記憶の量」についての主張で、「気になる」「続けたくなる」こととは区別が必要です。"
+  ],
+  "examples": [
+    "返信しかけのメールのことが、休憩中も気にかかる。",
+    "連載漫画が「次号へ続く」で終わり、続きを読みたくなる。"
+  ],
+  "mechanism": [
+    "元の研究は、始めた課題が心の中に緊張を生み、完了するまで残るためと説明しました。[@zeigarnik-1938] 近年は、未達成の目標が頭に浮かびやすくなるという観点からも研究されています。"
+  ],
+  "history": [
+    "ブルーマ・ツァイガルニクが、クルト・レヴィンのもとで行った実験を1927年に発表しました。のちに英語の要約が広く読まれました。[@zeigarnik-1938]"
+  ],
+  "research": [
+    "2025年のメタ分析では、未完了の課題の記憶が優れているという結果は得られませんでした。一方、中断した課題を再開しようとする傾向（オヴシアンキナ効果）は確認されました。[@ghibellini-meier-2025] この傾向は1928年に報告されています。[@ovsiankina-1928]",
+    "未達成の目標が別の作業の邪魔をするという実験もあります。具体的な計画を立てると、その影響は消えました。[@masicampo-baumeister-2011]"
+  ],
+  "misconceptions": [
+    "「中断すれば必ず記憶に残る」という学習法の根拠としては不十分です。"
+  ],
+  "limitations": [
+    "実験者の権威や、課題への取り組み方など、当時の状況に左右された可能性が指摘されています。[@ghibellini-meier-2025]"
+  ],
+  "relations": [
+    {
+      "targetId": "doorway-effect",
+      "type": "contrast",
+      "note": "ツァイガルニク効果は途中のことが頭に残るという主張、ドアウェイ効果は途中のことを忘れるという報告で、向きが逆である。",
+      "common": "やりかけの用事と記憶の関係を扱う",
+      "difference": "ツァイガルニク効果は未完了であること、ドアウェイ効果は場所の切り替わりに注目する"
+    }
+  ],
+  "sources": [
+    "ghibellini-meier-2025",
+    "zeigarnik-1938",
+    "ovsiankina-1928",
+    "masicampo-baumeister-2011"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

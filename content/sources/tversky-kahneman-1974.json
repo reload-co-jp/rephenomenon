@@ -1,0 +1,9 @@
+{
+  "id": "tversky-kahneman-1974",
+  "type": "paper",
+  "title": "Judgment under Uncertainty: Heuristics and Biases",
+  "authors": ["Amos Tversky", "Daniel Kahneman"],
+  "publication": "Science",
+  "publishedAt": "1974",
+  "doi": "10.1126/science.185.4157.1124"
+}

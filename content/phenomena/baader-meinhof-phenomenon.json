@@ -1,0 +1,67 @@
+{
+  "id": "baader-meinhof-phenomenon",
+  "slug": "baader-meinhof-phenomenon",
+  "name": "バーダー・マインホフ現象",
+  "reading": "ばーだーまいんほふげんしょう",
+  "englishName": "Baader–Meinhof phenomenon",
+  "aliases": [
+    {
+      "name": "頻度錯誤",
+      "type": "synonym",
+      "language": "ja",
+      "note": "言語学者アーノルド・ズウィッキーが付けた frequency illusion の訳語。"
+    },
+    {
+      "name": "頻度幻想",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Frequency illusion",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "新しく知った言葉や物事を、その直後から頻繁に見かけるように感じる現象。実際の頻度は変わっていないことが多い。",
+  "experience": "昨日知ったばかりの言葉を、今日もう二度も見かけた。",
+  "categories": ["cognition", "linguistics"],
+  "tags": ["attention", "everyday", "illusion"],
+  "classification": ["popular-term", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "選択的注意などによる説明は妥当と考えられているが、この現象自体を直接測定した研究は多くない。"
+  },
+  "profile": {
+    "subject": "最近知った、または気になり始めた物事",
+    "mechanism": "気づきやすくなった分を、出現が増えたと解釈する"
+  },
+  "description": [
+    "初めて知った単語や、買おうと決めた車種を、急にあちこちで見かけるようになる。世界の側が変わったのではなく、これまで素通りしていたものに気づくようになった、というのが一般的な説明です。言語学者アーノルド・ズウィッキーは、これを「頻度錯誤」と呼びました。[@zwicky-2005]"
+  ],
+  "examples": [
+    "犬を飼い始めた途端、近所に犬を連れた人が増えたように感じる。",
+    "ある俳優の名前を覚えたら、どの番組にも出ている気がする。"
+  ],
+  "mechanism": [
+    "ズウィッキーは、一度気づいたものに注意が向く選択的注意の働きとして説明しました。その後は出てくるたびにほぼ必ず気づくため、頻度の見積もりが実際より高くなります。[@zwicky-2005]"
+  ],
+  "history": [
+    "「頻度錯誤」という名前は、ズウィッキーが2005年にブログ「Language Log」に書いた記事で使われました。最近の言い回しだと思い込む「最近性錯誤」とともに紹介されています。[@zwicky-2005] 「バーダー・マインホフ」は、ドイツの過激派組織の名前を知った直後に再び見かけた、という読者の体験談に由来する通称とされています。"
+  ],
+  "misconceptions": [
+    "ドイツの過激派組織の活動や思想を指す言葉ではありません。",
+    "「偶然ではなく意味がある」ことの証拠にはなりません。ただし、流行などで本当に頻度が増えている場合もあります。"
+  ],
+  "limitations": [
+    "名称は体験談から広まったもので、心理学の実験から生まれた用語ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "「よく見かける」と思うと、見かけた例を証拠として数え、見かけなかった時間を数えない。この点で確証バイアスの働きと重なる。"
+    }
+  ],
+  "sources": ["zwicky-2005"],
+  "lastReviewedAt": "2026-12-22"
+}

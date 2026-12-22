@@ -1,0 +1,64 @@
+{
+  "id": "bouba-kiki-effect",
+  "slug": "bouba-kiki-effect",
+  "name": "ブーバ／キキ効果",
+  "reading": "ぶーばききこうか",
+  "englishName": "Bouba/kiki effect",
+  "aliases": [
+    {
+      "name": "ブーバ・キキ効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "丸い図形には「ブーバ」、とがった図形には「キキ」のように、音と形の間に共通した結びつきを感じる現象。",
+  "experience": "名前を知らないのに、とがった方が「キキ」だと思った。",
+  "categories": ["linguistics", "cognition", "psychology"],
+  "tags": ["language", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "25言語の話者を対象とした研究でも、全体として確認されている。[@cwiek-2022]"
+  },
+  "profile": {
+    "subject": "意味のない音と図形の組み合わせ",
+    "mechanism": "音の響きや口の形と、見た目の特徴との対応が考えられている"
+  },
+  "description": [
+    "初めて見る図形と、初めて聞く言葉。それでも、多くの人が同じ組み合わせを選びます。音と意味の結びつきは社会的な約束事だけで決まるという見方に対して、音そのものが形の印象と結びつく場合があることを示します。"
+  ],
+  "examples": [
+    "お菓子の名前から、丸くてやわらかい形を想像する。",
+    "擬音語の「ころころ」と「ぎざぎざ」に、丸さやとがった感じを受ける。音象徴の身近な例。"
+  ],
+  "mechanism": [
+    "発音するときの口の形や音の鋭さと、図形の輪郭との対応などが挙げられますが、決着はついていません。文字の形だけでは説明できないことが示されています。[@cwiek-2022]"
+  ],
+  "history": [
+    "ヴォルフガング・ケーラーが、1929年の著書で「バルーマ」と「タケテ」という語を使った例を示しました。[@kohler-1929] 「ブーバ」と「キキ」は、2001年にラマチャンドランとハバードが用いた語です。[@ramachandran-hubbard-2001]"
+  ],
+  "research": [
+    "25の言語の話者を対象とした実験では、言語や文字の種類をこえて効果が確認されました。[@cwiek-2022]",
+    "2歳半の子どもでも、大人と同じような組み合わせが見られました。[@maurer-2006]"
+  ],
+  "misconceptions": [
+    "全員が同じ答えを選ぶわけではありません。また、すべての言葉の音が意味と対応していることを示すものでもありません。"
+  ],
+  "limitations": [
+    "使う言葉や図形によって結果は変わります。言語の起源と結びつける説は、まだ仮説の段階です。"
+  ],
+  "relations": [
+    {
+      "targetId": "mcgurk-effect",
+      "type": "related",
+      "note": "どちらも音と視覚の情報が結びつくことを示すが、ブーバ／キキ効果は印象の対応、マガーク効果は聞こえる音の変化である。"
+    }
+  ],
+  "sources": [
+    "cwiek-2022",
+    "kohler-1929",
+    "ramachandran-hubbard-2001",
+    "maurer-2006"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

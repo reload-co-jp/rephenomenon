@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 
+// 独自ドメイン（https://rephenomenon.reload.co.jp/）のルートで公開するため basePath は設定しない
 const nextConfig = {
   output: "export",
-  basePath: process.env.NODE_ENV === "production" ? "/page" : "",
   trailingSlash: true,
   images: {
     unoptimized: true,

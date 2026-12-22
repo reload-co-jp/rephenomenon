@@ -1,0 +1,53 @@
+{
+  "id": "doppler-effect",
+  "slug": "doppler-effect",
+  "name": "ドップラー効果",
+  "reading": "どっぷらーこうか",
+  "englishName": "Doppler effect",
+  "aliases": [
+    {
+      "name": "ドップラーシフト",
+      "type": "synonym",
+      "language": "ja",
+      "note": "周波数のずれそのものを指す場合が多い。"
+    },
+    {
+      "name": "Doppler shift",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "波を出すものと観測者が互いに動いているとき、観測される波の周波数が元の値と変わる現象。",
+  "experience": "救急車が通り過ぎた瞬間、サイレンの音が低くなった。",
+  "categories": ["physics", "nature"],
+  "tags": ["light-and-sound", "everyday"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "音や光などの波",
+    "mechanism": "相対的な動きにより、届く波の間隔が変わる"
+  },
+  "description": [
+    "近づいてくる音源の音は高く、遠ざかる音源の音は低く聞こえます。サイレンが出している音は変わっていません。変わるのは、観測者に1秒間に届く波の数です。光でも起こり、遠ざかる天体の光は波長が長い側へずれます。"
+  ],
+  "examples": [
+    "踏切を通過する電車の警笛が、通り過ぎると低くなる。",
+    "球速を測るスピードガンや、雨雲の動きを調べる気象レーダーに利用される。"
+  ],
+  "mechanism": [
+    "音源が近づくと、次の波は前の波より近い場所から出るため、波と波の間隔が詰まります。遠ざかる場合は間隔が広がります。間隔が短いほど周波数は高くなります。光の場合は、特殊相対性理論による扱いが必要です。"
+  ],
+  "history": [
+    "1842年、クリスチャン・ドップラーが、星の色を説明する考察の中で提唱しました。その後の受容には長い曲折がありました。[@nolte-2020] 1845年には、ボイス・バロットが鉄道とラッパの演奏者を使い、音で確かめる実験を行いました。[@buys-ballot-1845]"
+  ],
+  "conditions": [
+    "波源と観測者を結ぶ方向に、互いの距離が変わる動きがあること。"
+  ],
+  "misconceptions": [
+    "近づく間、音がだんだん高くなり続けるわけではありません。一定の速度でまっすぐ近づく場合、音の高さは一定に近く、すぐそばを通り過ぎるときに下がります。大きくなるのは音量です。"
+  ],
+  "sources": ["nolte-2020", "buys-ballot-1845"],
+  "lastReviewedAt": "2026-12-22"
+}

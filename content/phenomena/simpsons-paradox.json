@@ -1,0 +1,70 @@
+{
+  "id": "simpsons-paradox",
+  "slug": "simpsons-paradox",
+  "name": "シンプソンのパラドックス",
+  "reading": "しんぷそんのぱらどっくす",
+  "englishName": "Simpson's paradox",
+  "aliases": [
+    {
+      "name": "ユール＝シンプソン効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Yule–Simpson effect",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "全体のデータで見られる傾向が、グループに分けると消えたり、逆になったりする現象。",
+  "experience": "全体の合格率は低いのに、学部別に見るとどこも高い。",
+  "categories": ["mathematics-statistics", "information-science"],
+  "tags": ["statistics", "data"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "複数のグループを合計したデータ",
+    "mechanism": "グループごとの人数の偏りが、合計の比率をゆがめる"
+  },
+  "description": [
+    "治療法Aは軽症でも重症でもBより治る割合が高いのに、合計するとBの方が高い。このような逆転は、Aに重症の患者が多く割り当てられていれば起こります。計算の誤りではなく、比べ方の問題です。"
+  ],
+  "examples": [
+    "二つの店舗の満足度を客層別に見ると甲店が高いのに、合計では乙店が高い。",
+    "打率で、前半も後半も上回った選手が、通算では下回る。"
+  ],
+  "mechanism": [
+    "グループの大きさと、グループ自体の成功しやすさの両方に偏りがあると、合計の割合は人数の多いグループに引っ張られます。"
+  ],
+  "history": [
+    "1951年のエドワード・シンプソンの論文で論じられ[@simpson-1951]、1972年のコリン・ブライスの論文で「シンプソンのパラドックス」と呼ばれました。[@blyth-1972]"
+  ],
+  "research": [
+    "カリフォルニア大学バークレー校の1973年秋の大学院入試では、全体では女性の合格率が低く見えました。しかし学科別に見ると偏りはほとんどなく、女性は合格の難しい学科に多く出願していました。[@bickel-1975]"
+  ],
+  "misconceptions": [
+    "「細かく分けた結果が常に正しい」とは限りません。どちらを見るべきかは、データがどのような因果関係で生まれたかによって決まります。[@pearl-2014]"
+  ],
+  "limitations": [
+    "データの数値だけから、適切な分け方を決めることはできません。背景についての知識が必要です。[@sep-simpson]"
+  ],
+  "relations": [
+    {
+      "targetId": "regression-toward-the-mean",
+      "type": "similar",
+      "note": "どちらもデータの見かけから誤った結論を導きやすい統計的な現象だが、逆転や変化が生じる理由が異なる。",
+      "common": "データの読み方を誤ると、存在しない原因や効果を見いだしてしまう",
+      "difference": "シンプソンのパラドックスはグループの構成の偏り、平均への回帰は偶然のばらつきによって生じる"
+    }
+  ],
+  "sources": [
+    "simpson-1951",
+    "blyth-1972",
+    "bickel-1975",
+    "pearl-2014",
+    "sep-simpson"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

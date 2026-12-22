@@ -1,0 +1,64 @@
+{
+  "id": "rubber-hand-illusion",
+  "slug": "rubber-hand-illusion",
+  "name": "ラバーハンド錯覚",
+  "reading": "らばーはんどさっかく",
+  "englishName": "Rubber hand illusion",
+  "aliases": [
+    {
+      "name": "ラバーハンド・イリュージョン",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ゴムの手の錯覚",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "RHI",
+      "type": "abbreviation",
+      "language": "en"
+    }
+  ],
+  "summary": "見えているゴムの手と隠れた自分の手を同時になでられると、ゴムの手が自分の手のように感じられる錯覚。",
+  "experience": "偽物だと分かっている手に触られ、自分が触られた気がした。",
+  "categories": ["neuroscience", "cognition", "psychology"],
+  "tags": ["illusion", "perception", "self-perception"],
+  "classification": ["empirical-effect", "debated"],
+  "confidence": {
+    "level": "supported",
+    "note": "体験は広く報告されるが、暗示や期待がどの程度関わるかが議論されている。[@lush-2020]"
+  },
+  "profile": {
+    "subject": "自分の体だという感覚",
+    "mechanism": "視覚と触覚の一致から、見えている手を自分の手とみなす"
+  },
+  "description": [
+    "自分の手をついたての裏に隠し、目の前にゴムの手を置きます。二つの手を筆で同じタイミングでなで続けると、ゴムの手に触れられている、ゴムの手が自分の手だ、と感じることがあります。「どこまでが自分の体か」という感覚が、固定されたものではないことを示します。"
+  ],
+  "examples": [
+    "仮想現実で、画面内の手が自分の動きと合うほど自分の手らしく感じる。ただし、運動の一致も関わる類似の体験。",
+    "科学館の体験装置で、ゴムの手をたたかれそうになって思わず手を引く。"
+  ],
+  "mechanism": [
+    "見ている触れ方と感じている触れ方が時間的に一致すると、脳はそれらを同じ出来事として結びつけます。脳画像研究では、運動前野の活動が、手が自分のものだという感覚の強さと関連していました。[@ehrsson-2004]"
+  ],
+  "history": [
+    "1998年、マシュー・ボトヴィニックとジョナサン・コーエンが報告しました。[@botvinick-cohen-1998]"
+  ],
+  "research": [
+    "2020年の大規模な研究では、催眠の暗示への反応しやすさと、この錯覚の強さに関連が見られました。実験の状況から期待を読み取ることが、体験に影響している可能性があります。[@lush-2020]"
+  ],
+  "conditions": [
+    "両方の手が同時になでられること、ゴムの手が自分の手として自然な位置と向きにあることが重要とされる。"
+  ],
+  "misconceptions": [
+    "本物の手の感覚が失われる現象ではありません。また、体験者はゴムの手が偽物だと分かっています。"
+  ],
+  "limitations": [
+    "感じ方には個人差があり、質問への回答は期待の影響を受けうるため、測定方法の改善が論じられています。[@lush-2020]"
+  ],
+  "sources": ["lush-2020", "ehrsson-2004", "botvinick-cohen-1998"],
+  "lastReviewedAt": "2026-12-22"
+}

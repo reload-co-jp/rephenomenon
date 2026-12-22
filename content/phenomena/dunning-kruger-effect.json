@@ -1,0 +1,65 @@
+{
+  "id": "dunning-kruger-effect",
+  "slug": "dunning-kruger-effect",
+  "name": "ダニング＝クルーガー効果",
+  "reading": "だにんぐくるーがーこうか",
+  "englishName": "Dunning–Kruger effect",
+  "aliases": [
+    {
+      "name": "ダニング・クルーガー効果",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "ある分野の成績が低い人ほど、自分の成績や能力を実際より高く見積もりやすいとされる現象。",
+  "experience": "始めたばかりの頃がいちばん、分かった気になっていた。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["self-perception", "judgment", "learning", "replication-debate"],
+  "classification": ["empirical-effect", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "成績と自己評価のずれは繰り返し観察されるが、その原因には議論がある。[@gignac-zajenkowski-2020]"
+  },
+  "profile": {
+    "subject": "自分の成績や能力の見積もり",
+    "mechanism": "技能の不足が自己評価も難しくするという説と、統計的な見かけだとする説がある"
+  },
+  "description": [
+    "成績の低い人は、答えを間違えるだけでなく、間違えたことに気づくための知識も足りない。そのため自分を高く見積もる、というのが元の研究の説明です。個人をからかう言葉として使われがちですが、本来は集団の傾向についての報告です。"
+  ],
+  "examples": [
+    "試験の手応えはよかったのに、返ってきた点は平均以下だった。",
+    "少し習っただけの外国語で、込み入った交渉もできると考える。"
+  ],
+  "mechanism": [
+    "元の論文は、課題をこなす技能と、出来を判断する技能（メタ認知）が重なっているためと説明しました。[@kruger-dunning-1999]"
+  ],
+  "history": [
+    "1999年、ジャスティン・クルーガーとデイヴィッド・ダニングが、ユーモア、文法、論理の課題で報告しました。下位4分の1の人の成績は平均して12パーセンタイルでしたが、本人の見積もりは62パーセンタイルでした。[@kruger-dunning-1999]"
+  ],
+  "research": [
+    "2020年の研究は、よく使われる分析方法では、[[regression-toward-the-mean|平均への回帰]]と、自分を平均以上と見る一般的な傾向だけでも同じ形が現れると指摘しました。[@gignac-zajenkowski-2020]",
+    "2021年の研究は、大規模な追試とモデルによる分析から、成績の低い人が自分の正誤を判断しにくいという説明を支持しました。[@jansen-2021]"
+  ],
+  "misconceptions": [
+    "「能力の低い人は、自分が専門家より優れていると思っている」という意味ではありません。元の研究でも、下位の人の自己評価は、上位の人の自己評価を上回っていません。",
+    "「自信の山」「絶望の谷」などと書かれた曲線は、元の論文にはありません。"
+  ],
+  "limitations": ["効果の大きさは、課題の難しさと分析方法によって変わります。"],
+  "relations": [
+    {
+      "targetId": "regression-toward-the-mean",
+      "type": "related",
+      "note": "ダニング＝クルーガー効果に見られる自己評価のずれの一部は、平均への回帰によって生じる見かけの差だという指摘がある。"
+    },
+    {
+      "targetId": "spotlight-effect",
+      "type": "contrast",
+      "note": "ダニング＝クルーガー効果は自分の能力、スポットライト効果は自分への注目の見積もりに現れるずれである。",
+      "common": "自分に関する見積もりが、実際からずれる",
+      "difference": "ダニング＝クルーガー効果は能力の自己評価、スポットライト効果は他人からどう見られているかの推測を扱う"
+    }
+  ],
+  "sources": ["gignac-zajenkowski-2020", "kruger-dunning-1999", "jansen-2021"],
+  "lastReviewedAt": "2026-12-22"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "kahneman-tversky-1979",
+  "type": "paper",
+  "title": "Prospect Theory: An Analysis of Decision under Risk",
+  "authors": ["Daniel Kahneman", "Amos Tversky"],
+  "publication": "Econometrica",
+  "publishedAt": "1979",
+  "doi": "10.2307/1914185"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "sunk-cost-effect",
+  "slug": "sunk-cost-effect",
+  "name": "サンクコスト効果",
+  "reading": "さんくこすとこうか",
+  "englishName": "Sunk cost effect",
+  "aliases": [
+    {
+      "name": "埋没費用効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "コンコルド効果",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "超音速旅客機コンコルドの開発継続にちなむ。"
+    },
+    {
+      "name": "コンコルドの誤謬",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "Sunk cost fallacy",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Concorde fallacy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "すでに費やして取り戻せないお金・時間・労力を惜しみ、続けるべきでない行動でも続けてしまう傾向。",
+  "experience": "つまらない映画なのに、料金がもったいなくて最後まで見た。",
+  "categories": ["economics", "psychology", "behavior"],
+  "tags": ["money", "decision-making", "work"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported"
+  },
+  "profile": {
+    "subject": "すでに投資した活動を続けるかの判断",
+    "mechanism": "無駄にしたくない気持ちや、過去の決定を正当化したい気持ち"
+  },
+  "description": [
+    "埋没費用（サンクコスト）とは、どの選択をしても戻らない費用のことです。今後の損得だけで決めるなら、判断に含める必要はありません。それでも「ここまでやったのだから」と続けてしまうことを、サンクコスト効果と呼びます。"
+  ],
+  "examples": [
+    "並び始めて1時間たった行列から、抜ける決心がつかない。",
+    "成果の見込めない企画を、これまでの開発費を理由に続ける。"
+  ],
+  "mechanism": [
+    "「無駄にしてはいけない」という日常で役立つ規則を、当てはまらない場面にまで広げてしまうという説明があります。[@arkes-ayton-1999] 自分の決定が誤りだったと認めたくないことも、投資を重ねる理由とされます。[@staw-1976]"
+  ],
+  "history": [
+    "1985年、ハル・アークスとキャサリン・ブルーマーは、劇場の年間会員券を定価で買った人の方が、割引で買った人より、その後しばらくの間は多く観劇したと報告しました。[@arkes-blumer-1985]"
+  ],
+  "research": [
+    "動物が過去の投資にこだわる行動は「コンコルドの誤謬」と呼ばれ、1976年に進化生物学で議論されました。[@dawkins-carlisle-1976] 後のレビューは、人間以外の動物には明確な例がないとし、幼い子どもは大人ほどこの傾向を示さないと論じました。[@arkes-ayton-1999]"
+  ],
+  "misconceptions": [
+    "途中でやめずに続けることが、いつも誤りなのではありません。続けた先の利益が費用を上回るなら、続けるのは合理的です。"
+  ],
+  "limitations": [
+    "評判を守る、約束を果たすなど、続けることに別の利益がある場合は、外からは区別しにくくなります。"
+  ],
+  "relations": [
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "投資を諦めることが損失の確定と感じられるため、損失回避がサンクコスト効果の一因とされることがある。"
+    }
+  ],
+  "sources": [
+    "arkes-ayton-1999",
+    "staw-1976",
+    "arkes-blumer-1985",
+    "dawkins-carlisle-1976"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

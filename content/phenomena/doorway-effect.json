@@ -1,0 +1,71 @@
+{
+  "id": "doorway-effect",
+  "slug": "doorway-effect",
+  "name": "ドアウェイ効果",
+  "reading": "どあうぇいこうか",
+  "englishName": "Doorway effect",
+  "aliases": [
+    {
+      "name": "位置更新効果",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Location-updating effect",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "戸口効果",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "部屋を移動するなど場所の境目を越えると、直前まで覚えていたことを思い出しにくくなるとされる現象。",
+  "experience": "別の部屋に来たのに、何を取りに来たのか思い出せない。",
+  "categories": ["psychology", "cognition"],
+  "tags": ["memory", "everyday", "replication-debate"],
+  "classification": ["empirical-effect", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "効果を示した研究と、限られた条件でしか確認できなかった研究がある。[@mcfadyen-2021]"
+  },
+  "profile": {
+    "subject": "場所を移動する直前の情報の記憶",
+    "mechanism": "場面の区切りで、頭の中の状況が更新される"
+  },
+  "description": [
+    "台所に来た途端、用件を忘れる。この体験を、注意不足ではなく「場面の切り替わり」から説明しようとするのがドアウェイ効果です。扉そのものに特別な力があるのではなく、出来事の区切りになることが重要だと考えられています。"
+  ],
+  "examples": [
+    "寝室から居間へ移り、取りに来た物を思い出せない。戻ると思い出すこともある。",
+    "会議室を出た瞬間、伝えようとしていた用件が抜ける。"
+  ],
+  "mechanism": [
+    "人は出来事を場面ごとに区切って理解すると考えられています。新しい部屋に入ると今の状況を表す頭の中のモデルが更新され、前の場面の情報が使いにくくなる、という説明です。[@radvansky-copeland-2006]"
+  ],
+  "history": [
+    "ガブリエル・ラドヴァンスキーらが、仮想空間で物を運ぶ課題を使って2006年に報告しました。[@radvansky-copeland-2006] 2011年には実際の部屋でも同じ傾向が示されました。[@radvansky-2011]"
+  ],
+  "research": [
+    "2021年の研究は、仮想現実、映像、実際の移動を使った4つの実験を行い、扉を通ること自体が必ず忘却を招くわけではないと報告しました。[@mcfadyen-2021]"
+  ],
+  "conditions": [
+    "別のことを同時に覚えているなど、記憶に負荷がかかっている場合に現れやすい可能性がある。[@mcfadyen-2021]"
+  ],
+  "misconceptions": [
+    "元の部屋に戻れば必ず思い出せるとは限りません。最初の部屋に戻っても記憶が改善しなかった実験があります。[@radvansky-2011]"
+  ],
+  "limitations": [
+    "日常の「何をしに来たんだっけ」がすべてこの効果によるとは限りません。考え事や疲労でも起こります。"
+  ],
+  "relations": [
+    {
+      "targetId": "change-blindness",
+      "type": "related",
+      "note": "どちらも場面の切れ目が関わる。ドアウェイ効果は直前の情報の思い出しにくさ、変化盲は切れ目をはさんだ見た目の変化への気づきにくさを扱う。"
+    }
+  ],
+  "sources": ["mcfadyen-2021", "radvansky-copeland-2006", "radvansky-2011"],
+  "lastReviewedAt": "2026-12-22"
+}

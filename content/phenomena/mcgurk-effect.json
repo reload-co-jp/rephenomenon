@@ -1,0 +1,73 @@
+{
+  "id": "mcgurk-effect",
+  "slug": "mcgurk-effect",
+  "name": "マガーク効果",
+  "reading": "まがーくこうか",
+  "englishName": "McGurk effect",
+  "aliases": [
+    {
+      "name": "マクガーク効果",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "マガーク錯覚",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "McGurk illusion",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "口の動きと音声が食い違う映像を見ると、実際の音とは違う音が聞こえる現象。",
+  "experience": "口の動きを見ると聞こえる音が変わる。目を閉じると元に戻る。",
+  "categories": ["cognition", "neuroscience", "linguistics"],
+  "tags": ["illusion", "language", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "錯覚自体は広く確認されているが、強さは人や刺激、研究によって大きく異なる。[@alsius-2018]"
+  },
+  "profile": {
+    "subject": "話している人の声と口元",
+    "mechanism": "耳と目の情報が統合され、一つの音として知覚される"
+  },
+  "description": [
+    "たとえば「ba」という音声に「ga」と言う口の映像を重ねると、「da」のように聞こえることがあります。話し言葉の理解が耳だけで行われているのではなく、口の動きも使われていることを示します。"
+  ],
+  "examples": [
+    "吹き替え映像で、口の動きと合わないせりふが聞き取りにくい。",
+    "騒がしい場所では、相手の口元を見ると話が分かりやすい。視覚情報が音声の理解を助ける身近な例。"
+  ],
+  "mechanism": [
+    "脳は、音声と口の動きを同じ出来事から来た情報として統合すると考えられています。両者が矛盾すると、その中間などの音として知覚されることがあります。"
+  ],
+  "history": [
+    "1976年、ハリー・マガークとジョン・マクドナルドが「唇を聞き、声を見る」という題の論文で報告しました。[@mcgurk-macdonald-1976]"
+  ],
+  "research": [
+    "日本語話者に日本語の音節を提示した研究では、音がはっきり聞き取れる条件での効果は小さいものでした。[@sekiyama-tohkura-1991]"
+  ],
+  "conditions": [
+    "音声が聞き取りにくいほど、口の動きの影響を受けやすい。[@sekiyama-tohkura-1991]"
+  ],
+  "misconceptions": [
+    "誰でも必ず同じ音に聞こえるわけではありません。まったく錯覚を感じない人もいます。"
+  ],
+  "limitations": [
+    "マガーク効果の起こりやすさを、日常の視聴覚統合の能力の指標とすることには疑問が示されています。[@alsius-2018]"
+  ],
+  "relations": [
+    {
+      "targetId": "rubber-hand-illusion",
+      "type": "similar",
+      "note": "どちらも複数の感覚が統合される際に起こる錯覚で、マガーク効果は視覚と聴覚、ラバーハンド錯覚は視覚と触覚などの食い違いから生じる。",
+      "common": "異なる感覚の情報を一つにまとめる過程で起こる",
+      "difference": "マガーク効果は音の聞こえ方、ラバーハンド錯覚は体の一部だという感覚が変わる"
+    }
+  ],
+  "sources": ["alsius-2018", "mcgurk-macdonald-1976", "sekiyama-tohkura-1991"],
+  "lastReviewedAt": "2026-12-22"
+}

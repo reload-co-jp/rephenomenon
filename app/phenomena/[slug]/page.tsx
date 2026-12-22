@@ -1,0 +1,383 @@
+import Link from "next/link"
+import { Fragment, type ReactNode } from "react"
+import { AliasList } from "@/components/AliasList"
+import { Breadcrumb } from "@/components/Breadcrumb"
+import { CategoryBadge } from "@/components/CategoryBadge"
+import { JsonLd } from "@/components/JsonLd"
+import { PhenomenonComparison } from "@/components/PhenomenonComparison"
+import { RelatedArticles } from "@/components/RelatedArticles"
+import { RelatedPhenomena } from "@/components/RelatedPhenomena"
+import { RelationList } from "@/components/RelationList"
+import { RichText } from "@/components/RichText"
+import { SourceList } from "@/components/SourceList"
+import { TagList } from "@/components/TagList"
+import {
+  getArticlesFor,
+  getCategory,
+  getContent,
+  getOnwardPaths,
+  getPhenomenonBySlug,
+  getRelations,
+  getSources,
+  getTag,
+  toText,
+} from "@/lib/content"
+import type { RelationRole } from "@/lib/content/relations"
+import { classificationLabels, confidenceLabels } from "@/lib/content/schema"
+import { phenomenonJsonLd } from "@/lib/jsonLd"
+import { createMetadata, formatDate, paths } from "@/lib/site"
+import { styled } from "@/lib/styled"
+import { media, theme } from "@/lib/theme"
+
+type Props = { params: Promise<{ slug: string }> }
+
+export const dynamicParams = false
+export const generateStaticParams = () =>
+  getContent().phenomena.map(({ slug }) => ({ slug }))
+
+export const generateMetadata = async ({ params }: Props) => {
+  const phenomenon = getPhenomenonBySlug((await params).slug)
+  const { name, englishName, aliases, slug } = phenomenon
+  const otherNames = aliases
+    .filter(({ language }) => language === "ja")
+    .map((alias) => alias.name)
+  return createMetadata({
+    title: `${name}とは${englishName ? `（${englishName}）` : ""}`,
+    description: `${toText(phenomenon.summary)}${
+      otherNames.length > 0 ? `別名：${otherNames.join("、")}。` : ""
+    }`,
+    path: paths.phenomenon(slug),
+  })
+}
+
+const Entry = styled("header")`
+  padding-bottom: 2rem;
+  border-bottom: 1px solid ${theme.line};
+  & h1 {
+    display: table;
+    padding-inline: 0.15em;
+    margin-left: -0.15em;
+    background: linear-gradient(transparent 62%, ${theme.marker} 62%);
+    font-family: ${theme.heading};
+    font-size: clamp(2rem, 1.5rem + 2.4vw, 3rem);
+  }
+`
+
+const Names = styled("p")`
+  margin-top: 0.5rem;
+  color: ${theme.muted};
+  & span + span::before {
+    content: "｜";
+  }
+`
+
+const Summary = styled("p")`
+  max-width: ${theme.measure};
+  margin-block: 1.25rem;
+  font-size: 1.1875rem;
+`
+
+const Badges = styled("div")`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+`
+
+const Columns = styled("div")`
+  ${media.wide} {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 14rem;
+    gap: 4rem;
+  }
+`
+
+const Aside = styled("aside")`
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  ${media.wide} {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  & ol {
+    list-style: none;
+  }
+  & li a {
+    display: block;
+    padding-block: 0.25rem;
+    color: ${theme.ink};
+    text-decoration: none;
+  }
+  & li a:hover {
+    text-decoration: underline;
+  }
+  & h2 {
+    margin-bottom: 0.25rem;
+    font-size: 0.875rem;
+  }
+  & > nav {
+    ${media.wide} {
+      position: sticky;
+      top: 1.5rem;
+    }
+  }
+`
+
+const Block = styled("section")`
+  margin-top: 3rem;
+  & > h2 {
+    margin-bottom: 1rem;
+    font-family: ${theme.heading};
+    font-size: 1.5rem;
+  }
+  & > h3 {
+    margin: 1.75rem 0 0.75rem;
+    font-size: 1.0625rem;
+  }
+  & > p,
+  & > ul:not([class]) {
+    max-width: ${theme.measure};
+  }
+  & > p + p {
+    margin-top: 1.25em;
+  }
+  & > ul:not([class]) {
+    padding-left: 1.4em;
+  }
+  & > ul:not([class]) > li + li {
+    margin-top: 0.625em;
+  }
+`
+
+const Assessment = styled("dl")`
+  max-width: ${theme.measure};
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  background: ${theme.accentSoft};
+  border-radius: 4px;
+  font-size: 0.9375rem;
+  & dt {
+    font-size: 0.8125rem;
+    font-weight: 700;
+  }
+  & dd + dt {
+    margin-top: 0.75rem;
+  }
+`
+
+const relationSections: { id: string; title: string; roles: RelationRole[] }[] =
+  [
+    { id: "similar", title: "類似する現象", roles: ["similar"] },
+    {
+      id: "contrast",
+      title: "対比・混同されやすい現象",
+      roles: ["contrast", "confused-with"],
+    },
+    {
+      id: "hierarchy",
+      title: "上位・下位概念",
+      roles: ["broader", "narrower"],
+    },
+    {
+      id: "related",
+      title: "その他の関連現象",
+      roles: ["cause-effect", "caused-by", "related"],
+    },
+  ]
+
+const Page = async ({ params }: Props) => {
+  const phenomenon = getPhenomenonBySlug((await params).slug)
+  const { name, englishName, aliases, confidence } = phenomenon
+  const relations = getRelations(phenomenon.id)
+  const sourceIds = [
+    ...new Set([
+      ...phenomenon.sources,
+      ...relations.flatMap(({ sources }) => sources ?? []),
+    ]),
+  ]
+  const sources = getSources(sourceIds)
+  const articles = getArticlesFor(phenomenon.id)
+
+  const rich = (text: string) => <RichText text={text} sourceIds={sourceIds} />
+  const prose = (texts?: string[]) =>
+    texts?.map((text) => <p key={text}>{rich(text)}</p>)
+  const list = (texts?: string[]) =>
+    texts && (
+      <ul>
+        {texts.map((text) => (
+          <li key={text}>{rich(text)}</li>
+        ))}
+      </ul>
+    )
+
+  const comparable = relations.some(({ common, difference }) =>
+    Boolean(common && difference)
+  )
+  const sections: { id: string; title: string; body: ReactNode }[] = [
+    {
+      id: "examples",
+      title: "日常での具体例",
+      body: list(phenomenon.examples),
+    },
+    {
+      id: "description",
+      title: "詳しい説明",
+      body: prose(phenomenon.description),
+    },
+    {
+      id: "mechanism",
+      title: "発生する仕組み",
+      body: prose(phenomenon.mechanism),
+    },
+    {
+      id: "history",
+      title: "歴史・研究背景",
+      body: (phenomenon.history || phenomenon.research) && (
+        <>
+          {prose(phenomenon.history)}
+          {phenomenon.research && <h3>研究で分かっていること</h3>}
+          {prose(phenomenon.research)}
+        </>
+      ),
+    },
+    {
+      id: "conditions",
+      title: "成立条件・適用範囲",
+      body: list(phenomenon.conditions),
+    },
+    {
+      id: "misconceptions",
+      title: "誤解されやすい点",
+      body: list(phenomenon.misconceptions),
+    },
+    {
+      id: "limitations",
+      title: "限界・異論",
+      body: list(phenomenon.limitations),
+    },
+    {
+      id: "aliases",
+      title: "別名・関連用語",
+      body: aliases.length > 0 && <AliasList aliases={aliases} />,
+    },
+    ...relationSections.map(({ id, title, roles }) => {
+      const members = relations.filter(({ role }) => roles.includes(role))
+      return {
+        id,
+        title,
+        body: members.length > 0 && (
+          <RelationList relations={members} sourceIds={sourceIds} />
+        ),
+      }
+    }),
+    {
+      id: "comparison",
+      title: "違いを比べる",
+      body: comparable && (
+        <PhenomenonComparison phenomenon={phenomenon} relations={relations} />
+      ),
+    },
+    {
+      id: "articles",
+      title: "この現象が登場する読み物",
+      body: articles.length > 0 && <RelatedArticles articles={articles} />,
+    },
+    {
+      id: "onward",
+      title: "さらに先の現象へ",
+      body: getOnwardPaths(phenomenon.id).length > 0 && (
+        <RelatedPhenomena phenomenonId={phenomenon.id} />
+      ),
+    },
+    {
+      id: "sources",
+      title: "参考文献・出典",
+      body: <SourceList sources={sources} />,
+    },
+  ].filter(({ body }) => body)
+
+  return (
+    <article>
+      <JsonLd
+        data={phenomenonJsonLd(phenomenon, toText(phenomenon.summary), sources)}
+      />
+      <Breadcrumb
+        items={[
+          { name: "現象辞典", path: "/phenomena/" },
+          { name, path: paths.phenomenon(phenomenon.slug) },
+        ]}
+      />
+      <Entry>
+        <h1>{name}</h1>
+        <Names>
+          {englishName && <span lang="en">{englishName}</span>}
+          {aliases
+            .filter(({ language }) => language === "ja")
+            .slice(0, 3)
+            .map((alias) => (
+              <span key={alias.name}>{alias.name}</span>
+            ))}
+        </Names>
+        <Summary>{rich(phenomenon.summary)}</Summary>
+        <Badges>
+          {phenomenon.categories.map((slug) => (
+            <CategoryBadge
+              key={slug}
+              slug={slug}
+              name={getCategory(slug).name}
+            />
+          ))}
+        </Badges>
+        {phenomenon.tags.length > 0 && (
+          <TagList tags={phenomenon.tags.map(getTag)} />
+        )}
+      </Entry>
+      <Columns>
+        <Aside>
+          <nav aria-label="目次">
+            <h2>目次</h2>
+            <ol>
+              {sections.map(({ id, title }) => (
+                <li key={id}>
+                  <a href={`#${id}`}>{title}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </Aside>
+        <div>
+          <Assessment>
+            <dt>概念の分類</dt>
+            <dd>
+              {phenomenon.classification
+                .map((value) => classificationLabels[value])
+                .join("、")}
+            </dd>
+            <dt>情報の確実性</dt>
+            <dd>
+              {confidenceLabels[confidence.level]}
+              {confidence.note && <>。{rich(confidence.note)}</>}
+            </dd>
+            <dt>最終確認日</dt>
+            <dd>
+              <time dateTime={phenomenon.lastReviewedAt}>
+                {formatDate(phenomenon.lastReviewedAt)}
+              </time>
+              {"（"}
+              <Link href="/about/editorial-policy/">編集方針</Link>
+              {"）"}
+            </dd>
+          </Assessment>
+          {sections.map(({ id, title, body }) => (
+            <Block key={id} id={id}>
+              <h2>{title}</h2>
+              <Fragment>{body}</Fragment>
+            </Block>
+          ))}
+        </div>
+      </Columns>
+    </article>
+  )
+}
+
+export default Page

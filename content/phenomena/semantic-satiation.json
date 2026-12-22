@@ -1,0 +1,66 @@
+{
+  "id": "semantic-satiation",
+  "slug": "semantic-satiation",
+  "name": "意味飽和",
+  "reading": "いみほうわ",
+  "englishName": "Semantic satiation",
+  "aliases": [
+    {
+      "name": "意味的飽和",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ゲシュタルト崩壊",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "文字や形のまとまりが失われて見える現象を指す語で、意味飽和とは厳密には異なるが、日常では同じ体験を指して使われることが多い。"
+    }
+  ],
+  "summary": "同じ言葉を繰り返し見たり口にしたりするうちに、一時的に意味が感じられなくなる現象。",
+  "experience": "「お」を何度も書いていたら、こんな字だったか不安になった。",
+  "categories": ["linguistics", "cognition", "psychology"],
+  "tags": ["language", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "体験は広く知られ、実験でも処理の遅れが示されているが、仕組みは研究途上にある。"
+  },
+  "profile": {
+    "subject": "繰り返し見聞きした言葉",
+    "mechanism": "言葉と意味の結びつきが、反復によって一時的に弱まる"
+  },
+  "description": [
+    "「りんご、りんご、りんご……」と唱え続けると、やがてただの音の並びのように感じられます。言葉を知らなくなったわけではなく、しばらくすると元に戻ります。"
+  ],
+  "examples": [
+    "同じ漢字を何十回も書き取りするうちに、正しい形か分からなくなる。",
+    "商品名の候補を検討し続けて、良いのか悪いのか判断できなくなる。"
+  ],
+  "mechanism": [
+    "文字の処理でも意味の処理でもなく、文字と意味の結びつきが反復によって弱まるという説明があり、それを支持する実験が報告されています。[@tian-huber-2010]"
+  ],
+  "history": [
+    "1907年には、言葉を長く見つめると連想する力が失われるという報告がありました。[@severance-washburn-1907]"
+  ],
+  "research": [
+    "1990年の実験では、カテゴリー名を30回繰り返すと、3回の場合に比べて、そのカテゴリーに関する判断が遅くなりました。[@smith-klein-1990]"
+  ],
+  "misconceptions": [
+    "記憶障害や失読の兆候を意味するものではありません。健康な人に起こる一時的な体験です。"
+  ],
+  "limitations": [
+    "疲労や飽き、文字の見え方の変化と、意味の処理の変化を分けて調べるのは簡単ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "mere-exposure-effect",
+      "type": "contrast",
+      "note": "繰り返しによって、意味飽和では意味が感じにくくなり、単純接触効果では好ましさが増す。",
+      "common": "同じものに繰り返し触れることで、感じ方が変わる",
+      "difference": "意味飽和は短時間の集中的な反復で意味が薄れ、単純接触効果は反復で好意が高まる"
+    }
+  ],
+  "sources": ["tian-huber-2010", "severance-washburn-1907", "smith-klein-1990"],
+  "lastReviewedAt": "2026-12-22"
+}

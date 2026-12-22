@@ -1,0 +1,69 @@
+{
+  "id": "observer-effect-physics",
+  "slug": "observer-effect-physics",
+  "name": "観測者効果",
+  "reading": "かんそくしゃこうか",
+  "englishName": "Observer effect (physics)",
+  "aliases": [
+    {
+      "name": "観察者効果",
+      "type": "synonym",
+      "language": "ja",
+      "ambiguous": true,
+      "note": "物理学で、測定が対象の状態を変えることを指す場合。"
+    },
+    {
+      "name": "Observer effect",
+      "type": "english-name",
+      "language": "en",
+      "ambiguous": true
+    },
+    {
+      "name": "測定の反作用",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "測定するための作用によって、測ろうとしている対象の状態が変わってしまうこと。",
+  "experience": "タイヤの空気圧を測ると、少しだけ空気が抜ける。",
+  "categories": ["physics"],
+  "tags": ["nature-observation", "data"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "物理的な測定の対象",
+    "mechanism": "測定器と対象の間で、エネルギーなどがやり取りされる"
+  },
+  "description": [
+    "何かを測るには、対象と何らかの形で作用し合う必要があります。冷たい温度計を少量の湯に入れれば湯の温度が下がるように、日常の測定でも影響は生じます。原子や電子のように小さなものを扱うときには、この影響が無視できなくなります。"
+  ],
+  "examples": [
+    "温度計を入れたことで、少量の湯の温度がわずかに下がる。",
+    "電圧計をつなぐと、回路に流れる電流がわずかに変わる。"
+  ],
+  "mechanism": [
+    "測定器が対象から信号を受け取るとき、対象にも作用が及びます。日常の測定では、工夫によって影響を小さくできます。量子力学では、情報を得ることと状態を乱すことの間に原理的な関係があります。"
+  ],
+  "history": [
+    "1927年、ヴェルナー・ハイゼンベルクは、電子の位置を光で測ると運動量が乱されるという思考実験を用いて、不確定性関係を論じました。[@heisenberg-1927]"
+  ],
+  "research": [
+    "2003年、小澤正直は、測定の誤差と乱れの関係を表す新しい不等式を示しました。[@ozawa-2003] 2012年には中性子のスピンを使った実験で、この関係が検証されました。[@erhart-2012]"
+  ],
+  "misconceptions": [
+    "「人が見るだけで現実が変わる」という意味ではありません。必要なのは物理的な相互作用で、人の意識ではありません。",
+    "不確定性原理と同じものではありません。不確定性関係には、測定による乱れだけでなく、量子状態そのものが持つばらつきについての関係も含まれます。[@sep-uncertainty]"
+  ],
+  "limitations": [
+    "量子力学における測定をどう解釈するかには、複数の立場があり、議論が続いています。"
+  ],
+  "sources": [
+    "heisenberg-1927",
+    "ozawa-2003",
+    "erhart-2012",
+    "sep-uncertainty"
+  ],
+  "lastReviewedAt": "2026-12-22"
+}

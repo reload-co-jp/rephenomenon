@@ -1,0 +1,64 @@
+{
+  "id": "inattentional-blindness",
+  "slug": "inattentional-blindness",
+  "name": "非注意性盲目",
+  "reading": "ひちゅういせいもうもく",
+  "englishName": "Inattentional blindness",
+  "aliases": [
+    {
+      "name": "不注意盲",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "非注意性盲",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "見えないゴリラ",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "代表的な実験の内容にちなむ通称。"
+    }
+  ],
+  "summary": "別のことに注意を集中していると、はっきり見える位置にある予想外のものに気づけない現象。",
+  "experience": "スマホの地図に集中していて、目の前の友人に気づかなかった。",
+  "categories": ["cognition", "psychology"],
+  "tags": ["attention", "vision", "perception"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "注意を向けていない、予想外のもの",
+    "mechanism": "課題に注意が使われ、それ以外の情報が意識に上らない"
+  },
+  "description": [
+    "視線が向いていることと、気づいていることは同じではありません。何かを数える、探すといった課題に集中していると、普段なら見逃すはずのない目立つものさえ意識に上らないことがあります。"
+  ],
+  "examples": [
+    "電話をしながら歩いていて、道端の大きな看板を覚えていない。",
+    "文書の数字だけを確認していて、見出しの誤字を見落とす。"
+  ],
+  "mechanism": [
+    "意識的な知覚には注意が必要だという考え方で説明されます。課題が難しいほど、また予想外のものが注目している対象と似ていないほど、気づきにくくなります。[@simons-chabris-1999]"
+  ],
+  "history": [
+    "アリエン・マックとアーヴィン・ロックが研究を進め、1998年に同名の書籍を出版しました。[@mack-rock-1998] 翌年、ダニエル・シモンズとクリストファー・チャブリスは、バスケットボールのパスを数える人がゴリラの着ぐるみを見落とす実験を発表しました。[@simons-chabris-1999]"
+  ],
+  "research": [
+    "肺の画像からしこりを探していた放射線科医24人のうち83%が、画像に加えられたゴリラの絵に気づきませんでした。見落とした人の多くは、その位置に視線を向けていました。[@drew-2013]"
+  ],
+  "conditions": [
+    "注意を必要とする課題を行っていること、対象が予想外であること。"
+  ],
+  "misconceptions": [
+    "専門家なら防げるとは限りません。専門分野の課題でも起こることが示されています。[@drew-2013]"
+  ],
+  "limitations": [
+    "「気づかなかった」という報告には、気づいたがすぐ忘れた場合が含まれる可能性があります。"
+  ],
+  "sources": ["simons-chabris-1999", "mack-rock-1998", "drew-2013"],
+  "lastReviewedAt": "2026-12-22"
+}
