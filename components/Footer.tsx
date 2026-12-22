@@ -53,6 +53,9 @@ export const Footer: FC = () => (
             <Link href="/about/references/">参考文献・出典について</Link>
           </li>
           <li>
+            <Link href="/about/privacy/">プライバシーポリシー</Link>
+          </li>
+          <li>
             <a href="https://reload.co.jp/">運営会社</a>
           </li>
         </ul>
