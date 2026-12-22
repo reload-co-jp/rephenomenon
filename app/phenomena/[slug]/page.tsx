@@ -3,6 +3,7 @@ import { Fragment, type ReactNode } from "react"
 import { AliasList } from "@/components/AliasList"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { CategoryBadge } from "@/components/CategoryBadge"
+import { InArticleAd } from "@/components/InArticleAd"
 import { JsonLd } from "@/components/JsonLd"
 import { PhenomenonComparison } from "@/components/PhenomenonComparison"
 import { RelatedArticles } from "@/components/RelatedArticles"
@@ -343,10 +344,18 @@ const Page = async ({ params }: Props) => {
         </dd>
       </Assessment>
       {sections.map(({ id, title, body }) => (
-        <Block key={id} id={id}>
-          <h2>{title}</h2>
-          <Fragment>{body}</Fragment>
-        </Block>
+        <Fragment key={id}>
+          <Block id={id}>
+            <h2>{title}</h2>
+            <Fragment>{body}</Fragment>
+          </Block>
+          {/* 現象の要点を読み終えたところで、話題が切り替わる位置に置く */}
+          {id === "description" && (
+            <div style={{ marginTop: "3rem" }}>
+              <InArticleAd />
+            </div>
+          )}
+        </Fragment>
       ))}
     </article>
   )
