@@ -5,7 +5,6 @@ import { styled } from "@/lib/styled"
 import { theme } from "@/lib/theme"
 
 const List = styled("ol")`
-  max-width: ${theme.measure};
   padding-left: 2em;
   font-size: 0.9375rem;
   line-height: 1.7;

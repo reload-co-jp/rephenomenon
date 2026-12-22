@@ -27,7 +27,7 @@ import { classificationLabels, confidenceLabels } from "@/lib/content/schema"
 import { phenomenonJsonLd } from "@/lib/jsonLd"
 import { createMetadata, formatDate, paths } from "@/lib/site"
 import { styled } from "@/lib/styled"
-import { media, theme } from "@/lib/theme"
+import { theme } from "@/lib/theme"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -72,7 +72,6 @@ const Names = styled("p")`
 `
 
 const Summary = styled("p")`
-  max-width: ${theme.measure};
   margin-block: 1.25rem;
   font-size: 1.1875rem;
 `
@@ -84,42 +83,26 @@ const Badges = styled("div")`
   margin-bottom: 0.75rem;
 `
 
-const Columns = styled("div")`
-  ${media.wide} {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 14rem;
-    gap: 4rem;
-  }
-`
-
-const Aside = styled("aside")`
+const Contents = styled("nav")`
   margin-top: 2rem;
-  font-size: 0.875rem;
-  ${media.wide} {
-    grid-column: 2;
-    grid-row: 1;
-  }
-  & ol {
-    list-style: none;
-  }
-  & li a {
-    display: block;
-    padding-block: 0.25rem;
-    color: ${theme.ink};
-    text-decoration: none;
-  }
-  & li a:hover {
-    text-decoration: underline;
-  }
+  font-size: 0.9375rem;
   & h2 {
     margin-bottom: 0.25rem;
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
   }
-  & > nav {
-    ${media.wide} {
-      position: sticky;
-      top: 1.5rem;
-    }
+  & ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 0 1.5rem;
+    list-style: none;
+  }
+  & a {
+    display: block;
+    padding-block: 0.25rem;
+    text-decoration: none;
+  }
+  & a:hover {
+    text-decoration: underline;
   }
 `
 
@@ -134,10 +117,6 @@ const Block = styled("section")`
     margin: 1.75rem 0 0.75rem;
     font-size: 1.0625rem;
   }
-  & > p,
-  & > ul:not([class]) {
-    max-width: ${theme.measure};
-  }
   & > p + p {
     margin-top: 1.25em;
   }
@@ -150,7 +129,6 @@ const Block = styled("section")`
 `
 
 const Assessment = styled("dl")`
-  max-width: ${theme.measure};
   margin-top: 2rem;
   padding: 1rem 1.25rem;
   background: ${theme.accentSoft};
@@ -332,50 +310,44 @@ const Page = async ({ params }: Props) => {
           <TagList tags={phenomenon.tags.map(getTag)} />
         )}
       </Entry>
-      <Columns>
-        <Aside>
-          <nav aria-label="目次">
-            <h2>目次</h2>
-            <ol>
-              {sections.map(({ id, title }) => (
-                <li key={id}>
-                  <a href={`#${id}`}>{title}</a>
-                </li>
-              ))}
-            </ol>
-          </nav>
-        </Aside>
-        <div>
-          <Assessment>
-            <dt>概念の分類</dt>
-            <dd>
-              {phenomenon.classification
-                .map((value) => classificationLabels[value])
-                .join("、")}
-            </dd>
-            <dt>情報の確実性</dt>
-            <dd>
-              {confidenceLabels[confidence.level]}
-              {confidence.note && <>。{rich(confidence.note)}</>}
-            </dd>
-            <dt>最終確認日</dt>
-            <dd>
-              <time dateTime={phenomenon.lastReviewedAt}>
-                {formatDate(phenomenon.lastReviewedAt)}
-              </time>
-              {"（"}
-              <Link href="/about/editorial-policy/">編集方針</Link>
-              {"）"}
-            </dd>
-          </Assessment>
-          {sections.map(({ id, title, body }) => (
-            <Block key={id} id={id}>
-              <h2>{title}</h2>
-              <Fragment>{body}</Fragment>
-            </Block>
+      <Contents aria-label="目次">
+        <h2>目次</h2>
+        <ol>
+          {sections.map(({ id, title }) => (
+            <li key={id}>
+              <a href={`#${id}`}>{title}</a>
+            </li>
           ))}
-        </div>
-      </Columns>
+        </ol>
+      </Contents>
+      <Assessment>
+        <dt>概念の分類</dt>
+        <dd>
+          {phenomenon.classification
+            .map((value) => classificationLabels[value])
+            .join("、")}
+        </dd>
+        <dt>情報の確実性</dt>
+        <dd>
+          {confidenceLabels[confidence.level]}
+          {confidence.note && <>。{rich(confidence.note)}</>}
+        </dd>
+        <dt>最終確認日</dt>
+        <dd>
+          <time dateTime={phenomenon.lastReviewedAt}>
+            {formatDate(phenomenon.lastReviewedAt)}
+          </time>
+          {"（"}
+          <Link href="/about/editorial-policy/">編集方針</Link>
+          {"）"}
+        </dd>
+      </Assessment>
+      {sections.map(({ id, title, body }) => (
+        <Block key={id} id={id}>
+          <h2>{title}</h2>
+          <Fragment>{body}</Fragment>
+        </Block>
+      ))}
     </article>
   )
 }

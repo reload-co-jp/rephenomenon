@@ -15,6 +15,13 @@ const Anchor: FC<ComponentProps<"a">> = ({ href = "", children, ...props }) =>
     </a>
   )
 
+/** 狭い画面では表だけを横スクロールさせる */
+const Table: FC<ComponentProps<"table">> = (props) => (
+  <div style={{ overflowX: "auto" }}>
+    <table {...props} />
+  </div>
+)
+
 /** MDX本文で <Term id="現象ID" /> と <Cite id="出典ID" /> を使えるようにする */
 export const MdxContent = async ({ article }: { article: Article }) => {
   const { default: Content } = await evaluate(article.body, {
@@ -25,6 +32,7 @@ export const MdxContent = async ({ article }: { article: Article }) => {
     <Content
       components={{
         a: Anchor,
+        table: Table,
         Term: ({ id, children }: { id: string; children?: string }) => (
           <TermLink id={id} label={children} />
         ),

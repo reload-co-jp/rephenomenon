@@ -15,7 +15,6 @@ export const theme = {
   marker: "var(--marker)",
   heading: mincho,
   width: "68rem",
-  measure: "42rem",
 } as const
 
 /** @media の条件にはCSS変数を使えないため、定数で共有する */
@@ -28,29 +27,16 @@ export const globalCss = `
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
 :root {
-  color-scheme: light dark;
-  --bg: #f5f7f6;
+  color-scheme: light;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --ink: #17231f;
-  --muted: #56645f;
-  --line: #d5ddd9;
-  --accent: #0c5c4c;
-  --accent-soft: #e2efea;
+  --ink: #1d2b28;
+  --muted: #566865;
+  --line: #d3e6e1;
+  --accent: #007a6c;
+  --accent-soft: #e6f8f3;
   --on-accent: #ffffff;
-  --marker: #f7e36b;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #111917;
-    --surface: #18221f;
-    --ink: #e6ece9;
-    --muted: #9fb0a9;
-    --line: #2e3c37;
-    --accent: #7fd1b9;
-    --accent-soft: #1f342d;
-    --on-accent: #0c1a16;
-    --marker: #6b5f12;
-  }
+  --marker: #ffe84a;
 }
 html { scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
 body {
