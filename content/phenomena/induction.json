@@ -1,0 +1,71 @@
+{
+  "id": "induction",
+  "slug": "induction",
+  "name": "帰納法",
+  "reading": "きのうほう",
+  "englishName": "Inductive reasoning",
+  "aliases": [
+    {
+      "name": "帰納",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "帰納的推論",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "帰納推理",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "個々の観察や事例から、まだ見ていない場合にも当てはまりそうな、一般的な結論を導く推論。",
+  "experience": "「この店は、いつ行ってもおいしい。次もきっとおいしい」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument", "statistics"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "日常と科学で広く使われる推論。その根拠をどう説明するかは、哲学で議論が続いている。[@sep-induction-problem]"
+  },
+  "profile": {
+    "subject": "観察した事例と、まだ見ていない事例",
+    "mechanism": "観察した範囲の規則性を、範囲の外へ広げる"
+  },
+  "description": [
+    "前提がすべて正しくても、結論が必ず正しいとは限りません。結論は「おそらく」という形になります。その代わり、前提に含まれていなかったことまで予測できます。[@wikipedia-inductive-reasoning]",
+    "例の数が十分か、全体をよく表しているかによって、結論の確かさが変わります。[@wikipedia-inductive-reasoning]"
+  ],
+  "examples": [
+    "一部の人への調査から、全体の傾向を推定する。",
+    "これまで毎朝、日が昇ったことから、明日も昇ると考える。"
+  ],
+  "history": [
+    "18世紀の哲学者デイヴィッド・ヒュームは1739年の『人間本性論』で、観察したことからまだ観察していないことを推測する根拠を問いました。「これまで帰納が役立ったから、今後も役立つ」と答えると、帰納の正しさを帰納で示す[[begging-the-question]]になります。この問いは「帰納の問題」と呼ばれています。[@sep-induction-problem]"
+  ],
+  "misconceptions": [
+    "数学で使う[[mathematical-induction]]は、名前に「帰納」とつきますが、結論が必ず正しくなる演繹的な証明の方法です。[@wikipedia-mathematical-induction]"
+  ],
+  "relations": [
+    {
+      "targetId": "hasty-generalization",
+      "type": "confused-with",
+      "note": "どちらも一部の例から全体について述べる。帰納法は例の数や偏りに応じて結論の確かさを加減し、早まった一般化は足りない例から言い切ってしまう。",
+      "common": "個々の例から一般的な結論を導く",
+      "difference": "帰納法は根拠に見合う強さで結論し、早まった一般化は根拠が足りないまま断定する"
+    },
+    {
+      "targetId": "raven-paradox",
+      "type": "related",
+      "note": "ヘンペルのカラスは、どのような観察が一般的な説を支持するのかという、帰納法の難しさを示す問題。"
+    }
+  ],
+  "sources": [
+    "sep-induction-problem",
+    "wikipedia-inductive-reasoning",
+    "wikipedia-mathematical-induction"
+  ],
+  "lastReviewedAt": "2026-12-23"
+}

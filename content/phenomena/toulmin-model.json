@@ -1,0 +1,70 @@
+{
+  "id": "toulmin-model",
+  "slug": "toulmin-model",
+  "name": "トゥールミン・モデル",
+  "reading": "とぅーるみんもでる",
+  "englishName": "Toulmin model",
+  "aliases": [
+    {
+      "name": "トゥールミンロジック",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "トゥルミンモデル",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Toulmin model of argumentation",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "主張、根拠、論拠などの要素に分けて、議論の組み立てを整理し、確かめるための枠組み。",
+  "experience": "「だから何？」「なぜそう言える？」と聞かれ、言葉に詰まる。",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["argument", "communication", "work"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "議論の分析や教育で広く使われる。哲学者よりも、修辞学やコミュニケーションの分野で評価された。[@wikipedia-toulmin]"
+  },
+  "profile": {
+    "subject": "議論を組み立てる要素",
+    "mechanism": "根拠と主張をつなぐ理由を、はっきり示す"
+  },
+  "description": [
+    "中心となるのは三つの要素です。「主張」は伝えたい結論、「根拠」はそれを支える事実、「論拠」は、その事実からなぜ主張が言えるのかという理由です。[@wikipedia-toulmin]",
+    "必要に応じて、論拠を支える「裏づけ」、「おそらく」のように確かさを示す「限定」、当てはまらない場合を示す「反駁」を加え、全部で六つの要素になります。[@wikipedia-toulmin]"
+  ],
+  "examples": [
+    "「ハリーはバミューダで生まれた」が根拠、「ハリーは英国民だ」が主張です。二つをつなぐ「バミューダで生まれた人は、英国民になる」が論拠にあたります。[@wikipedia-toulmin]",
+    "「傘を持っていこう（主張）。空が暗い（根拠）。空が暗いと雨が降りやすい（論拠）」"
+  ],
+  "history": [
+    "英国出身の哲学者スティーヴン・トゥールミンが、1958年の著書『議論の技法』で示しました。伝統的な論理学では、実際の議論をうまく扱えないと考えたためです。英国の哲学者には不評でしたが、米国の修辞学者に高く評価されて広まりました。[@wikipedia-toulmin]"
+  ],
+  "conditions": [
+    "意見が食い違うとき、根拠となる事実が違うのか、論拠が違うのかを分けて考えると、話し合うべき点が見つかりやすくなります。"
+  ],
+  "limitations": [
+    "主張から始まるため、その前にある「そもそも何を問うているのか」を十分に扱えない、という批判があります。[@wikipedia-toulmin]"
+  ],
+  "relations": [
+    {
+      "targetId": "syllogism",
+      "type": "similar",
+      "note": "どちらも結論を支える組み立てを示す。三段論法は形の正しさを確かめ、トゥールミン・モデルは、例外や確かさの程度も含む日常の議論を整理する。",
+      "common": "前提と結論のつながりを明らかにする",
+      "difference": "三段論法は必ず成り立つ結論を扱い、トゥールミン・モデルは条件つきの結論も扱う"
+    },
+    {
+      "targetId": "begging-the-question",
+      "type": "related",
+      "note": "トゥールミン・モデルで根拠と主張を書き分けると、根拠が主張の言い換えになっている循環論法に気づきやすくなる。"
+    }
+  ],
+  "sources": ["wikipedia-toulmin"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "deduction",
+  "slug": "deduction",
+  "name": "演繹法",
+  "reading": "えんえきほう",
+  "englishName": "Deductive reasoning",
+  "aliases": [
+    {
+      "name": "演繹",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "演繹的推論",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "演繹推理",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Deduction",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "前提が正しければ結論も必ず正しくなるように、前提から結論を導く推論。",
+  "experience": "「20歳未満は買えない。彼は18歳。だから買えない」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "論理学の基本となる推論として確立している。[@wikipedia-deductive-reasoning]"
+  },
+  "profile": {
+    "subject": "前提と結論のつながり",
+    "mechanism": "前提に含まれる内容を、結論として取り出す"
+  },
+  "description": [
+    "「すべての人は死ぬ」「ソクラテスは人である」を認めると、「ソクラテスは死ぬ」を否定することはできません。前提がどちらも正しいのに結論だけが誤り、という場合がありえないとき、その推論は「妥当」と呼ばれます。[@wikipedia-deductive-reasoning]",
+    "推論が妥当で、前提もすべて正しいとき、その議論は「健全」と呼ばれます。[@wikipedia-deductive-reasoning]"
+  ],
+  "examples": [
+    "「この切符は当日限り有効だ。これは昨日の切符だ。だから、今日は使えない」",
+    "数学の証明や、規則を個別の場面に当てはめる判断。"
+  ],
+  "misconceptions": [
+    "筋が通っていれば結論も正しい、とは限りません。前提が誤っていれば、妥当な推論からも誤った結論が出ます。"
+  ],
+  "limitations": [
+    "結論は前提に含まれていた内容を超えないので、演繹だけでは、前提が正しいかどうかは分かりません。前提そのものは、観察や[[induction]]など、別の方法で確かめる必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "induction",
+      "type": "contrast",
+      "note": "演繹法は前提から必ず成り立つ結論を導き、帰納法は個々の例から、おそらく成り立つ一般的な結論を導く。",
+      "common": "前提から結論を導く推論",
+      "difference": "演繹法は結論の正しさを保証し、帰納法は保証しない代わりに新しい知識を広げる"
+    },
+    {
+      "targetId": "syllogism",
+      "type": "narrower",
+      "note": "三段論法は、二つの前提から結論を導く、演繹法の代表的な形。"
+    },
+    {
+      "targetId": "reductio-ad-absurdum",
+      "type": "narrower",
+      "note": "背理法は、仮定から矛盾を導いてその仮定を否定する、演繹的な論法の一つ。"
+    }
+  ],
+  "sources": ["wikipedia-deductive-reasoning"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -19,7 +19,7 @@
   "summary": "ある主張を仮に正しいとすると矛盾や不合理な結論に行き着くことを示して、その主張を否定する論法。",
   "experience": "「全員が遅刻してもいいなら、授業はいつ始まるの？」",
   "categories": ["philosophy", "mathematics-statistics"],
-  "tags": ["communication"],
+  "tags": ["argument", "communication"],
   "classification": ["academic-concept"],
   "confidence": {
     "level": "established",

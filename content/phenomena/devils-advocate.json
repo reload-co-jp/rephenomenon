@@ -1,0 +1,80 @@
+{
+  "id": "devils-advocate",
+  "slug": "devils-advocate",
+  "name": "悪魔の代弁者",
+  "reading": "あくまのだいべんしゃ",
+  "englishName": "Devil's advocate",
+  "aliases": [
+    {
+      "name": "デビルズ・アドボケイト",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "悪魔の代言人",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Advocatus diaboli",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "議論を深めるために、自分の本心とは関係なく、あえて反対の立場から意見を述べる人。また、その役割。",
+  "experience": "「あえて反対の立場で言うけど、失敗したらどうする？」",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["argument", "communication", "work"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "話し合いの手法として広く知られる。ただし、本心から反対する人がいる場合に比べて、効果は小さいとする研究がある。[@nemeth-2001]"
+  },
+  "profile": {
+    "subject": "まとまりかけている意見",
+    "mechanism": "反対する役割を決めて、見落としを探す"
+  },
+  "description": [
+    "反対する役割を決めておくと、個人への攻撃と受け取られにくくなり、反対意見を言いやすくなると期待されます。"
+  ],
+  "examples": [
+    "新しい企画の会議で、一人が「失敗するとしたら理由は何か」を挙げる係になる。"
+  ],
+  "history": [
+    "カトリック教会で、聖人に加える候補者を審査する際、あえて疑いの目を向け、反対の証拠を挙げた役職の通称に由来します。役職は1587年に設けられ、1983年に権限が縮小されました。[@wikipedia-devils-advocate]"
+  ],
+  "experiments": [
+    {
+      "title": "演じた反対と、本心からの反対",
+      "period": "2001年",
+      "method": "集団の中に、本心から反対する少数派がいる場合と、反対役を割り当てられた人がいる場合を比べました。反対役については、本人の実際の意見が分かっているかどうかも変えました。",
+      "result": "本心からの少数派がいる場合の方が、どの反対役の場合よりも、解決策の量と質の面で優れていました。著者らは、本物の反対の効果は、役割を演じるだけでは再現しにくいとしています。",
+      "sources": ["nemeth-2001"]
+    }
+  ],
+  "misconceptions": [
+    "反対役を置けば十分だとは限りません。実際に異なる意見をもつ人が、安心して発言できることも大切です。",
+    "相手を困らせるために反対し続けることは、本来の役割ではありません。検討を深めるための反対だと、先に伝えておくと誤解を防げます。"
+  ],
+  "relations": [
+    {
+      "targetId": "groupthink",
+      "type": "contrast",
+      "note": "悪魔の代弁者は、あえて反対意見を出して検討を深める役割で、反対意見が出なくなる集団思考への対策として挙げられる。",
+      "common": "集団で決めるときの、反対意見の扱いに関わる",
+      "difference": "悪魔の代弁者は反対意見を意図して作り、集団思考では反対意見が抑えられる"
+    },
+    {
+      "targetId": "principle-of-charity",
+      "type": "related",
+      "note": "寛容の原理は相手の主張を最も強い形で受け止め、悪魔の代弁者は、自分が賛成していない立場をあえて擁護する。"
+    },
+    {
+      "targetId": "abilene-paradox",
+      "type": "related",
+      "note": "誰も望まない結論に全員が賛成してしまうアビリーンのパラドックスでは、悪魔の代弁者が、本音を確かめるきっかけになりうる。"
+    }
+  ],
+  "sources": ["nemeth-2001", "wikipedia-devils-advocate"],
+  "lastReviewedAt": "2026-12-23"
+}

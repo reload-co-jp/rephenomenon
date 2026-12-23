@@ -1,0 +1,60 @@
+{
+  "id": "falsifiability",
+  "slug": "falsifiability",
+  "name": "反証可能性",
+  "reading": "はんしょうかのうせい",
+  "englishName": "Falsifiability",
+  "aliases": [
+    {
+      "name": "Refutability",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "どのような観察があれば誤りだと分かるかを、示せること。科学的な主張の条件として提案された。",
+  "experience": "「何が起きたら、その説は間違いだと認めますか？」",
+  "categories": ["philosophy", "information-science"],
+  "tags": ["argument", "data"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "科学と非科学を分ける基準として影響が大きいが、それだけで線を引けるかには議論がある。[@sep-popper]"
+  },
+  "profile": {
+    "subject": "科学的な理論や仮説",
+    "mechanism": "起こってはならないことを、あらかじめ明らかにする"
+  },
+  "description": [
+    "「すべての白鳥は白い」と確かめるには、すべての白鳥を見なければなりません。しかし、黒い白鳥が一羽見つかれば、誤りだと分かります。この非対称な関係が、考え方の土台になっています。[@wikipedia-falsifiability]",
+    "何が起きても説明できてしまう理論は、一見すると強力ですが、何も予測していないことになります。"
+  ],
+  "examples": [
+    "「明日の正午に、この場所で雨が降る」は反証できます。「明日は雨が降るか、降らないかのどちらかだ」は、何が起きても間違いになりません。"
+  ],
+  "history": [
+    "哲学者カール・ポパーが、1934年の著書『科学的発見の論理』で示しました。[@wikipedia-falsifiability] 若いころのポパーは、外れれば理論全体が崩れるような予測をするアインシュタインの理論と、どのような事例にも合うように見える精神分析などの理論との違いに、強い印象を受けました。[@sep-popper]"
+  ],
+  "misconceptions": [
+    "「反証可能」は「誤っている」という意味ではありません。誤りなら誤りと分かる形をしている、という意味です。",
+    "反証できない主張に、価値がないわけでもありません。道徳や数学、芸術についての主張は、別の方法で検討されます。"
+  ],
+  "limitations": [
+    "予測が外れても、理論ではなく、測定の誤りや、計算に使ったほかの前提が原因かもしれません。ポパーも、論理の上で反証できることと、実際に理論を捨てる判断とを区別しています。[@sep-popper]"
+  ],
+  "relations": [
+    {
+      "targetId": "russells-teapot",
+      "type": "related",
+      "note": "ラッセルのティーポットは、反証できない主張について証明する責任は主張する側にあることを、反証可能性は、反証できる形の主張であることを求める。"
+    },
+    {
+      "targetId": "moving-the-goalposts",
+      "type": "contrast",
+      "note": "反証可能性は、誤りと認める条件を先に示すことを求め、ゴールポストの移動は、条件を後から変えて誤りを認めない。",
+      "common": "主張が正しいかどうかを判断する条件に関わる",
+      "difference": "反証可能性は条件を先に決め、ゴールポストの移動は後から変える"
+    }
+  ],
+  "sources": ["sep-popper", "wikipedia-falsifiability"],
+  "lastReviewedAt": "2026-12-23"
+}

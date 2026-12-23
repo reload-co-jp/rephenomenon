@@ -1,0 +1,91 @@
+{
+  "id": "abduction",
+  "slug": "abduction",
+  "name": "アブダクション",
+  "reading": "あぶだくしょん",
+  "englishName": "Abductive reasoning",
+  "aliases": [
+    {
+      "name": "仮説形成",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "仮説的推論",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "最善の説明への推論",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Inference to the best explanation",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Abduction",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "目の前の事実を最もよく説明できる仮説を考え、その仮説を有力とみなす推論。",
+  "experience": "台所にパンくずと空の牛乳パック。「誰かが夜食を食べたな」",
+  "categories": ["philosophy", "information-science"],
+  "tags": ["argument", "judgment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "日常や科学で広く使われるとされるが、厳密な形や、どこまで信頼できるかには議論がある。[@sep-abduction]"
+  },
+  "profile": {
+    "subject": "説明が必要な事実",
+    "mechanism": "考えられる説明を比べて、最もよいものを選ぶ"
+  },
+  "description": [
+    "医師が症状から病名を考えるときや、故障の原因を探るときにも、この推論が使われます。結論はあくまで有力な仮説なので、新しい事実が見つかれば見直します。",
+    "この言葉は、仮説を思いつく過程を指す場合と、仮説をもっともだと判断する過程を指す場合があります。現代の哲学では、後者の意味で使われることが多くなっています。[@sep-abduction]"
+  ],
+  "examples": [
+    "けんか別れした二人が、一緒に走っているのを見かけたと聞き、「仲直りしたのだろう」と考える。[@sep-abduction]",
+    "天王星の動きが計算と合わないことから、未知の惑星があると推測され、その後、海王星が見つかった。[@sep-abduction]"
+  ],
+  "history": [
+    "米国の哲学者チャールズ・サンダース・パースが、19世紀後半から論じました。パースの考えは、仮説を生み出す過程に重点を置くものでした。[@sep-abduction]"
+  ],
+  "limitations": [
+    "比べた説明の中で最もよくても、正しい説明が候補に入っていなければ、誤った結論を選んでしまいます。哲学者バス・ファン・フラーセンは、これを「悪い候補の中で一番ましなもの」と表しました。[@sep-abduction]"
+  ],
+  "relations": [
+    {
+      "targetId": "deduction",
+      "type": "contrast",
+      "note": "演繹法は前提から必ず成り立つ結論を導き、アブダクションは事実から、それを最もよく説明する仮説を導く。",
+      "common": "前提から結論を導く推論",
+      "difference": "演繹法の結論は確実で、アブダクションの結論は誤っている可能性が残る"
+    },
+    {
+      "targetId": "induction",
+      "type": "similar",
+      "note": "どちらも結論が確実ではない推論で、帰納法は例の規則性を広げ、アブダクションは事実の背後にある説明を考える。",
+      "common": "前提が正しくても、結論が必ず正しいとは限らない",
+      "difference": "帰納法は事例の傾向に、アブダクションは説明のよさに基づく"
+    },
+    {
+      "targetId": "occams-razor",
+      "type": "related",
+      "note": "アブダクションで説明を比べるとき、余計な仮定の少ない説明を選ぶオッカムの剃刀が、目安の一つになる。"
+    },
+    {
+      "targetId": "affirming-the-consequent",
+      "type": "confused-with",
+      "note": "どちらも「AならばB」と「B」からAへ進むように見える。アブダクションはほかの説明と比べてAを有力な仮説とし、後件肯定の誤謬はAが証明されたとみなす。",
+      "common": "結果から、その原因や理由へさかのぼる",
+      "difference": "アブダクションの結論は暫定的な仮説で、後件肯定の誤謬は確実な結論として扱う"
+    }
+  ],
+  "sources": ["sep-abduction"],
+  "lastReviewedAt": "2026-12-23"
+}

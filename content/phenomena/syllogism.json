@@ -19,7 +19,7 @@
   "summary": "大前提と小前提の二つから、一つの結論を導く推論の形。「人は死ぬ。ソクラテスは人だ。だからソクラテスは死ぬ」が有名。",
   "experience": "「水曜は定休日。今日は水曜。だから今日は休みだ」",
   "categories": ["philosophy", "linguistics"],
-  "tags": ["communication", "language"],
+  "tags": ["argument", "communication", "language"],
   "classification": ["academic-concept"],
   "confidence": {
     "level": "established",

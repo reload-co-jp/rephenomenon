@@ -29,7 +29,7 @@
   "summary": "相手の発言を、できるだけ筋の通った、最も説得力のある形で解釈してから、検討すべきだとする考え方。",
   "experience": "「言葉は足りないけど、きっとこういう意味だよね」",
   "categories": ["philosophy", "linguistics"],
-  "tags": ["communication", "language"],
+  "tags": ["argument", "communication", "language"],
   "classification": ["academic-concept"],
   "confidence": {
     "level": "established",
