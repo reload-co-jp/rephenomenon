@@ -148,6 +148,18 @@ describe("validateContent", () => {
     expect(result).toContain("解釈できない")
   })
 
+  it("実験の出典も sources に登録されているか確認する", () => {
+    const experiment = { title: "実験", method: "方法", result: "結果" }
+    const result = messages(
+      createContent([
+        createPhenomenon("a", {
+          experiments: [{ ...experiment, sources: ["other"] }],
+        }),
+      ])
+    )
+    expect(result).toContain("出典「other」が sources にありません")
+  })
+
   it("孤立した現象、使われない出典、古い確認日を警告する", () => {
     const result = messages(
       createContent([createPhenomenon("a", { lastReviewedAt: "2024-01-01" })], {

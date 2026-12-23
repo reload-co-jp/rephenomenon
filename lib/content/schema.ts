@@ -100,6 +100,18 @@ export const relationSchema = z
     "similar / contrast / confused-with には common と difference が必要です"
   )
 
+/** 実際に行われた実験・調査・観測。確認できない項目は省く */
+export const experimentSchema = z.strictObject({
+  title: text,
+  /** 発表年、または実施した時期 */
+  period: text.optional(),
+  /** 誰が、または何を対象に行ったか */
+  participants: text.optional(),
+  method: text,
+  result: text,
+  sources: slugs.min(1),
+})
+
 export const phenomenonSchema = z.strictObject({
   id: slug,
   slug,
@@ -126,6 +138,7 @@ export const phenomenonSchema = z.strictObject({
   examples: paragraphs.optional(),
   mechanism: paragraphs.optional(),
   history: paragraphs.optional(),
+  experiments: z.array(experimentSchema).min(1).optional(),
   research: paragraphs.optional(),
   conditions: paragraphs.optional(),
   misconceptions: paragraphs.optional(),
@@ -182,6 +195,7 @@ export const homeSchema = z.strictObject({
 
 export type Alias = z.infer<typeof aliasSchema>
 export type AliasType = Alias["type"]
+export type Experiment = z.infer<typeof experimentSchema>
 export type Relation = z.infer<typeof relationSchema>
 export type RelationType = Relation["type"]
 export type Phenomenon = z.infer<typeof phenomenonSchema>

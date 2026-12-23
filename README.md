@@ -41,6 +41,8 @@ pnpm dev
 | 現象へのリンク | `[[anchoring]]`、`[[anchoring\|基準]]` | `<Term id="anchoring" />`、`<Term id="anchoring">基準</Term>` |
 | 出典番号       | `[@asch-1956]`                         | `<Cite id="asch-1956" />`                                     |
 
+現象の `experiments` には、実際に行われた実験・調査を `title`、`period`、`participants`、`method`、`result`、`sources` に分けて書きます。`period` と `participants` は、確認できない場合は省きます。
+
 本文で使ったIDは、`sources` や `relatedPhenomena` にも登録します。漏れは検証で検出します。
 
 ### 関係性
