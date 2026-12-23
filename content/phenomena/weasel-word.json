@@ -1,0 +1,70 @@
+{
+  "id": "weasel-word",
+  "slug": "weasel-word",
+  "name": "ウィーゼルワード",
+  "reading": "うぃーぜるわーど",
+  "englishName": "Weasel word",
+  "aliases": [
+    {
+      "name": "イタチ言葉",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Anonymous authority",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「〜と言われている」「専門家によると」のように、中身や根拠があいまいなのに、具体的で意味のあることを述べたように見せる言葉。",
+  "experience": "「多くの専門家が注目」と書いてあるが、誰なのか分からない。",
+  "categories": ["linguistics", "information-science"],
+  "tags": ["language", "communication", "internet", "money"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "効果や法則ではなく、言葉の使い方を批判的に指す名称。"
+  },
+  "profile": {
+    "subject": "根拠や主張の具体性",
+    "mechanism": "主語や程度をぼかし、後から否定できる余地を残す"
+  },
+  "description": [
+    "誰が、何を、どの程度と言っているのかを示さないまま、もっともらしい印象を与えます。問い詰められても「そうは言っていない」と逃れやすくなります。[@wikipedia-weasel-word]",
+    "広告の「最大50％オフ」「効果が期待できる」のように、文字どおりには誤りでなくても、実際より強い印象を与える表現も、この名で批判されることがあります。"
+  ],
+  "examples": [
+    "出どころを示さずに「研究で証明されている」と書く。",
+    "「一部では批判の声も上がっている」とだけ伝え、誰の声かを示さない。"
+  ],
+  "history": [
+    "イタチ（ウィーゼル）が卵の中身を吸い、殻だけを残すという言い伝えに由来するとされます。言葉から意味を抜き取ることのたとえです。米国の元大統領セオドア・ルーズベルトは、1916年に新聞で、1879年に知人からこの表現を聞いたと述べています。[@wikipedia-weasel-word]"
+  ],
+  "experiments": [
+    {
+      "title": "ウィキペディアの注意書きから、あいまいな表現を探す",
+      "period": "2009年",
+      "participants": "ウィキペディアの記事",
+      "method": "編集者がウィーゼルワードだと印を付けた文を手がかりに、ヘッジを含む文を自動で見つける方法を調べました。",
+      "result": "使われる単語と印の位置だけでも、印の付いた文をある程度見分けられました。文の形も手がかりにすると、編集者がまだ印を付けていないあいまいな文も見つけやすくなりました。",
+      "sources": ["ganter-strube-2009"]
+    }
+  ],
+  "misconceptions": [
+    "「〜と考えられている」という表現が、すべてウィーゼルワードになるわけではありません。根拠や出典が示されていれば、正確な説明になりえます。"
+  ],
+  "relations": [
+    {
+      "targetId": "social-proof",
+      "type": "related",
+      "note": "「みんなが選んでいる」のようなウィーゼルワードは、多くの人の行動を手がかりにする社会的証明に訴えることがある。"
+    },
+    {
+      "targetId": "barnum-effect",
+      "type": "related",
+      "note": "ウィーゼルワードとバーナム効果は、どちらもあいまいな表現に関わる。バーナム効果は、誰にでも当てはまる記述を自分のことだと感じる現象を指す。"
+    }
+  ],
+  "sources": ["wikipedia-weasel-word", "ganter-strube-2009"],
+  "lastReviewedAt": "2026-12-23"
+}
