@@ -1,0 +1,59 @@
+{
+  "id": "sorites-paradox",
+  "slug": "sorites-paradox",
+  "name": "砂山のパラドックス",
+  "reading": "すなやまのぱらどっくす",
+  "englishName": "Sorites paradox",
+  "aliases": [
+    {
+      "name": "連鎖式のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ハゲ頭のパラドックス",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Paradox of the heap",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "砂山から砂を1粒取っても砂山のままだと考えていくと、最後の1粒になっても砂山だという、おかしな結論になる議論。",
+  "experience": "何歳からが「大人」で、何本からが「薄毛」なのだろう。",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["paradox", "thought-experiment", "language"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "established",
+    "note": "古くから知られる問題で、解決の仕方には複数の立場がある。[@sep-sorites-paradox]"
+  },
+  "profile": {
+    "subject": "「砂山」「背が高い」など、境界があいまいな言葉",
+    "mechanism": "1粒の違いは問題にならない、という前提を繰り返し使う"
+  },
+  "description": [
+    "砂が1万粒あれば砂山です。砂山から1粒取り除いても、砂山でなくなるとは思えません。これを繰り返せば、残り1粒でも砂山だということになります。一つひとつの段階はもっともらしいのに、結論は受け入れられません。[@sep-sorites-paradox]"
+  ],
+  "examples": [
+    "借金に100円足しても大した違いはない、と毎回考えているうちに、大きな額になる。",
+    "色が少しずつ変わる帯を見て、どこで赤から橙に変わったのかを決められない。"
+  ],
+  "mechanism": [
+    "日常の言葉の多くには、はっきりした境界がありません。明らかに当てはまる場合と、明らかに当てはまらない場合の間に、どちらとも言いにくい範囲があります。"
+  ],
+  "history": [
+    "紀元前4世紀の哲学者エウブリデスが、最初に示したとされます。「ソリテス」という英語名は、ギリシャ語で「山」や「積み重ね」を表す言葉に由来します。[@sep-sorites-paradox]"
+  ],
+  "research": [
+    "境界は実際にはあるが知ることができないとする説、真と偽の間に段階を認める説、境界を引く方法が複数あると考える説などがあります。[@sep-sorites-paradox]"
+  ],
+  "misconceptions": [
+    "境界があいまいだからといって、区別に意味がないことにはなりません。昼と夜の境目がはっきりしなくても、正午と真夜中は区別できます。"
+  ],
+  "relations": [],
+  "sources": ["sep-sorites-paradox"],
+  "lastReviewedAt": "2026-12-23"
+}

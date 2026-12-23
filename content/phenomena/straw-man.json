@@ -1,0 +1,79 @@
+{
+  "id": "straw-man",
+  "slug": "straw-man",
+  "name": "ストローマン論法",
+  "reading": "すとろーまんろんぽう",
+  "englishName": "Straw man",
+  "aliases": [
+    {
+      "name": "わら人形論法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "藁人形論法",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ストローマン",
+      "type": "abbreviation",
+      "language": "ja"
+    },
+    {
+      "name": "Straw man fallacy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "相手の主張をゆがめて弱い形に置き換え、その置き換えた主張を攻撃して、反論したように見せる論法。",
+  "experience": "「残業を減らしたい」と言ったら「仕事が嫌いなの？」と返された。",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["fallacy", "communication", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@sep-fallacies]"
+  },
+  "profile": {
+    "subject": "議論の相手の主張",
+    "mechanism": "攻撃しやすい別の主張にすり替える"
+  },
+  "description": [
+    "本物の人間の代わりに、倒しやすいわら人形を相手にするようなものだ、というたとえから名づけられています。反論自体は筋が通っていても、相手の言っていないことへの反論なので、元の主張は否定されていません。",
+    "意図的なごまかしに限らず、聞き違いや早合点からも起こります。"
+  ],
+  "examples": [
+    "「公園でのボール遊びに時間の決まりを作ろう」という提案に、「子どもに外で遊ぶなと言うのか」と反論する。",
+    "SNSで、相手の投稿の一部だけを切り取って批判する。"
+  ],
+  "mechanism": [
+    "よくある形には、極端に言い換える、条件や留保を省く、文脈から切り離す、といったものがあります。元の発言を知らない聞き手には、反論が成功したように見えます。"
+  ],
+  "history": [
+    "論点を外した反論は、アリストテレスが誤りの一種として論じて以来、長く研究されてきました。ストローマン論法は、その変種として扱われることがあります。[@sep-fallacies]",
+    "2006年、ロバート・タリースとスコット・エイキンは、主張をゆがめる形に加えて、相手側の最も弱い論者だけを選んで反論する形も、ストローマンの一種だと論じました。[@talisse-aikin-2006]"
+  ],
+  "conditions": [
+    "避けるには、反論の前に「つまり、こういうことですか」と確かめる方法があります。相手の主張を最も強い形で受け止めてから論じることは、「スティールマン」と呼ばれます。"
+  ],
+  "misconceptions": [
+    "相手の主張を要約したり、その主張から導かれる結論を指摘したりするだけでは、ストローマン論法になりません。内容が正確かどうかが分かれ目です。"
+  ],
+  "relations": [
+    {
+      "targetId": "ad-hominem",
+      "type": "similar",
+      "note": "どちらも相手の主張そのものに答えない論法で、ストローマン論法は主張をゆがめ、人身攻撃は話し手を攻撃する。",
+      "common": "相手が実際に述べた主張への反論になっていない",
+      "difference": "ストローマン論法は主張の内容をすり替え、人身攻撃は主張した人に話をそらす"
+    },
+    {
+      "targetId": "false-consensus-effect",
+      "type": "related",
+      "note": "ストローマン論法は相手の意見を実際と違う形で示す論法で、偽の合意効果は他人の意見を見積もり違える偏りを指す。"
+    }
+  ],
+  "sources": ["sep-fallacies", "talisse-aikin-2006"],
+  "lastReviewedAt": "2026-12-23"
+}

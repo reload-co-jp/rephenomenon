@@ -1,0 +1,55 @@
+{
+  "id": "brain-in-a-vat",
+  "slug": "brain-in-a-vat",
+  "name": "水槽の脳",
+  "reading": "すいそうののう",
+  "englishName": "Brain in a vat",
+  "aliases": [
+    {
+      "name": "水槽の中の脳",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "培養槽の中の脳",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分が水槽に浮かぶ脳で、見聞きするすべてが計算機から送られた信号だとしても、それに気づけるのかを問う思考実験。",
+  "experience": "この世界が全部つくりものだとしたら、気づけるだろうか。",
+  "categories": ["philosophy", "neuroscience"],
+  "tags": ["thought-experiment", "perception"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "established",
+    "note": "思考実験として定着している。導かれる結論には議論がある。[@iep-brain-in-a-vat]"
+  },
+  "profile": {
+    "subject": "外の世界についての知識",
+    "mechanism": "本物の体験と区別できない偽の体験を想定する"
+  },
+  "description": [
+    "脳が体から取り出され、栄養液の入った水槽で生かされています。計算機が、本物の体から届くのと同じ信号を脳に送ります。その脳は、普通に生活していると感じるはずです。",
+    "自分がそうでないことを確かめられないなら、「目の前に机がある」といった当たり前のことも、本当は知らないことになるのではないか。そのような「懐疑論」を考える題材です。[@iep-brain-in-a-vat]"
+  ],
+  "history": [
+    "17世紀、ルネ・デカルトは、力のある邪悪な霊が自分を欺いている可能性を考え、それでも疑えないものは何かを問いました。水槽の脳は、その現代版とされます。[@iep-brain-in-a-vat]",
+    "1981年、哲学者ヒラリー・パトナムは『理性・真理・歴史』でこの想定を取り上げました。[@putnam-1981] 1999年の映画『マトリックス』も、よく似た設定で知られます。[@iep-brain-in-a-vat]"
+  ],
+  "research": [
+    "パトナムは、「私は水槽の脳だ」という考えは自らを否定すると論じました。生まれてからずっと水槽の中にいる脳は、本物の水槽と関わったことがないため、その言葉で本物の水槽を指せないからです。この議論が成功しているかどうかには、異論もあります。[@putnam-1981] [@iep-brain-in-a-vat]"
+  ],
+  "misconceptions": [
+    "世界が本当に作りものだと主張する説ではありません。私たちの知識が何に支えられているかを調べるための想定です。"
+  ],
+  "relations": [
+    {
+      "targetId": "rubber-hand-illusion",
+      "type": "related",
+      "note": "水槽の脳は、体の感覚がすべて作りものである可能性を想像する思考実験で、ラバーハンド錯覚は、偽物の手を自分の手のように感じる実際の現象を指す。"
+    }
+  ],
+  "sources": ["iep-brain-in-a-vat", "putnam-1981"],
+  "lastReviewedAt": "2026-12-23"
+}

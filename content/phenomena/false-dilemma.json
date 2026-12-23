@@ -1,0 +1,72 @@
+{
+  "id": "false-dilemma",
+  "slug": "false-dilemma",
+  "name": "誤った二分法",
+  "reading": "あやまったにぶんほう",
+  "englishName": "False dilemma",
+  "aliases": [
+    {
+      "name": "偽の二分法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "誤ったジレンマ",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "False dichotomy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "ほかにも選択肢があるのに、二つしかないように見せて、どちらかを選ばせる論法。",
+  "experience": "「賛成しないなら、敵ということだね」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication", "decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "選択肢の示し方",
+    "mechanism": "中間やほかの選択肢を隠す"
+  },
+  "description": [
+    "「AかBか」と迫り、Aを否定することでBを認めさせます。AでもBでもない場合や、両方が成り立つ場合があるなら、この議論は成り立ちません。[@iep-fallacies]"
+  ],
+  "examples": [
+    "「この薬を飲むか、病気のまま苦しむか、どちらかです」と言われ、ほかの治療法の説明がない。",
+    "「仕事か家庭か、どちらかを選べ」と迫られる。"
+  ],
+  "mechanism": [
+    "「黒か、黒でないか」はすべての場合を含みますが、「黒か白か」では灰色が抜けています。反対の関係にある二つを、すべてを尽くす二つだと取り違えると、この誤りになります。[@iep-fallacies]"
+  ],
+  "conditions": [
+    "見分けるには、「どちらでもない場合はあるか」「両方を選べないか」と問い直すと役立ちます。"
+  ],
+  "misconceptions": [
+    "二つの選択肢を示すことが、すべて誤りではありません。「スイッチが入っているか、いないか」のように、本当に二つしかない場合もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "zero-sum-bias",
+      "type": "related",
+      "note": "どちらも状況を単純な対立として捉えることに関わる。誤った二分法は選択肢を二つに限り、ゼロサム・バイアスは一方の得を他方の損とみなす。"
+    },
+    {
+      "targetId": "framing-effect",
+      "type": "related",
+      "note": "どちらも選択肢の示し方が判断を左右する。誤った二分法は選択肢を省き、フレーミング効果は同じ内容の表現の違いによって生じる。"
+    },
+    {
+      "targetId": "straw-man",
+      "type": "related",
+      "note": "誤った二分法で相手の立場を極端な側に押し込むと、相手の主張をゆがめるストローマン論法にもなる。"
+    }
+  ],
+  "sources": ["iep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

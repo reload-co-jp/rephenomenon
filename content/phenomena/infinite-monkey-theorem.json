@@ -1,0 +1,67 @@
+{
+  "id": "infinite-monkey-theorem",
+  "slug": "infinite-monkey-theorem",
+  "name": "無限の猿定理",
+  "reading": "むげんのさるていり",
+  "englishName": "Infinite monkey theorem",
+  "aliases": [
+    {
+      "name": "無限の猿の定理",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "猿がでたらめにタイプライターを打ち続けても、時間が無限にあれば、ほぼ確実にシェイクスピアの作品を打ち出すという定理。",
+  "experience": "でたらめに打った文字が、たまたま単語になっていた。",
+  "categories": ["mathematics-statistics"],
+  "tags": ["thought-experiment", "probability"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "各文字がでたらめに独立して選ばれるなら、数学的に証明できる。"
+  },
+  "profile": {
+    "subject": "極めて起こりにくい出来事",
+    "mechanism": "確率がゼロでない限り、無限に試せばほぼ確実に起こる"
+  },
+  "description": [
+    "「猿」は、でたらめな文字列を作り続ける装置のたとえです。どんなに長い文章でも、打ち出される確率がゼロでなければ、限りなく試すうちに、いつか現れる確率は1になります。",
+    "「無限」は、「とても長い」とはまったく違います。現実の宇宙の時間では、短い文章でさえ期待できません。"
+  ],
+  "mechanism": [
+    "50個のキーから等しい確率で選ぶ場合、「banana」の6文字が1回で打たれる確率は、50の6乗分の1、つまり約156億分の1です。1回ごとの失敗の確率は1よりわずかに小さいため、何度も掛け合わせると0に近づきます。"
+  ],
+  "history": [
+    "1913年、フランスの数学者エミール・ボレルが、統計力学についての論文で、タイプライターを打つ猿のたとえを使いました。極めて起こりにくい出来事が、実際には起こらないとみなせることを説明するためでした。[@wikipedia-infinite-monkey]"
+  ],
+  "experiments": [
+    {
+      "title": "本物の猿とキーボード",
+      "period": "2002年",
+      "participants": "英国ペイントン動物園のクロザル6頭",
+      "method": "大学の講師と学生が、猿の囲いにキーボードを置き、およそ2か月間、打たれた文字を記録しました。",
+      "result": "できた文章は5ページほどで、大部分が「S」でした。猿は石でキーボードをたたいたり、その上で排せつしたりしました。本物の猿は、でたらめな文字を均等に打つ装置ではないと分かりました。",
+      "sources": ["wikipedia-infinite-monkey"]
+    },
+    {
+      "title": "有限の猿での計算",
+      "period": "2024年",
+      "participants": "計算上のチンパンジー",
+      "method": "猿の数と時間が限られている場合に、文章が打ち出される確率を計算しました。",
+      "result": "宇宙の寿命のうちに、ある程度の長さの文章ができることは、ほぼありえないという結果でした。",
+      "sources": ["woodcock-falletta-2024"]
+    }
+  ],
+  "misconceptions": [
+    "「時間さえかければ、現実に何でも起こる」という意味ではありません。定理が成り立つのは、試す回数が本当に無限の場合です。"
+  ],
+  "relations": [
+    {
+      "targetId": "birthday-paradox",
+      "type": "related",
+      "note": "どちらも試す回数や組み合わせの多さが確率を左右する。誕生日のパラドックスは意外に少ない人数で起こり、無限の猿定理は想像を超える回数を必要とする。"
+    }
+  ],
+  "sources": ["wikipedia-infinite-monkey", "woodcock-falletta-2024"],
+  "lastReviewedAt": "2026-12-23"
+}
