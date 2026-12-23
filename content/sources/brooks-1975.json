@@ -1,0 +1,8 @@
+{
+  "id": "brooks-1975",
+  "type": "book",
+  "title": "The Mythical Man-Month",
+  "authors": ["Frederick P. Brooks Jr."],
+  "publication": "Addison-Wesley",
+  "publishedAt": "1975"
+}

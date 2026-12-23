@@ -1,0 +1,47 @@
+{
+  "id": "reinventing-the-wheel",
+  "slug": "reinventing-the-wheel",
+  "name": "車輪の再発明",
+  "reading": "しゃりんのさいはつめい",
+  "englishName": "Reinventing the wheel",
+  "aliases": [],
+  "summary": "すでに広く使われている方法や技術があるのに、同じものを一から作り直すこと。",
+  "experience": "苦労して作った集計機能が、表計算ソフトに最初から付いていた。",
+  "categories": ["information-science", "behavior"],
+  "tags": ["software", "work", "learning"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "効果や法則ではなく、慣用句として定着した表現。"
+  },
+  "profile": {
+    "subject": "すでにある方法や技術",
+    "mechanism": "既存のものを知らない、または使わずに作り直す"
+  },
+  "description": [
+    "車輪のように完成されたものを改めて発明しても得るものは少ない、というたとえです。知らずに作ってしまう場合と、知っていて作る場合があります。"
+  ],
+  "examples": [
+    "日付の計算を自作したら、うるう年の処理を間違えた。",
+    "別の部署に同じ資料があると知らず、一から作った。"
+  ],
+  "misconceptions": [
+    "いつも無駄とは限りません。仕組みを学ぶため、利用条件が合わないため、既存のものに足りない点があるためなど、作り直す理由がある場合もあります。[@wikipedia-reinventing-the-wheel]"
+  ],
+  "relations": [
+    {
+      "targetId": "not-invented-here-syndrome",
+      "type": "confused-with",
+      "note": "車輪の再発明は既存のものを作り直す行為を、NIH症候群は外部のものを低く評価する傾向を指す。NIH症候群は、車輪の再発明の一因になりうる。",
+      "common": "外にあるものを使わず、自分たちで作ることにつながる",
+      "difference": "車輪の再発明は知らずに起こることもあり、NIH症候群は外部のものだという理由での拒絶を指す"
+    },
+    {
+      "targetId": "ikea-effect",
+      "type": "related",
+      "note": "車輪の再発明で自作したものは、イケア効果によって、実際より価値が高く感じられることがある。"
+    }
+  ],
+  "sources": ["wikipedia-reinventing-the-wheel"],
+  "lastReviewedAt": "2026-12-23"
+}

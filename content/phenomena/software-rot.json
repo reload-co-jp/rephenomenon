@@ -1,0 +1,90 @@
+{
+  "id": "software-rot",
+  "slug": "software-rot",
+  "name": "ソフトウェアの腐敗",
+  "reading": "そふとうぇあのふはい",
+  "englishName": "Software rot",
+  "aliases": [
+    {
+      "name": "コードの腐敗",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ソフトウェア・エントロピー",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ビット腐敗",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "Bit rot",
+      "type": "english-name",
+      "language": "en",
+      "note": "記録媒体のデータが物理的に壊れることを指す場合もある。"
+    },
+    {
+      "name": "Code decay",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "ソフトウェアが時間とともに使いにくくなったり、動かなくなったり、変更しにくくなったりすること。",
+  "experience": "何も変えていないはずの古いアプリが、ある日から起動しない。",
+  "categories": ["information-science"],
+  "tags": ["software", "work", "everyday"],
+  "classification": ["popular-term", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "変更が難しくなっていく傾向は、大規模な開発の記録で調べられている。[@eick-2001]"
+  },
+  "profile": {
+    "subject": "時間がたったソフトウェア",
+    "mechanism": "周囲の環境の変化と、積み重なる変更によって劣化する"
+  },
+  "description": [
+    "プログラムそのものは、食べ物のように古びて変質するわけではありません。変わるのは、OSや機器、連携先のサービスなど、周囲の環境です。",
+    "手を加え続けることによる劣化もあります。もとの設計に合わない変更が重なり、次の変更がだんだん難しくなります。[@wikipedia-software-rot]"
+  ],
+  "examples": [
+    "OSを更新したら、昔買ったソフトが動かなくなった。",
+    "昔のゲームを新しいパソコンで動かすと、速すぎて遊べない。"
+  ],
+  "experiments": [
+    {
+      "title": "電話交換システムの15年分の記録",
+      "period": "2001年",
+      "participants": "数百万行のソフトウェアの変更履歴",
+      "method": "15年以上にわたる変更の記録から、変更の難しさの兆しとなる指標を作り、時間による変化を調べました。",
+      "result": "結果にはばらつきがあったものの、全体としては、変更が難しくなっていくことを支持するものでした。手入れのための変更が、劣化を遅らせる可能性も示されました。",
+      "sources": ["eick-2001"]
+    }
+  ],
+  "misconceptions": [
+    "使っていなければ劣化しない、というわけではありません。めったに使わない部分では、不具合が見つからないまま残ることもあります。[@wikipedia-software-rot]"
+  ],
+  "relations": [
+    {
+      "targetId": "technical-debt",
+      "type": "similar",
+      "note": "ソフトウェアの腐敗は時間とともに質が下がることを、技術的負債は不備を直さずに残すことで後の手間が増えることを表す。",
+      "common": "放置するほど、変更に手間がかかるようになる",
+      "difference": "ソフトウェアの腐敗は何も選ばなくても環境の変化で起こり、技術的負債は作り方の選択とその返済に注目する"
+    },
+    {
+      "targetId": "spaghetti-code",
+      "type": "cause-effect",
+      "note": "ソフトウェアの腐敗のうち、設計に合わない変更の積み重ねは、スパゲッティコードを生む原因になる。"
+    },
+    {
+      "targetId": "broken-windows-theory",
+      "type": "related",
+      "note": "ソフトウェアの腐敗を防ぐために小さな不備を早く直すという考えは、割れ窓理論にたとえて語られることがある。"
+    }
+  ],
+  "sources": ["eick-2001", "wikipedia-software-rot"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "scholtes-2016",
+  "type": "paper",
+  "title": "From Aristotle to Ringelmann: a large-scale analysis of team productivity and coordination in Open Source Software projects",
+  "authors": ["Ingo Scholtes", "Pavlin Mavrodiev", "Frank Schweitzer"],
+  "publication": "Empirical Software Engineering",
+  "publishedAt": "2016",
+  "doi": "10.1007/s10664-015-9406-4"
+}

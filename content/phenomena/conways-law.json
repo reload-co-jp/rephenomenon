@@ -1,0 +1,67 @@
+{
+  "id": "conways-law",
+  "slug": "conways-law",
+  "name": "コンウェイの法則",
+  "reading": "こんうぇいのほうそく",
+  "englishName": "Conway's law",
+  "aliases": [
+    {
+      "name": "ミラーリング仮説",
+      "type": "synonym",
+      "language": "ja",
+      "note": "研究では、組織と製品の構造が対応するという考えを、この名で検証することが多い。"
+    },
+    {
+      "name": "Mirroring hypothesis",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "組織が設計するシステムの構造は、その組織の中の連絡の構造に似たものになるという考え。",
+  "experience": "会社のサイトのメニューが、部署の名前どおりに並んでいる。",
+  "categories": ["information-science", "sociology"],
+  "tags": ["software", "work", "communication"],
+  "classification": ["academic-concept", "hypothesis"],
+  "confidence": {
+    "level": "supported",
+    "note": "企業を対象とした研究では広く見られるが、例外もあり、オープンソース開発の研究では支持されないことが多い。[@colfer-baldwin-2016]"
+  },
+  "profile": {
+    "subject": "組織と、組織が作るもの",
+    "mechanism": "部品どうしのつなぎ目が、担当者どうしの連絡のしやすさに左右される"
+  },
+  "description": [
+    "部品どうしをうまくつなぐには、作る人どうしの相談が必要です。よく話すチームの間では細かな連携が生まれ、話さないチームの間には、はっきりした境目ができます。"
+  ],
+  "examples": [
+    "三つのチームで一つのアプリを作ったら、操作方法の違う三つの画面ができた。",
+    "引っ越しの手続きで、窓口ごとに同じ住所を何度も書かされる。"
+  ],
+  "history": [
+    "1968年、プログラマーのメルヴィン・コンウェイが論文「委員会はいかに発明するか」で発表しました。設計の組織は、必要な連絡に合わせて作るべきだとも述べています。[@conway-1968]"
+  ],
+  "experiments": [
+    {
+      "title": "同じ機能を持つソフトウェアを比べる",
+      "period": "2012年",
+      "participants": "企業の製品と、オープンソースのソフトウェアの組",
+      "method": "同じ役割のソフトウェアについて、まとまりの強い企業が作ったものと、ゆるくつながる開発者たちが作ったものの構造を比べました。",
+      "result": "調べたすべての組で、ゆるくつながる組織が作った方が、部品ごとの独立性が高くなっていました。",
+      "sources": ["maccormack-2012"]
+    },
+    {
+      "title": "142の研究のまとめ",
+      "period": "2016年",
+      "participants": "142の実証研究",
+      "method": "組織のつながりと、技術的な依存関係が対応するかを調べた研究を整理しました。",
+      "result": "企業や産業の研究では広く見られましたが、常に成り立つわけではありませんでした。オープンソースなどの共同開発では、あまり支持されませんでした。",
+      "sources": ["colfer-baldwin-2016"]
+    }
+  ],
+  "misconceptions": [
+    "組織図と必ず同じ形になるという意味ではありません。もとの論文が問題にしたのは、実際の連絡の構造です。[@conway-1968]"
+  ],
+  "relations": [],
+  "sources": ["conway-1968", "maccormack-2012", "colfer-baldwin-2016"],
+  "lastReviewedAt": "2026-12-23"
+}

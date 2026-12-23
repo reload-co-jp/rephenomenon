@@ -1,0 +1,85 @@
+{
+  "id": "technical-debt",
+  "slug": "technical-debt",
+  "name": "技術的負債",
+  "reading": "ぎじゅつてきふさい",
+  "englishName": "Technical debt",
+  "aliases": [
+    {
+      "name": "技術負債",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "テクニカル・デット",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Tech debt",
+      "type": "abbreviation",
+      "language": "en"
+    }
+  ],
+  "summary": "ソフトウェアなどで早さを優先した作りを選んだ結果、後の変更に余分な手間がかかり続けることを、借金にたとえた言葉。",
+  "experience": "「とりあえず動けばいい」で作った表計算が、今や誰も直せない。",
+  "categories": ["information-science", "economics"],
+  "tags": ["software", "work", "decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "比喩から始まり、ソフトウェア工学の研究対象になった概念。負債の量を正確に測る方法は定まっていない。"
+  },
+  "profile": {
+    "subject": "早さを優先した作りと、後の手間",
+    "mechanism": "直さずに残した不備が、変更のたびに余分な作業を生む"
+  },
+  "description": [
+    "後で直すべき部分が「元本」、直さないために毎回かかる余分な手間が「利息」に当たります。早く出して反応を確かめるために、あえて負債を抱える判断もあります。",
+    "期限に追われて意図的に抱える場合もあれば、作った後で、より良い設計に気づいて負債だったと分かる場合もあります。[@wikipedia-technical-debt]"
+  ],
+  "examples": [
+    "同じ処理をあちこちに書き写したため、一つの変更で何か所も直すことになる。",
+    "古い部品の更新を先送りするうち、まとめて更新するのが難しくなる。"
+  ],
+  "history": [
+    "1992年、プログラマーのウォード・カニンガムが、金融ソフトの開発報告で使ったたとえが始まりです。最初の版を出すことを借金にたとえ、少しの負債は開発を速めるが、書き直しで早く返さなければ危険だと述べました。[@cunningham-1992]",
+    "それに先立つ1980年には、マニー・リーマンが、変更を続けるプログラムは、手を入れて抑えないかぎり複雑になっていくという法則を示していました。[@wikipedia-technical-debt]"
+  ],
+  "experiments": [
+    {
+      "title": "負債に取られる時間を記録する",
+      "period": "2019年",
+      "participants": "ソフトウェア開発者43人",
+      "method": "技術的負債のために無駄になった時間を、開発者に繰り返し報告してもらいました。その後、16人に聞き取りを行い、別のデータでも確かめました。",
+      "result": "無駄になった時間は、平均で開発時間の約23%でした。特に多かったのは、追加のテストにかかる時間でした。",
+      "sources": ["besker-2019"]
+    }
+  ],
+  "misconceptions": [
+    "粗雑な仕事をすべて正当化する言葉ではありません。もとのたとえは、早く返すことを前提にしていました。[@cunningham-1992]",
+    "負債をゼロにすることが、いつも最善とは限りません。もう変更しない部分なら、直す手間に見合わないこともあります。"
+  ],
+  "limitations": [
+    "金銭の借金と違い、残高や利率ははっきり分かりません。23%という値も開発者自身の報告に基づくため、どの職場にも当てはまる数字ではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "present-bias",
+      "type": "related",
+      "note": "技術的負債では、目の前の早さと将来の手間が引き換えになる。現在バイアスは、将来より目先の利益を重く見る傾向を指す。"
+    },
+    {
+      "targetId": "planning-fallacy",
+      "type": "related",
+      "note": "計画錯誤で作業時間を短く見積もると、期限に追われ、技術的負債を抱えやすくなると考えられる。"
+    },
+    {
+      "targetId": "broken-windows-theory",
+      "type": "related",
+      "note": "技術的負債を放置すると雑な作りが広がるという考えは、割れ窓理論にたとえて語られることがある。"
+    }
+  ],
+  "sources": ["cunningham-1992", "besker-2019", "wikipedia-technical-debt"],
+  "lastReviewedAt": "2026-12-23"
+}

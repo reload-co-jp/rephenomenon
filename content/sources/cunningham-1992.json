@@ -1,0 +1,11 @@
+{
+  "id": "cunningham-1992",
+  "type": "paper",
+  "title": "The WyCash Portfolio Management System",
+  "authors": ["Ward Cunningham"],
+  "publication": "OOPSLA '92 Experience Report",
+  "publishedAt": "1992",
+  "doi": "10.1145/157709.157715",
+  "url": "http://c2.com/doc/oopsla92.html",
+  "accessedAt": "2026-12-23"
+}

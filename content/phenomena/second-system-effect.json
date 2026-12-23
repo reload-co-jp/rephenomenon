@@ -1,0 +1,63 @@
+{
+  "id": "second-system-effect",
+  "slug": "second-system-effect",
+  "name": "セカンドシステム効果",
+  "reading": "せかんどしすてむこうか",
+  "englishName": "Second-system effect",
+  "aliases": [
+    {
+      "name": "セカンドシステム症候群",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Second-system syndrome",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "小さくまとまった最初のシステムが成功した後、二つ目のシステムに機能や工夫を詰め込みすぎる傾向。",
+  "experience": "好評だった文化祭の劇。翌年は欲張りすぎて、準備が終わらない。",
+  "categories": ["information-science", "psychology"],
+  "tags": ["software", "work"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "開発の経験から述べられたもので、広く成り立つことを検証した研究は、ここでは確認できていない。"
+  },
+  "profile": {
+    "subject": "成功した後の、次の設計",
+    "mechanism": "自信がつき、前回見送った案をまとめて入れたくなる"
+  },
+  "description": [
+    "最初は不慣れなため、慎重に、必要なものだけを作ります。二つ目では自信がつき、前に見送った機能を一度に取り入れようとして、複雑になりすぎるという説明です。[@wikipedia-second-system-effect]"
+  ],
+  "examples": [
+    "評判のよい簡素なアプリが、全面改装で多機能になり、使いにくくなる。"
+  ],
+  "history": [
+    "1975年、フレデリック・ブルックスが『人月の神話』で述べました。[@brooks-1975] IBMが、比較的単純なOSの後に、はるかに大がかりなOS/360を開発した経験が背景にあります。[@wikipedia-second-system-effect]"
+  ],
+  "misconceptions": [
+    "二作目が必ず失敗するという意味ではありません。範囲を絞ったり、少しずつ置き換えたりする方法もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "brooks-law",
+      "type": "related",
+      "note": "セカンドシステム効果とブルックスの法則は、どちらもブルックスが著書『人月の神話』で述べた、開発がうまくいかなくなる場面についての経験則である。"
+    },
+    {
+      "targetId": "technical-debt",
+      "type": "related",
+      "note": "技術的負債を解消するために一から作り直すと、機能を詰め込みすぎて、セカンドシステム効果に陥ることがある。"
+    },
+    {
+      "targetId": "planning-fallacy",
+      "type": "related",
+      "note": "セカンドシステム効果では機能を増やしすぎて開発が膨らみ、計画錯誤では作業にかかる時間を短く見積もる。重なると、遅れが大きくなりやすい。"
+    }
+  ],
+  "sources": ["brooks-1975", "wikipedia-second-system-effect"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "besker-2019",
+  "type": "paper",
+  "title": "Software developer productivity loss due to technical debt—A replication and extension study examining developers' development work",
+  "authors": ["Terese Besker", "Antonio Martini", "Jan Bosch"],
+  "publication": "Journal of Systems and Software",
+  "publishedAt": "2019",
+  "doi": "10.1016/j.jss.2019.06.004"
+}
