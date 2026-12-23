@@ -10,6 +10,7 @@ export const site = {
 } as const
 
 export const paths = {
+  originals: "/originals/",
   phenomenon: (slug: string) => `/phenomena/${slug}/`,
   article: (slug: string) => `/articles/${slug}/`,
   category: (slug: string) => `/categories/${slug}/`,

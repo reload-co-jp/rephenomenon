@@ -10,6 +10,7 @@ const sitemap = (): MetadataRoute.Sitemap => {
     ...[
       "/",
       "/phenomena/",
+      paths.originals,
       "/articles/",
       "/about/",
       "/about/editorial-policy/",

@@ -22,6 +22,7 @@ export const phenomenonTexts = (phenomenon: Phenomenon): string[] => [
   ...(phenomenon.confidence.note ? [phenomenon.confidence.note] : []),
   ...(phenomenon.description ?? []),
   ...(phenomenon.examples ?? []),
+  ...(phenomenon.usages ?? []),
   ...(phenomenon.mechanism ?? []),
   ...(phenomenon.history ?? []),
   ...(phenomenon.experiments ?? []).flatMap(

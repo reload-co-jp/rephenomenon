@@ -25,7 +25,11 @@ import {
   toText,
 } from "@/lib/content"
 import type { RelationRole } from "@/lib/content/relations"
-import { classificationLabels, confidenceLabels } from "@/lib/content/schema"
+import {
+  classificationLabels,
+  confidenceLabels,
+  isOriginal,
+} from "@/lib/content/schema"
 import { phenomenonJsonLd } from "@/lib/jsonLd"
 import { createMetadata, formatDate, paths } from "@/lib/site"
 import { styled } from "@/lib/styled"
@@ -76,6 +80,14 @@ const Names = styled("p")`
 const Summary = styled("p")`
   margin-block: 1.25rem;
   font-size: 1.1875rem;
+`
+
+const OriginalNotice = styled("p")`
+  margin-block: 1.25rem;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid ${theme.accent};
+  background: ${theme.accentSoft};
+  font-size: 0.9375rem;
 `
 
 const Badges = styled("div")`
@@ -168,6 +180,7 @@ const relationSections: { id: string; title: string; roles: RelationRole[] }[] =
 const Page = async ({ params }: Props) => {
   const phenomenon = getPhenomenonBySlug((await params).slug)
   const { name, englishName, aliases, confidence } = phenomenon
+  const original = isOriginal(phenomenon)
   const relations = getRelations(phenomenon.id)
   const sourceIds = [
     ...new Set([
@@ -200,6 +213,11 @@ const Page = async ({ params }: Props) => {
       body: list(phenomenon.examples),
     },
     {
+      id: "usages",
+      title: "言葉の使い方",
+      body: list(phenomenon.usages),
+    },
+    {
       id: "description",
       title: "詳しい説明",
       body: prose(phenomenon.description),
@@ -211,7 +229,7 @@ const Page = async ({ params }: Props) => {
     },
     {
       id: "history",
-      title: "歴史・研究背景",
+      title: original ? "語源・由来" : "歴史・研究背景",
       body: (phenomenon.history || phenomenon.research) && (
         <>
           {prose(phenomenon.history)}
@@ -232,7 +250,7 @@ const Page = async ({ params }: Props) => {
     },
     {
       id: "conditions",
-      title: "成立条件・適用範囲",
+      title: original ? "特徴" : "成立条件・適用範囲",
       body: list(phenomenon.conditions),
     },
     {
@@ -282,7 +300,7 @@ const Page = async ({ params }: Props) => {
     {
       id: "sources",
       title: "参考文献・出典",
-      body: <SourceList sources={sources} />,
+      body: sources.length > 0 && <SourceList sources={sources} />,
     },
   ].filter(({ body }) => body)
 
@@ -293,7 +311,9 @@ const Page = async ({ params }: Props) => {
       />
       <Breadcrumb
         items={[
-          { name: "現象辞典", path: "/phenomena/" },
+          original
+            ? { name: "オリジナル現象名", path: paths.originals }
+            : { name: "現象辞典", path: "/phenomena/" },
           { name, path: paths.phenomenon(phenomenon.slug) },
         ]}
       />
@@ -308,6 +328,12 @@ const Page = async ({ params }: Props) => {
               <span key={alias.name}>{alias.name}</span>
             ))}
         </Names>
+        {original && (
+          <OriginalNotice>
+            当サイトの運営者が考案した名称です。学術用語や、広く使われている言葉ではありません。
+            <Link href={paths.originals}>オリジナル現象名について</Link>
+          </OriginalNotice>
+        )}
         <Summary>{rich(phenomenon.summary)}</Summary>
         <Badges>
           {phenomenon.categories.map((slug) => (

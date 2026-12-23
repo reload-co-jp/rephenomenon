@@ -1,5 +1,6 @@
 import type { FC } from "react"
 import { getContent, toText } from "@/lib/content"
+import { isOriginal } from "@/lib/content/schema"
 import { ArticleCard } from "./ArticleCard"
 import { Breadcrumb } from "./Breadcrumb"
 import { CardGrid, PageHeader, Section } from "./Layout"
@@ -15,6 +16,13 @@ export const Collection: FC<{
 }> = ({ kind, slug, title, lead, path }) => {
   const { phenomena, articles } = getContent()
   const members = phenomena.filter((item) => item[kind].includes(slug))
+  const groups = [
+    {
+      label: "現象",
+      items: members.filter((item) => !isOriginal(item)),
+    },
+    { label: "当サイトが命名した現象", items: members.filter(isOriginal) },
+  ]
   const reads = articles.filter((item) => item[kind].includes(slug))
   return (
     <>
@@ -25,18 +33,21 @@ export const Collection: FC<{
         ]}
       />
       <PageHeader title={title} lead={lead} />
-      {members.length > 0 && (
-        <Section title={`現象（${members.length}件）`}>
-          <CardGrid>
-            {members.map((item) => (
-              <li key={item.id}>
-                <PhenomenonCard
-                  phenomenon={{ ...item, summary: toText(item.summary) }}
-                />
-              </li>
-            ))}
-          </CardGrid>
-        </Section>
+      {groups.map(
+        ({ label, items }) =>
+          items.length > 0 && (
+            <Section key={label} title={`${label}（${items.length}件）`}>
+              <CardGrid>
+                {items.map((item) => (
+                  <li key={item.id}>
+                    <PhenomenonCard
+                      phenomenon={{ ...item, summary: toText(item.summary) }}
+                    />
+                  </li>
+                ))}
+              </CardGrid>
+            </Section>
+          )
       )}
       {reads.length > 0 && (
         <Section title="読み物">

@@ -8,7 +8,7 @@ import {
   type ReactNode,
 } from "react"
 import { relationRoleOrder, relationRoles } from "@/lib/content/relations"
-import { classificationLabels } from "@/lib/content/schema"
+import { classificationLabels, isOriginal } from "@/lib/content/schema"
 import {
   findAmbiguous,
   normalize,
@@ -96,6 +96,16 @@ const rows = [
   ["ら行", "らりるれろ"],
   ["わ行", "わをん"],
 ] as const
+
+/** 既存の現象を五十音順に並べ、当サイトが命名したものは最後に分けて置く */
+const groups: { label: string; includes: (entry: SearchEntry) => boolean }[] = [
+  ...rows.map(([label, letters]) => ({
+    label,
+    includes: (entry: SearchEntry) =>
+      !isOriginal(entry) && letters.includes(entry.reading[0]),
+  })),
+  { label: "当サイトが命名した現象", includes: isOriginal },
+]
 
 const filterKeys = ["q", "category", "relation", "classification"] as const
 type FilterValues = Record<(typeof filterKeys)[number], string>
@@ -267,10 +277,8 @@ export const PhenomenonExplorer: FC<{ entries: SearchEntry[] }> = ({
           ))}
         </CardGrid>
       ) : (
-        rows.map(([label, letters]) => {
-          const members = candidates.filter(({ reading }) =>
-            letters.includes(reading[0])
-          )
+        groups.map(({ label, includes }) => {
+          const members = candidates.filter(includes)
           return (
             members.length > 0 && (
               <Row key={label}>

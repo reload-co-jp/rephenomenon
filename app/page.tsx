@@ -11,6 +11,7 @@ import {
   getPhenomenonById,
   toText,
 } from "@/lib/content"
+import { isOriginal } from "@/lib/content/schema"
 import { websiteJsonLd } from "@/lib/jsonLd"
 import { createMetadata, paths, site } from "@/lib/site"
 import { styled } from "@/lib/styled"
@@ -120,7 +121,9 @@ const More = styled("p")`
 `
 
 const Page = () => {
-  const { phenomena, categories, tags, home } = getContent()
+  const { phenomena: all, categories, tags, home } = getContent()
+  const phenomena = all.filter((item) => !isOriginal(item))
+  const originals = all.filter(isOriginal)
   const featured = home.featuredPhenomena.map(getPhenomenonById)
   const experiences = featured
     .filter(({ experience }) => experience)
@@ -225,6 +228,26 @@ const Page = () => {
           <Link href="/phenomena/">現象辞典をすべて見る</Link>
         </More>
       </Section>
+
+      {originals.length > 0 && (
+        <Section
+          title="当サイトが命名した現象"
+          lead="既存の用語ではなく、運営者が名前をつけたものです。"
+        >
+          <CardGrid>
+            {originals.slice(0, 3).map((item) => (
+              <li key={item.id}>
+                <PhenomenonCard
+                  phenomenon={{ ...item, summary: toText(item.summary) }}
+                />
+              </li>
+            ))}
+          </CardGrid>
+          <More>
+            <Link href={paths.originals}>オリジナル現象名をすべて見る</Link>
+          </More>
+        </Section>
+      )}
 
       <Section title="タグから探す">
         <TagList tags={tags} />
