@@ -1,0 +1,54 @@
+{
+  "id": "appeal-to-tradition",
+  "slug": "appeal-to-tradition",
+  "name": "伝統に訴える論証",
+  "reading": "でんとうにうったえるろんしょう",
+  "englishName": "Appeal to tradition",
+  "aliases": [
+    {
+      "name": "Argumentum ad antiquitatem",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "昔から続いてきたというだけで、その考えや習慣を正しいとみなす論法。",
+  "experience": "「うちの部署では、昔からこうしているので」",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["fallacy", "communication", "work"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "長く続いてきた考えや習慣",
+    "mechanism": "続いてきた長さを、正しさの証拠にする"
+  },
+  "description": [
+    "この論法は、始まった当時に正しかったことと、当時の理由が今も成り立つことを、確かめずに前提としています。[@wikipedia-appeal-to-tradition]",
+    "反対に、新しいというだけでよいものとみなす論法は「新しさに訴える論証」と呼ばれます。[@wikipedia-appeal-to-tradition]"
+  ],
+  "examples": [
+    "「この行事は50年続いてきた。だから、やめるべきではない」",
+    "「昔の人は水を飲まずに運動していた」と、休憩に反対する。"
+  ],
+  "misconceptions": [
+    "長く続いてきたものを尊重すること自体は、誤りではありません。続く間に試され、改良されてきたと示せるなら、それが根拠になります。長さだけを理由にする点が問題です。"
+  ],
+  "relations": [
+    {
+      "targetId": "status-quo-bias",
+      "type": "related",
+      "note": "現状維持バイアスは今の状態を選びやすい傾向で、伝統に訴える論証は、昔からの状態であることを正しさの理由にする論法。"
+    },
+    {
+      "targetId": "appeal-to-popularity",
+      "type": "similar",
+      "note": "どちらも広く受け入れられてきたことを根拠にする論法で、伝統に訴える論証は続いた長さに、衆人に訴える論証は人数に頼る。",
+      "common": "受け入れられてきた事実を、正しさの根拠にする",
+      "difference": "伝統に訴える論証は時間の長さに、衆人に訴える論証は人の多さに頼る"
+    }
+  ],
+  "sources": ["iep-fallacies", "wikipedia-appeal-to-tradition"],
+  "lastReviewedAt": "2026-12-23"
+}

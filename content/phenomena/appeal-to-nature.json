@@ -1,0 +1,56 @@
+{
+  "id": "appeal-to-nature",
+  "slug": "appeal-to-nature",
+  "name": "自然に訴える論証",
+  "reading": "しぜんにうったえるろんしょう",
+  "englishName": "Appeal to nature",
+  "aliases": [],
+  "summary": "自然だから良い、不自然だから悪いと、自然かどうかだけを理由に良し悪しを決める論法。",
+  "experience": "「天然成分だから安心」と書かれた化粧品を手に取る。",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "judgment", "medicine"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法とされることが多いが、限られた場面での目安としては認める見方もある。[@wikipedia-appeal-to-nature]"
+  },
+  "profile": {
+    "subject": "自然なもの、人工的なもの",
+    "mechanism": "「自然」という言葉の好印象を、評価の根拠にする"
+  },
+  "description": [
+    "毒キノコや病原体も自然のものです。自然であることと、安全であることや正しいことは、別々に確かめる必要があります。",
+    "「自然」という言葉自体があいまいなうえ、初めから良い意味を含んで使われることも多く、その場合は結論を前提に忍び込ませていることになります。[@wikipedia-appeal-to-nature]"
+  ],
+  "examples": [
+    "「漢方薬は自然のものだから、副作用はない」と考える。",
+    "「不自然だ」という理由だけで、新しい技術に反対する。"
+  ],
+  "experiments": [
+    {
+      "title": "「自然なもの」への好み",
+      "period": "2004年",
+      "participants": "米国の大学生と、米国の成人を代表する人々",
+      "method": "食品と薬について、自然なものと人工的なもののどちらを好むかを尋ねました。健康への良さや効き目が同じ場合、化学的に同一である場合についても尋ねました。",
+      "result": "自然なものが好まれ、その傾向は薬より食品で強く見られました。自然なものを好む人の多くは、化学的に同じだと説明されても好みを変えませんでした。",
+      "sources": ["rozin-2004"]
+    }
+  ],
+  "misconceptions": [
+    "「自然主義的誤謬」と同じ意味で使われることがありますが、こちらは事実から「すべきこと」を導く議論を広く指す用語で、範囲が異なります。[@iep-fallacies]"
+  ],
+  "relations": [
+    {
+      "targetId": "affect-heuristic",
+      "type": "related",
+      "note": "自然に訴える論証は「自然」という言葉の好印象を根拠にする論法で、感情ヒューリスティックは、好き嫌いを手がかりに利益や危険を判断する傾向を指す。"
+    },
+    {
+      "targetId": "equivocation",
+      "type": "related",
+      "note": "自然に訴える論証では、「自然」という語が「人の手が加わっていない」と「望ましい」の二つの意味で使われ、多義の誤謬を伴うことがある。"
+    }
+  ],
+  "sources": ["wikipedia-appeal-to-nature", "iep-fallacies", "rozin-2004"],
+  "lastReviewedAt": "2026-12-23"
+}

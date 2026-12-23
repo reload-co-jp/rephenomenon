@@ -1,0 +1,57 @@
+{
+  "id": "fallacy-of-composition",
+  "slug": "fallacy-of-composition",
+  "name": "合成の誤謬",
+  "reading": "ごうせいのごびゅう",
+  "englishName": "Fallacy of composition",
+  "aliases": [
+    {
+      "name": "Composition fallacy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "部分について成り立つことが、それらを合わせた全体についても成り立つと考えてしまう誤り。",
+  "experience": "一人が立てばよく見える。全員が立てば、誰も見やすくならない。",
+  "categories": ["philosophy", "economics"],
+  "tags": ["fallacy", "judgment", "money"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "部分と全体の関係",
+    "mechanism": "部分どうしが影響し合うことを見落とす"
+  },
+  "description": [
+    "全体の性質は、部分の性質を足し合わせただけでは決まりません。部分どうしの組み合わせ方や、影響の及ぼし合いによって変わります。",
+    "反対に、全体の性質が部分にも当てはまると考える誤りは「分割の誤謬」と呼ばれます。[@iep-fallacies]"
+  ],
+  "examples": [
+    "優秀な研究者ばかりを集めたのに、協力がうまくいかず、チームとしては成果が出ない。[@sep-fallacies]",
+    "全員が渋滞を避けて同じ抜け道を選び、抜け道が渋滞する。"
+  ],
+  "misconceptions": [
+    "部分の性質が全体にも当てはまることはあります。すべての部品が鉄なら、全体も鉄でできています。性質によって違うので、当てはまるかどうかを確かめる必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "paradox-of-thrift",
+      "type": "related",
+      "note": "一人ひとりにとって合理的な節約が、全員で行うと経済全体を苦しくしうるという倹約のパラドックスは、合成の誤謬の例としてよく挙げられる。"
+    },
+    {
+      "targetId": "tragedy-of-the-commons",
+      "type": "related",
+      "note": "共有地の悲劇では、個人にとって得な行動を全員がとると全体が損をする。個人の得をそのまま全体の得とみなすと、合成の誤謬になる。"
+    },
+    {
+      "targetId": "simpsons-paradox",
+      "type": "related",
+      "note": "どちらも部分と全体の食い違いに関わる。合成の誤謬は推論の誤りで、シンプソンのパラドックスは、集団ごとの傾向と合計の傾向が逆になる現象。"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

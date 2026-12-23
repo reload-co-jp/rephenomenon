@@ -1,0 +1,69 @@
+{
+  "id": "syllogism",
+  "slug": "syllogism",
+  "name": "三段論法",
+  "reading": "さんだんろんぽう",
+  "englishName": "Syllogism",
+  "aliases": [
+    {
+      "name": "シロギズム",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Categorical syllogism",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "大前提と小前提の二つから、一つの結論を導く推論の形。「人は死ぬ。ソクラテスは人だ。だからソクラテスは死ぬ」が有名。",
+  "experience": "「水曜は定休日。今日は水曜。だから今日は休みだ」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["communication", "language"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "論理学の古典的な推論の形として確立している。[@wikipedia-syllogism]"
+  },
+  "profile": {
+    "subject": "二つの前提と一つの結論",
+    "mechanism": "一般的な決まりを、個別の場合に当てはめる"
+  },
+  "description": [
+    "正しい形の三段論法では、二つの前提が正しければ、結論も必ず正しくなります。[@wikipedia-syllogism]",
+    "ただし、形が正しいことと、結論が事実であることは別です。「鳥はみな飛ぶ。ペンギンは鳥だ。だからペンギンは飛ぶ」は、形は正しくても、大前提が誤っているので、結論も誤りです。"
+  ],
+  "examples": [
+    "「哺乳類は肺で呼吸する。クジラは哺乳類だ。だから、クジラは肺で呼吸する」",
+    "形を誤った例：「猫は動物だ。犬は動物だ。だから、犬は猫だ」"
+  ],
+  "history": [
+    "古代ギリシャの哲学者アリストテレスが『分析論前書』で体系的に論じました。その後、長く演繹的な推論の中心とされましたが、19世紀後半のゴットロープ・フレーゲの研究以降、学問としての論理学では、より表現力の高い述語論理が使われるようになりました。[@wikipedia-syllogism]"
+  ],
+  "experiments": [
+    {
+      "title": "論理と、信じやすさの対立",
+      "period": "1983年",
+      "method": "三段論法の結論が、前提から論理的に導けるかどうかを判断してもらいました。論理として正しいかどうかと、結論の内容が信じやすいかどうかを組み合わせて比べました。",
+      "result": "論理として正しくなくても、結論が信じやすい内容だと、正しいと判断されやすくなりました。この傾向は「信念バイアス」と呼ばれます。",
+      "sources": ["evans-1983"]
+    }
+  ],
+  "misconceptions": [
+    "三段階で話を進める議論が、すべて三段論法になるわけではありません。「風が吹けば桶屋がもうかる」のように出来事を順につなげるのは、因果の連鎖です。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "三段論法の正しさを判断するときも、結論が信じられるかどうかに引きずられることがある。自分の考えに合う情報を重んじる確証バイアスと通じる。"
+    },
+    {
+      "targetId": "equivocation",
+      "type": "related",
+      "note": "三段論法で、二つの前提をつなぐ言葉の意味が食い違っていると、多義の誤謬になり、結論は導けない。"
+    }
+  ],
+  "sources": ["wikipedia-syllogism", "evans-1983"],
+  "lastReviewedAt": "2026-12-23"
+}

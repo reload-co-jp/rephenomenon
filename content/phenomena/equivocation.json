@@ -1,0 +1,56 @@
+{
+  "id": "equivocation",
+  "slug": "equivocation",
+  "name": "多義の誤謬",
+  "reading": "たぎのごびゅう",
+  "englishName": "Equivocation",
+  "aliases": [
+    {
+      "name": "Fallacy of equivocation",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "一つの言葉を途中で別の意味にすり替えて、筋が通っているように見せる論法。",
+  "experience": "「自由な校風だよね？」「だから遅刻も自由だ」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["fallacy", "communication", "language"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "議論の中で繰り返し使われる言葉",
+    "mechanism": "同じ言葉の別の意味を、同じものとして扱う"
+  },
+  "description": [
+    "同じ言葉が二度出てきて、一度目と二度目で意味が違うと、議論は途中で切れています。見た目の言葉が同じなので、切れ目に気づきにくくなります。[@sep-fallacies]"
+  ],
+  "examples": [
+    "「人生の終わりは死である。幸福は人生の終わり（目的）である。だから、幸福は死である」。英語の end が「終わり」と「目的」の両方を意味することを使った例です。[@sep-fallacies]",
+    "「進化論は『論』にすぎない。だから、ただの意見だ」。科学の理論と、日常の「個人の意見」を混同しています。"
+  ],
+  "conditions": [
+    "鍵になる言葉を、別の言葉に置き換えてみると見つけやすくなります。置き換えた言葉で文がつながらなくなれば、意味が入れ替わっています。"
+  ],
+  "misconceptions": [
+    "言葉に複数の意味があること自体は、問題ではありません。しゃれや言葉遊びは、意味の違いを分かったうえで楽しむものです。"
+  ],
+  "relations": [
+    {
+      "targetId": "motte-and-bailey",
+      "type": "related",
+      "note": "どちらも内容の入れ替わりを隠す。多義の誤謬は一つの言葉の意味を、モット・アンド・ベイリー論法は似た二つの主張を入れ替える。"
+    },
+    {
+      "targetId": "sorites-paradox",
+      "type": "confused-with",
+      "note": "どちらも言葉の性質から生じる。多義の誤謬は一つの言葉に別々の意味があること、砂山のパラドックスは言葉の境目がはっきりしないことが問題になる。",
+      "common": "言葉の意味がはっきり定まらないことに関わる",
+      "difference": "多義の誤謬は複数の意味の混同、砂山のパラドックスは一つの意味の境界のあいまいさ"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "false-analogy",
+  "slug": "false-analogy",
+  "name": "誤った類推",
+  "reading": "あやまったるいすい",
+  "englishName": "False analogy",
+  "aliases": [
+    {
+      "name": "誤った類比",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "不当な類推",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Weak analogy",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Questionable analogy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "似ている点があるというだけで、肝心な点が違う二つのものを、同じように扱ってしまう論法。",
+  "experience": "「会社は家族だ。だから、残業代の話をするのはおかしい」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "たとえに使われる二つのもの",
+    "mechanism": "目立つ共通点に注目させ、重要な違いを見落とさせる"
+  },
+  "description": [
+    "たとえや類推は、分かりにくいことを説明し、新しい発想を得るのに役立ちます。しかし、似ている点が結論と関係ないか、結論に関わる違いがあるなら、根拠にはなりません。[@iep-fallacies]"
+  ],
+  "examples": [
+    "「包丁で人を傷つける人がいても、包丁は禁止されない。だから、どんな危険物も規制すべきではない」",
+    "「国の財政は家計と同じだ」と言い、国と家庭で異なる仕組みに触れずに結論を出す。"
+  ],
+  "conditions": [
+    "「どこが似ていて、どこが違うか」「その違いは、結論に影響するか」の二つを確かめると、見分けやすくなります。"
+  ],
+  "misconceptions": [
+    "違う点が一つでもあれば誤りになる、というわけではありません。どんな二つのものにも違いはあります。結論を左右する違いかどうかが重要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "誤った類推は、似ている点があるからほかの点も同じだと考え、ハロー効果は、目立つ特徴に引きずられてほかの特徴も評価する。"
+    },
+    {
+      "targetId": "cargo-cult-programming",
+      "type": "related",
+      "note": "表面の似た点だけをまねる点で、カーゴ・カルト・プログラミングには、うまくいった例と同じだとみなす誤った類推が含まれる。"
+    }
+  ],
+  "sources": ["iep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

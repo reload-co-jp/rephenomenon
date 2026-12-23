@@ -1,0 +1,65 @@
+{
+  "id": "nirvana-fallacy",
+  "slug": "nirvana-fallacy",
+  "name": "ニルヴァーナの誤謬",
+  "reading": "にるばーなのごびゅう",
+  "englishName": "Nirvana fallacy",
+  "aliases": [
+    {
+      "name": "完璧主義の誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "完全解決の誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Perfect solution fallacy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "現実の案を、実現できない理想と比べ、完璧ではないという理由で退ける論法。",
+  "experience": "「シートベルトをしても死ぬ人はいる。だから意味がない」",
+  "categories": ["philosophy", "economics"],
+  "tags": ["fallacy", "decision-making", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "現実的な解決策",
+    "mechanism": "実現できない理想を、比べる相手にする"
+  },
+  "description": [
+    "本来比べるべきなのは、ほかの現実的な案や、何もしない場合です。被害が半分になる案は、残り半分を理由に退けると、すべての被害を残すことになります。",
+    "欠点を抱えた現実の案に対し、理想の側は実現の方法も費用も問われないため、必ず理想が勝ってしまいます。"
+  ],
+  "examples": [
+    "「この対策では、いじめはゼロにならない」と反対し、代わりの案を出さない。",
+    "「完全に環境に優しい製品などないのだから、選んでも無駄だ」と言う。"
+  ],
+  "history": [
+    "経済学者ハロルド・デムゼッツが1969年の論文で、理想の制度と不完全な現実の制度を比べる見方を「ニルヴァーナ・アプローチ」と呼び、現実の制度どうしを比べるべきだと論じました。ニルヴァーナは仏教の「涅槃」のことです。[@demsetz-1969] [@wikipedia-nirvana]"
+  ],
+  "misconceptions": [
+    "案の欠点を指摘することは、誤りではありません。欠点の大きさを示し、ほかの案と比べているなら、建設的な批判です。"
+  ],
+  "relations": [
+    {
+      "targetId": "false-dilemma",
+      "type": "broader",
+      "note": "ニルヴァーナの誤謬は、「完璧な解決」か「無意味」かの二つしかないように扱う点で、誤った二分法の一種とされる。"
+    },
+    {
+      "targetId": "status-quo-bias",
+      "type": "related",
+      "note": "ニルヴァーナの誤謬で改善案をすべて退けると、結果として現状が続き、現状維持バイアスを後押しする。"
+    }
+  ],
+  "sources": ["iep-fallacies", "demsetz-1969", "wikipedia-nirvana"],
+  "lastReviewedAt": "2026-12-23"
+}

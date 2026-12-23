@@ -1,0 +1,79 @@
+{
+  "id": "cherry-picking",
+  "slug": "cherry-picking",
+  "name": "チェリー・ピッキング",
+  "reading": "ちぇりーぴっきんぐ",
+  "englishName": "Cherry picking",
+  "aliases": [
+    {
+      "name": "チェリーピッキング",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "いいとこ取り",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "Suppressed evidence",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "多くの事例や証拠の中から、自分の主張に都合のよいものだけを選んで示すこと。",
+  "experience": "商品ページに、星5つの感想だけが並んでいる。",
+  "categories": ["philosophy", "information-science"],
+  "tags": ["fallacy", "data", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "議論や研究の誤りとして広く知られる。意図的な場合も、無自覚な場合もある。[@wikipedia-cherry-picking]"
+  },
+  "profile": {
+    "subject": "主張を支える証拠の選び方",
+    "mechanism": "不利な証拠を示さず、偏った全体像を見せる"
+  },
+  "description": [
+    "サクランボを摘む人は、よく熟した実だけを選びます。摘まれた実だけを見た人は、木の実がすべて熟していると思うかもしれません。[@wikipedia-cherry-picking]",
+    "示された一つひとつの証拠は本物でも、示されなかった証拠があるために、全体として誤った印象を与えます。"
+  ],
+  "examples": [
+    "売り上げのグラフで、伸びた3か月だけを切り取って見せる。",
+    "賛成する専門家だけを紹介し、反対する専門家が多いことに触れない。"
+  ],
+  "conditions": [
+    "「反対の結果はなかったのか」「なぜこの期間なのか」と問うと、気づきやすくなります。研究では、関連する研究を決まった手順でもれなく集める方法が、対策の一つになります。"
+  ],
+  "misconceptions": [
+    "例を選んで示すことが、すべて問題になるわけではありません。全体の傾向も併せて伝え、例が典型的かどうかを明らかにすれば、理解を助けます。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "確証バイアスは自分の考えに合う情報に目が向く傾向で、チェリー・ピッキングは、都合のよい証拠だけを示すこと。前者が後者の無自覚な原因になりうる。"
+    },
+    {
+      "targetId": "texas-sharpshooter-fallacy",
+      "type": "similar",
+      "note": "どちらもデータの一部だけに注目する。チェリー・ピッキングは主張に合う証拠を選び、テキサスの狙撃兵の誤謬は、集まりを見つけてから主張を作る。",
+      "common": "データの一部だけを取り上げて、意味があるように見せる",
+      "difference": "チェリー・ピッキングは主張が先にあり、テキサスの狙撃兵の誤謬は主張を後から合わせる"
+    },
+    {
+      "targetId": "survivorship-bias",
+      "type": "confused-with",
+      "note": "どちらも偏ったデータから結論が導かれる。チェリー・ピッキングは示す側が選び、生存者バイアスは脱落したものが目に入らないことで生じる。",
+      "common": "一部のデータしか見ていない",
+      "difference": "チェリー・ピッキングは人が証拠を選び、生存者バイアスは残ったものしか観察できない"
+    },
+    {
+      "targetId": "publication-bias",
+      "type": "related",
+      "note": "チェリー・ピッキングは手元の証拠から都合のよいものを選ぶことで、出版バイアスは、目立つ結果の研究ほど発表されやすい偏りを指す。"
+    }
+  ],
+  "sources": ["wikipedia-cherry-picking"],
+  "lastReviewedAt": "2026-12-23"
+}

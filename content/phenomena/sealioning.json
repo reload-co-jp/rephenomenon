@@ -1,0 +1,56 @@
+{
+  "id": "sealioning",
+  "slug": "sealioning",
+  "name": "シーライオニング",
+  "reading": "しーらいおにんぐ",
+  "englishName": "Sealioning",
+  "aliases": [
+    {
+      "name": "Sea-lioning",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "礼儀正しく誠実なふりをしながら、証拠や説明をしつこく求め続けて、相手を疲れさせる行為。",
+  "experience": "「ただ質問しているだけです」という返信が、三日間続く。",
+  "categories": ["sociology", "linguistics"],
+  "tags": ["communication", "internet"],
+  "classification": ["internet-origin", "popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "ウェブ漫画から生まれた通称で、嫌がらせの一種として研究者の文章でも取り上げられている。[@wikipedia-sealioning]"
+  },
+  "profile": {
+    "subject": "インターネット上の議論",
+    "mechanism": "誠実そうな質問を重ね、断る相手を不誠実に見せる"
+  },
+  "description": [
+    "質問の多くは、すでに答えが示されていたり、少し調べれば分かったりするものです。相手がいらだって話を打ち切ると、「議論から逃げた」「冷静に話せない人だ」と、被害者のようにふるまいます。[@wikipedia-sealioning]"
+  ],
+  "examples": [
+    "何気ない投稿に見知らぬ人が現れ、「その根拠は何ですか」と尋ね続ける。答えても無視して、また同じことを尋ねる。"
+  ],
+  "history": [
+    "名称は、デイヴィッド・マルキのウェブ漫画『Wondermark』の2014年の一編に由来します。アシカについて何気なく話した人に、アシカがつきまとい、丁寧な言葉で説明を求め続けるという内容です。[@wikipedia-sealioning]"
+  ],
+  "conditions": [
+    "相手の目的を確かめるには、これまでの答えを受け止めているかを見ます。答えを無視して質問だけが続くなら、応じ続ける義務はありません。"
+  ],
+  "misconceptions": [
+    "根拠を尋ねることや、分からないことを何度か質問することは、シーライオニングではありません。この言葉を、都合の悪い質問を退けるために使うこともできてしまうので、注意が必要です。"
+  ],
+  "relations": [
+    {
+      "targetId": "tone-policing",
+      "type": "related",
+      "note": "シーライオニングは礼儀正しさを装って相手を怒らせ、怒った相手を責めることがある。話し方を理由に主張を退ける点で、トーン・ポリシングに通じる。"
+    },
+    {
+      "targetId": "online-disinhibition-effect",
+      "type": "related",
+      "note": "どちらも主にインターネット上のやり取りで問題になる。シーライオニングは丁寧さを装う嫌がらせで、オンライン脱抑制効果は、対面より抑えがききにくくなる現象。"
+    }
+  ],
+  "sources": ["wikipedia-sealioning"],
+  "lastReviewedAt": "2026-12-23"
+}

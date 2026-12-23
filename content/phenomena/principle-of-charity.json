@@ -1,0 +1,80 @@
+{
+  "id": "principle-of-charity",
+  "slug": "principle-of-charity",
+  "name": "寛容の原理",
+  "reading": "かんようのげんり",
+  "englishName": "Principle of charity",
+  "aliases": [
+    {
+      "name": "慈善の原理",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "好意の原理",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "思いやりの原理",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Charitable interpretation",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "相手の発言を、できるだけ筋の通った、最も説得力のある形で解釈してから、検討すべきだとする考え方。",
+  "experience": "「言葉は足りないけど、きっとこういう意味だよね」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["communication", "language"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "哲学や議論の方法で広く知られる考え方。定式化には複数の形がある。[@wikipedia-principle-of-charity]"
+  },
+  "profile": {
+    "subject": "相手の発言や主張",
+    "mechanism": "筋の通る解釈があるなら、それを選ぶ"
+  },
+  "description": [
+    "相手の発言がおかしく聞こえたとき、相手が愚かだと考える前に、自分の解釈が違っている可能性を考えます。筋の通る解釈があるなら、それを相手の主張として扱います。[@wikipedia-principle-of-charity]",
+    "相手の主張を最も強い形に組み立て直してから論じることは、ストローマンの反対という意味で「スティールマン」とも呼ばれます。"
+  ],
+  "examples": [
+    "「誰もこの店に来ない」という発言を、「客が一人もいない」ではなく「客が少ない」という意味に受け取る。",
+    "反論の前に、「あなたの主張はこういうことですね」と、相手が納得する形で言い直す。"
+  ],
+  "history": [
+    "哲学者ニール・L・ウィルソンが1958年から1959年にかけて名づけました。もとは、人の名前が誰を指すのかを決めるとき、その人についての発言ができるだけ多く正しくなる相手を選ぶ、という考え方です。その後、W・V・O・クワインやドナルド・デイヴィッドソンが、言葉の解釈全般に関わる原理として論じました。[@wikipedia-principle-of-charity]"
+  ],
+  "misconceptions": [
+    "相手に賛成することではありません。最も強い形の主張を退けられれば、反論もそれだけ説得力を増します。",
+    "相手が言っていないことまで補うと、別の主張になってしまいます。補った部分は、本人に確かめる必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "straw-man",
+      "type": "contrast",
+      "note": "寛容の原理は相手の主張を最も強い形で受け止め、ストローマン論法は攻撃しやすい弱い形に変える。",
+      "common": "反論する前に、相手の主張を言い直す",
+      "difference": "寛容の原理は最も筋の通る形に、ストローマン論法は弱い形にする"
+    },
+    {
+      "targetId": "hanlons-razor",
+      "type": "similar",
+      "note": "どちらも相手への見方を好意的にする指針で、寛容の原理は発言の意味に、ハンロンの剃刀は行動の意図に当てはめる。",
+      "common": "相手を悪く決めつけることを避ける",
+      "difference": "寛容の原理は主張の合理性を、ハンロンの剃刀は悪意以外の説明を優先する"
+    },
+    {
+      "targetId": "fundamental-attribution-error",
+      "type": "related",
+      "note": "寛容の原理は相手の合理性を前提に発言を解釈し、根本的な帰属の誤りは、状況を軽く見て行動を性格のせいにする傾向を指す。"
+    }
+  ],
+  "sources": ["wikipedia-principle-of-charity"],
+  "lastReviewedAt": "2026-12-23"
+}

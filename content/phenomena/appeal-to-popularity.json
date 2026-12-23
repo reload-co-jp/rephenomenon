@@ -1,0 +1,69 @@
+{
+  "id": "appeal-to-popularity",
+  "slug": "appeal-to-popularity",
+  "name": "衆人に訴える論証",
+  "reading": "しゅうじんにうったえるろんしょう",
+  "englishName": "Appeal to the people",
+  "aliases": [
+    {
+      "name": "多数論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Argumentum ad populum",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Appeal to popularity",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "多くの人が信じている、行っているというだけで、その主張や行動を正しいとみなす論法。",
+  "experience": "「みんな持ってるから、買って」",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["fallacy", "communication", "social-influence"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "多くの人の意見や行動",
+    "mechanism": "広まっていることを、正しさの証拠にする"
+  },
+  "description": [
+    "多くの人が信じていることでも、誤っている場合はあります。反対に、少数意見だからという理由で誤りと決めることもできません。[@iep-fallacies]",
+    "聴衆の偏見や感情をあおって支持を得ようとする話し方を、この論法に含めることもあります。[@sep-fallacies]"
+  ],
+  "examples": [
+    "「100万人が使っているから、効果は間違いない」と宣伝する。",
+    "「誰もそんなことは気にしていない」と、指摘を退ける。"
+  ],
+  "misconceptions": [
+    "人数が意味を持つ場合もあります。多数決で決めると合意したことや、言葉の使い方のように慣習で決まることでは、多くの人がどうしているかが根拠になります。"
+  ],
+  "relations": [
+    {
+      "targetId": "bandwagon-effect",
+      "type": "related",
+      "note": "バンドワゴン効果は多くの人が選ぶものを選びたくなる現象で、衆人に訴える論証は、多くの人が選ぶことを正しさの根拠にする論法。"
+    },
+    {
+      "targetId": "social-proof",
+      "type": "related",
+      "note": "社会的証明は他人の行動を判断の手がかりにする心の働きで、衆人に訴える論証は、その働きに訴えて主張を通そうとする。"
+    },
+    {
+      "targetId": "appeal-to-authority",
+      "type": "similar",
+      "note": "どちらも主張の中身とは別のものに信用を求める論法で、衆人に訴える論証は多数の人に、権威に訴える論証は特定の権威に頼る。",
+      "common": "誰が支持しているかを、正しさの根拠にする",
+      "difference": "衆人に訴える論証は人数に、権威に訴える論証は地位や専門性に頼る"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

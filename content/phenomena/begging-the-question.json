@@ -1,0 +1,73 @@
+{
+  "id": "begging-the-question",
+  "slug": "begging-the-question",
+  "name": "循環論法",
+  "reading": "じゅんかんろんぽう",
+  "englishName": "Begging the question",
+  "aliases": [
+    {
+      "name": "論点先取",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "循環論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Circular reasoning",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Petitio principii",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "証明すべき結論を、はじめから前提の中に含めてしまい、同じ所を回っているだけなのに証明したように見せる論法。",
+  "experience": "「彼は信用できる。本人がそう言っているから」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "結論を支えるはずの前提",
+    "mechanism": "言い換えた結論を、根拠として使う"
+  },
+  "description": [
+    "根拠は、結論とは別に確かめられてこそ役に立ちます。循環論法では、結論を疑っている人にとって、根拠も同じだけ疑わしいままです。[@iep-fallacies]",
+    "厳密には、結論を前提に忍び込ませることを「論点先取」、二つ以上の主張が互いを支え合う形を「循環論法」と呼び分けることがあります。[@sep-fallacies]"
+  ],
+  "examples": [
+    "「この本に書いてあることは正しい。なぜなら、この本に『すべて正しい』と書いてあるから」",
+    "「人気があるのは、多くの人に好かれているからだ」と説明する。"
+  ],
+  "mechanism": [
+    "同じ内容でも別の言葉に置き換えられたり、間にいくつもの段階が挟まったりすると、出発点に戻ってきたことに気づきにくくなります。"
+  ],
+  "history": [
+    "アリストテレスが挙げた誤りの一覧に、すでに含まれています。[@sep-fallacies]"
+  ],
+  "misconceptions": [
+    "循環論法は、論理の形としては間違っていません。前提が正しければ結論も正しくなります。問題は、結論を信じる新しい理由を何も与えないことです。[@sep-fallacies]"
+  ],
+  "relations": [
+    {
+      "targetId": "liar-paradox",
+      "type": "related",
+      "note": "循環論法は結論が自分自身を支える議論で、嘘つきのパラドックスは文が自分自身の真偽に言及することで生じる。"
+    },
+    {
+      "targetId": "self-fulfilling-prophecy",
+      "type": "related",
+      "note": "循環論法は根拠と結論が論理の上で回っているだけだが、予言の自己成就では、信じたことが行動を通じて実際に現実になる。"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}
