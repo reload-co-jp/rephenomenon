@@ -1,0 +1,69 @@
+{
+  "id": "paradox-of-thrift",
+  "slug": "paradox-of-thrift",
+  "name": "倹約のパラドックス",
+  "reading": "けんやくのぱらどっくす",
+  "englishName": "Paradox of thrift",
+  "aliases": [
+    {
+      "name": "貯蓄のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "節約のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "多くの人が一斉に貯蓄を増やそうとすると、消費と所得が減り、社会全体の貯蓄が増えない、または減ることがあるという考え。",
+  "experience": "みんなが将来に備えて節約したら、給料まで下がってしまった。",
+  "categories": ["economics", "sociology"],
+  "tags": ["paradox", "money"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "ケインズ経済学の重要な考え方だが、成り立つ条件については経済学者の間に異論がある。"
+  },
+  "profile": {
+    "subject": "個人の貯蓄と、社会全体の貯蓄",
+    "mechanism": "一人の支出が、別の人の収入になっている"
+  },
+  "description": [
+    "一人だけが節約するなら、その人の貯金は増えます。しかし、全員が支出を減らすと、店や会社の売り上げが減り、働く人の収入も減ります。",
+    "一人にとって正しいことが、全員にとっても正しいとは限らないという「合成の誤謬」の代表例です。[@wikipedia-paradox-of-thrift]"
+  ],
+  "examples": [
+    "不景気の不安から外食を控える人が増え、飲食店で働く人の収入が減る。"
+  ],
+  "history": [
+    "似た考えは、1714年の『蜂の寓話』など、古くから見られます。20世紀に、ジョン・メイナード・ケインズが広めました。[@wikipedia-paradox-of-thrift]"
+  ],
+  "misconceptions": [
+    "貯金が悪いという意味ではありません。主に、不景気で物が売れない時期について論じられます。"
+  ],
+  "limitations": [
+    "貯蓄が投資に回る場合や、金利や物価が調整される場合には、当てはまらないという批判があります。長期的な成長には、貯蓄が役立つと考えられています。"
+  ],
+  "relations": [
+    {
+      "targetId": "tragedy-of-the-commons",
+      "type": "similar",
+      "note": "倹約のパラドックスでは全員が支出を控えること、共有地の悲劇では全員が資源を使いすぎることが、社会全体の不利益になる。",
+      "common": "一人ひとりには合理的な行動が、集まると望ましくない結果を生む",
+      "difference": "倹約のパラドックスは収入と支出のつながり、共有地の悲劇は共有する資源の使いすぎを扱う"
+    },
+    {
+      "targetId": "prisoners-dilemma",
+      "type": "related",
+      "note": "倹約のパラドックスは、個人に得な選択が全体の損につながる点で、囚人のジレンマにたとえられることがある。"
+    },
+    {
+      "targetId": "self-fulfilling-prophecy",
+      "type": "related",
+      "note": "倹約のパラドックスでは、不景気を心配した人々の節約が、予言の自己成就のように実際の不景気を招くことがある。"
+    }
+  ],
+  "sources": ["wikipedia-paradox-of-thrift"],
+  "lastReviewedAt": "2026-12-23"
+}

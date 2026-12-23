@@ -1,0 +1,56 @@
+{
+  "id": "olbers-paradox",
+  "slug": "olbers-paradox",
+  "name": "オルバースのパラドックス",
+  "reading": "おるばーすのぱらどっくす",
+  "englishName": "Olbers' paradox",
+  "aliases": [],
+  "summary": "宇宙が無限に広がり、永遠に変わらず、星で満ちているなら、夜空は一面に明るいはずなのに、実際には暗いという問題。",
+  "experience": "星は無数にあるのに、どうして夜は暗いのだろう。",
+  "categories": ["physics", "nature"],
+  "tags": ["paradox", "light-and-sound", "nature-observation"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "現代の宇宙論では、宇宙の年齢が有限であることなどから説明される。[@hyperphysics-olbers]"
+  },
+  "profile": {
+    "subject": "夜空の暗さ",
+    "mechanism": "遠くの星の光は、まだ地球に届いていない"
+  },
+  "description": [
+    "深い森の中では、どの方向を見ても木の幹が目に入ります。同じように、星が無限に続いていれば、どの方向にも必ず星が見え、空は明るく輝くはずです。",
+    "遠い星は暗く見えますが、遠くなるほど星の数も増えるため、暗さは打ち消されてしまいます。"
+  ],
+  "mechanism": [
+    "宇宙の年齢は有限で、約138億年と見積もられています。そのため、遠すぎる星の光は、まだ届いていません。[@hyperphysics-olbers]",
+    "宇宙が膨張しているため、遠くの光は波長が伸び、目に見えにくくなります。これも空を暗くする理由の一つです。[@hyperphysics-olbers]"
+  ],
+  "history": [
+    "ドイツの天文学者ハインリヒ・オルバースが1823年に論じたことにちなみます。同じ疑問は、17世紀初めにヨハネス・ケプラーも取り上げていました。[@wikipedia-olbers-paradox]"
+  ],
+  "misconceptions": [
+    "宇宙のちりが光を遮るから、という説明では不十分です。永遠に光を受け続ければ、ちりも熱せられて光るようになるためです。"
+  ],
+  "relations": [
+    {
+      "targetId": "fermi-paradox",
+      "type": "similar",
+      "note": "オルバースのパラドックスは星の光、フェルミのパラドックスは地球外の文明について、広い宇宙なら見えるはずのものが見えない理由を問う。",
+      "common": "宇宙の広さからの予想と、観察が食い違う",
+      "difference": "オルバースのパラドックスには有力な説明があり、フェルミのパラドックスの答えは定まっていない"
+    },
+    {
+      "targetId": "rayleigh-scattering",
+      "type": "related",
+      "note": "レイリー散乱は昼の空が青く明るい理由、オルバースのパラドックスは夜の空が暗い理由に関わる。"
+    },
+    {
+      "targetId": "doppler-effect",
+      "type": "related",
+      "note": "オルバースのパラドックスの説明に使われる、遠い天体の光の波長の伸びは、ドップラー効果と似た形で現れるが、宇宙の膨張によって生じる。"
+    }
+  ],
+  "sources": ["hyperphysics-olbers", "wikipedia-olbers-paradox"],
+  "lastReviewedAt": "2026-12-23"
+}

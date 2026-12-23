@@ -1,0 +1,56 @@
+{
+  "id": "paradox-of-tolerance",
+  "slug": "paradox-of-tolerance",
+  "name": "寛容のパラドックス",
+  "reading": "かんようのぱらどっくす",
+  "englishName": "Paradox of tolerance",
+  "aliases": [
+    {
+      "name": "不寛容に対する寛容",
+      "type": "popular-name",
+      "language": "ja"
+    }
+  ],
+  "summary": "寛容な社会が不寛容な人々まで無制限に受け入れると、寛容そのものが失われかねないという問題。",
+  "experience": "「誰でも歓迎」の集まりが、他の人を追い出す人まで歓迎した。",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["paradox", "communication", "internet"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "政治哲学でよく論じられる問題。どこまで寛容であるべきかについては、意見が分かれている。[@sep-toleration]"
+  },
+  "profile": {
+    "subject": "寛容の限界",
+    "mechanism": "無制限の寛容が、寛容を壊す力も守ってしまう"
+  },
+  "description": [
+    "寛容を守るために不寛容を退ければ、自分も不寛容になるように見えます。退けなければ、寛容が失われるおそれがあります。"
+  ],
+  "history": [
+    "哲学者カール・ポパーが、1945年の著書『開かれた社会とその敵』の注で述べました。[@wikipedia-paradox-of-tolerance]",
+    "ジョン・ロールズは、公正な社会は不寛容な人々にも原則として寛容であるべきで、制限は、自由や安全が現実に脅かされる場合に限るべきだと論じました。[@wikipedia-paradox-of-tolerance]"
+  ],
+  "misconceptions": [
+    "気に入らない意見を封じてよいという主張ではありません。ポパーは、議論や世論で抑えられる間は、力による禁止は賢明でないとも述べています。"
+  ],
+  "limitations": [
+    "誰を「不寛容」とみなすかの判断そのものが、偏りや不寛容から生まれることがあると指摘されています。[@sep-toleration]"
+  ],
+  "relations": [
+    {
+      "targetId": "liar-paradox",
+      "type": "contrast",
+      "note": "寛容のパラドックスは社会のあり方についての難問、嘘つきのパラドックスは論理的な矛盾を示す。",
+      "common": "ある原則を、その原則自身に当てはめると困難が生じる",
+      "difference": "寛容のパラドックスは、寛容に限度を設けることで矛盾を避けられる"
+    },
+    {
+      "targetId": "echo-chamber",
+      "type": "related",
+      "note": "寛容のパラドックスで論じられる異論の制限は、行きすぎると同じ意見だけが残り、エコーチェンバーを生むことがある。"
+    }
+  ],
+  "sources": ["sep-toleration", "wikipedia-paradox-of-tolerance"],
+  "lastReviewedAt": "2026-12-23"
+}

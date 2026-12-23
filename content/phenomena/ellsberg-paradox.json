@@ -1,0 +1,56 @@
+{
+  "id": "ellsberg-paradox",
+  "slug": "ellsberg-paradox",
+  "name": "エルスバーグのパラドックス",
+  "reading": "えるすばーぐのぱらどっくす",
+  "englishName": "Ellsberg paradox",
+  "aliases": [
+    {
+      "name": "エルズバーグのパラドックス",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "確率の分かっている賭けを、確率の分からない賭けより好むために、選択の全体が一貫しなくなること。",
+  "experience": "当たる確率が「不明」の抽選より、「50%」と書かれた方を選ぶ。",
+  "categories": ["economics", "psychology"],
+  "tags": ["paradox", "decision-making", "probability"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "あいまいさを避ける人の割合は、研究によって大きく異なる。[@oechssler-roomets-2014]"
+  },
+  "profile": {
+    "subject": "確率の分からない選択肢",
+    "mechanism": "分からないことそのものを避けようとする"
+  },
+  "description": [
+    "赤と黒の玉が50個ずつ入った壺と、割合の分からない100個の壺があるとします。赤が出れば当たりの場合も、黒が出れば当たりの場合も、割合の分かる壺を選ぶ人が多くいます。",
+    "割合の分からない壺で、赤も黒も半分より少ないと考えていることになりますが、それはありえません。確率の見積もりだけでは説明できない選択です。"
+  ],
+  "history": [
+    "1961年、ダニエル・エルスバーグが論文で示しました。[@ellsberg-1961] エルスバーグは後に、ベトナム戦争についての米国の機密文書「ペンタゴン・ペーパーズ」を公表したことでも知られます。"
+  ],
+  "experiments": [
+    {
+      "title": "過去の実験のまとめ",
+      "period": "2014年",
+      "participants": "40件の、エルスバーグ型の実験",
+      "method": "壺などを使った過去の実験で、あいまいさを避けると分類された人の割合を調べました。",
+      "result": "平均すると、半数を少し超える人が、あいまいさを避けると分類されました。",
+      "sources": ["oechssler-roomets-2014"]
+    }
+  ],
+  "misconceptions": [
+    "危険を嫌うこととは異なります。割合の分かる壺にも、外れる危険はあります。避けられているのは、確率が分からないことです。"
+  ],
+  "relations": [
+    {
+      "targetId": "status-quo-bias",
+      "type": "related",
+      "note": "エルスバーグのパラドックスでは確率の分からない選択肢が避けられ、現状維持バイアスでは今の状態を変えることが避けられる。新しい選択肢の様子が分からない場面では、両方が関わりうる。"
+    }
+  ],
+  "sources": ["ellsberg-1961", "oechssler-roomets-2014"],
+  "lastReviewedAt": "2026-12-23"
+}

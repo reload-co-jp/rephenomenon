@@ -1,0 +1,70 @@
+{
+  "id": "allais-paradox",
+  "slug": "allais-paradox",
+  "name": "アレのパラドックス",
+  "reading": "あれのぱらどっくす",
+  "englishName": "Allais paradox",
+  "aliases": [
+    {
+      "name": "アレの逆説",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "確実にもらえる選択肢があるかどうかで、くじの好みが、期待効用の理論では説明できない形で変わること。",
+  "experience": "確実な話なら手堅く、どうせ運次第なら大きい方に賭けたくなる。",
+  "categories": ["economics", "psychology"],
+  "tags": ["paradox", "decision-making", "money", "probability"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "金銭のくじを使った実験で、繰り返し確かめられている。"
+  },
+  "profile": {
+    "subject": "確実な選択肢と、確率の選択肢",
+    "mechanism": "確実であることが特別に高く評価される"
+  },
+  "description": [
+    "期待効用の理論では、二つのくじに共通する部分は、どちらを選ぶかに影響しないはずです。しかし、その共通部分によって一方が「確実」になると、多くの人の選択が変わります。"
+  ],
+  "examples": [
+    "確実な割引と、大きいが当たるとは限らない割引なら前者を選ぶ。どちらも外れやすい抽選なら、割引の大きい方を選ぶ。"
+  ],
+  "history": [
+    "1953年、フランスの経済学者モーリス・アレが、当時の合理的な選択の理論を批判する論文で論じました。[@allais-1953]"
+  ],
+  "experiments": [
+    {
+      "title": "二つの組のくじ",
+      "period": "1979年",
+      "participants": "72人",
+      "method": "ほぼ確実に2400か2500が当たるくじと、確実に2400もらえる選択肢を比べてもらいました。次に、両方から同じ「66%で2400が当たる」部分を取り除き、33%で2500と、34%で2400のくじを比べてもらいました。",
+      "result": "最初の問題では82%が確実な方を選びました。次の問題では83%が、金額の大きい2500の方を選びました。二つの選択は、期待効用の理論では両立しません。",
+      "sources": ["kahneman-tversky-1979"]
+    }
+  ],
+  "misconceptions": [
+    "計算間違いを示すものとは限りません。確実さを重んじる好みは、理論の前提の方を見直す理由にもなりました。"
+  ],
+  "relations": [
+    {
+      "targetId": "ellsberg-paradox",
+      "type": "similar",
+      "note": "アレのパラドックスは確率が分かっているくじ、エルスバーグのパラドックスは確率が分からないくじで、期待効用の理論に合わない選択が現れる。",
+      "common": "標準的な意思決定の理論と、実際の選択が食い違う",
+      "difference": "アレのパラドックスは確実さ、エルスバーグのパラドックスは確率のあいまいさへの反応を扱う"
+    },
+    {
+      "targetId": "st-petersburg-paradox",
+      "type": "related",
+      "note": "サンクトペテルブルクのパラドックスは期待効用の考えを生むきっかけとなり、アレのパラドックスはその理論の限界を示した。"
+    },
+    {
+      "targetId": "loss-aversion",
+      "type": "related",
+      "note": "アレのパラドックスを説明する理論として提案されたプロスペクト理論は、損失回避も重要な要素に含む。"
+    }
+  ],
+  "sources": ["allais-1953", "kahneman-tversky-1979"],
+  "lastReviewedAt": "2026-12-23"
+}
