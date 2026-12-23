@@ -1,0 +1,64 @@
+{
+  "id": "mcnamara-fallacy",
+  "slug": "mcnamara-fallacy",
+  "name": "マクナマラの誤謬",
+  "reading": "まくなまらのごびゅう",
+  "englishName": "McNamara fallacy",
+  "aliases": [
+    {
+      "name": "Quantitative fallacy",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "数値で測れるものだけをもとに判断し、測れないものを重要ではないとみなしてしまう誤り。",
+  "experience": "電話の件数は増えた。お客さんが怒っていることは表にない。",
+  "categories": ["sociology", "mathematics-statistics"],
+  "tags": ["data", "decision-making", "work", "fallacy"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "効果や法則ではなく、判断の誤りを指す名称。"
+  },
+  "profile": {
+    "subject": "数値にできない情報",
+    "mechanism": "測れないことと、重要でないことを取り違える"
+  },
+  "description": [
+    "数値を使うことが誤りなのではありません。測りやすいものから測るうちに、測れないものが考えから抜け落ち、最後には存在しないもののように扱われることが問題です。"
+  ],
+  "examples": [
+    "学校の良し悪しを、試験の平均点だけで比べる。",
+    "病院の質を待ち時間の短さだけで評価し、患者の納得には触れない。"
+  ],
+  "history": [
+    "1960年代に米国の国防長官を務めたロバート・マクナマラにちなみます。ベトナム戦争で、敵の戦死者数などの数値を重んじ、現地の人々の感情のように測れない要素を軽んじたと批判されました。[@wikipedia-mcnamara-fallacy]",
+    "名付けたのは、社会調査の専門家ダニエル・ヤンケロビッチです。1971年の講演で、数値に頼りすぎるマーケティングの危うさを論じる際に使いました。[@wikipedia-mcnamara-fallacy]"
+  ],
+  "misconceptions": [
+    "数値より直感を信じるべきだという意味ではありません。数値に表れない情報も、別の方法で確かめることが大切です。"
+  ],
+  "relations": [
+    {
+      "targetId": "goodharts-law",
+      "type": "similar",
+      "note": "マクナマラの誤謬は測れないものを無視すること、グッドハートの法則は目標にした指標が役に立たなくなることを指す。",
+      "common": "数値の指標に頼りすぎることで判断を誤る",
+      "difference": "マクナマラの誤謬は指標に入らないもの、グッドハートの法則は指標に合わせた人々の行動が問題になる"
+    },
+    {
+      "targetId": "streetlight-effect",
+      "type": "similar",
+      "note": "マクナマラの誤謬は測れるものだけで判断すること、街灯効果は調べやすい場所だけを探すことを指す。",
+      "common": "扱いやすい情報に頼り、必要な情報を見落とす",
+      "difference": "マクナマラの誤謬には、測れないものは重要でないという思い込みが含まれる"
+    },
+    {
+      "targetId": "visibility-bias",
+      "type": "related",
+      "note": "マクナマラの誤謬では数値になったものが、可視性バイアスでは目に触れやすいものが重く扱われる。"
+    }
+  ],
+  "sources": ["wikipedia-mcnamara-fallacy"],
+  "lastReviewedAt": "2026-12-23"
+}

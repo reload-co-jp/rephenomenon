@@ -1,0 +1,75 @@
+{
+  "id": "streetlight-effect",
+  "slug": "streetlight-effect",
+  "name": "街灯効果",
+  "reading": "がいとうこうか",
+  "englishName": "Streetlight effect",
+  "aliases": [
+    {
+      "name": "街灯の下で鍵を探す",
+      "type": "popular-name",
+      "language": "ja"
+    },
+    {
+      "name": "Drunkard's search",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "答えがありそうな場所ではなく、調べやすい場所ばかりを探してしまうこと。",
+  "experience": "なくした鍵を、落とした暗がりではなく、明るい街灯の下で探す。",
+  "categories": ["psychology", "mathematics-statistics"],
+  "tags": ["data", "judgment", "attention", "work"],
+  "classification": ["popular-term", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "たとえ話に由来する。特定の研究分野で、調べやすい対象への偏りを確かめた例がある。[@adams-2018]"
+  },
+  "profile": {
+    "subject": "調べる場所や対象",
+    "mechanism": "手間のかからない所から探し、そこで満足してしまう"
+  },
+  "description": [
+    "たとえ話では、酔った人が街灯の下で鍵を探しています。どこで落としたのかと尋ねられると「向こうの公園だ」と答え、ここを探す理由は「明るいから」だと言います。[@wikipedia-streetlight-effect]",
+    "研究や仕事では、手に入りやすいデータや測りやすい数値だけで結論を出すことへの戒めとして使われます。"
+  ],
+  "examples": [
+    "利用者の不満を知りたいのに、集計しやすい閲覧数だけを分析する。",
+    "不具合の原因を、自分がよく知っている部分だけで探し続ける。"
+  ],
+  "history": [
+    "似た話は古くからあり、中東の説話の人物ナスレッディンの物語にも、家の中でなくした指輪を明るい庭で探す話があります。社会科学では、1964年に哲学者エイブラハム・カプランが「酔っぱらいの探し物の原理」として取り上げました。[@wikipedia-streetlight-effect]"
+  ],
+  "experiments": [
+    {
+      "title": "気候変動と紛争の研究は、どこを調べているか",
+      "period": "2018年",
+      "participants": "気候変動と紛争の関係を扱った論文",
+      "method": "研究を体系的に集め、対象になった地域に偏りがあるかを調べました。",
+      "result": "研究は、調べやすい一部の地域に集中していました。著者らは、この偏りのために、気候変動と紛争の結びつきが強調されすぎていると論じました。",
+      "sources": ["adams-2018"]
+    }
+  ],
+  "misconceptions": [
+    "調べやすい所から始めること自体は、間違いではありません。そこに答えがある見込みを考えず、他を探さないことが問題になります。"
+  ],
+  "limitations": [
+    "2018年の研究に対しては、偏りはあっても、著者らが言うような影響はないという反論もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "visibility-bias",
+      "type": "similar",
+      "note": "街灯効果は調べやすい場所だけを探すこと、可視性バイアスは見えやすいものから全体を判断することを指す。",
+      "common": "見えやすく、手に入りやすい情報に偏る",
+      "difference": "街灯効果は探す側の行動、可視性バイアスは目に入る情報の偏りに注目する"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "街灯効果は手間のかからない場所に、確証バイアスは自分の考えに合う情報に、探す範囲が偏る。"
+    }
+  ],
+  "sources": ["adams-2018", "wikipedia-streetlight-effect"],
+  "lastReviewedAt": "2026-12-23"
+}
