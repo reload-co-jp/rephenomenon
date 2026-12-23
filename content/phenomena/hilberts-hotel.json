@@ -1,0 +1,56 @@
+{
+  "id": "hilberts-hotel",
+  "slug": "hilberts-hotel",
+  "name": "ヒルベルトの無限ホテル",
+  "reading": "ひるべるとのむげんほてる",
+  "englishName": "Hilbert's Hotel",
+  "aliases": [
+    {
+      "name": "無限ホテルのパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ヒルベルトのホテル",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "無限に部屋があるホテルは、満室でも新しい客を泊められるという、無限の不思議な性質を示す思考実験。",
+  "experience": "「満室です。でも、少しずつ部屋を移っていただければ泊まれます」",
+  "categories": ["mathematics-statistics", "philosophy"],
+  "tags": ["paradox", "thought-experiment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "数学的には矛盾がなく、無限集合の性質として説明できる。"
+  },
+  "profile": {
+    "subject": "無限にある部屋と客",
+    "mechanism": "一部を取り出しても、全体と一対一に対応させられる"
+  },
+  "description": [
+    "1号室の客を2号室へ、2号室の客を3号室へと、全員に一つ隣へ移ってもらえば、1号室が空きます。最後の部屋がないので、行き場のない客は出ません。",
+    "全員が部屋番号の2倍の部屋へ移れば、奇数の部屋がすべて空き、無限の人数の新しい客も泊まれます。[@sep-infinity]"
+  ],
+  "history": [
+    "数学者ダフィット・ヒルベルトが1920年代半ばの講義で紹介し、1947年にジョージ・ガモフの著書で広く知られるようになりました。[@wikipedia-hilberts-hotel]"
+  ],
+  "misconceptions": [
+    "どのような無限でも受け入れられるわけではありません。整数のように番号を付けて数えられる無限の客は泊まれますが、小数で表される数すべてと同じだけの客は泊まりきれません。"
+  ],
+  "relations": [
+    {
+      "targetId": "achilles-and-the-tortoise",
+      "type": "related",
+      "note": "ヒルベルトの無限ホテルは無限にあるものの数え方、アキレスと亀は無限に分けられる距離と時間を通じて、無限についての直感を問い直す。"
+    },
+    {
+      "targetId": "infinite-monkey-theorem",
+      "type": "related",
+      "note": "ヒルベルトの無限ホテルと無限の猿定理は、どちらも有限の世界の感覚が、無限を考えるときには通用しないことを示す。"
+    }
+  ],
+  "sources": ["sep-infinity", "wikipedia-hilberts-hotel"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "abilene-paradox",
+  "slug": "abilene-paradox",
+  "name": "アビリーンのパラドックス",
+  "reading": "あびりーんのぱらどっくす",
+  "englishName": "Abilene paradox",
+  "aliases": [],
+  "summary": "全員が内心では望んでいないのに、ほかの人は望んでいると思い込み、集団で誰も望まないことを決めてしまうこと。",
+  "experience": "誰も乗り気でない飲み会が、毎年なぜか開かれている。",
+  "categories": ["sociology", "psychology"],
+  "tags": ["paradox", "decision-making", "social-influence", "work"],
+  "classification": ["popular-term", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "逸話から作られた概念。土台となる、互いの本心を誤解する現象は、[[pluralistic-ignorance|多元的無知]]として研究されている。"
+  },
+  "profile": {
+    "subject": "集団の決定と、一人ひとりの本心",
+    "mechanism": "反対なのは自分だけだと思い、賛成のふりをする"
+  },
+  "description": [
+    "意見の対立ではなく、一致していることに気づけないのが問題です。全員が反対なのに、誰もそれを口にしないため、計画が進みます。"
+  ],
+  "examples": [
+    "会議の全員が無理だと思っている企画が、反対意見のないまま承認される。"
+  ],
+  "history": [
+    "1974年、経営学者のジェリー・ハーヴェイが発表しました。[@harvey-1974] 暑い日に、家族が片道何十キロも離れたアビリーンの町へ食事に出かけ、帰宅してから、誰も行きたくなかったと分かる逸話に基づきます。[@wikipedia-abilene-paradox]"
+  ],
+  "misconceptions": [
+    "多数派に押し切られることではありません。多数派そのものが、実際には存在していません。"
+  ],
+  "relations": [
+    {
+      "targetId": "pluralistic-ignorance",
+      "type": "similar",
+      "note": "アビリーンのパラドックスは誰も望まない集団の決定に至ること、多元的無知は周りの本心を互いに誤解している状態を指す。",
+      "common": "本心を言わないため、周りも賛成していると思い込む",
+      "difference": "アビリーンのパラドックスは、その誤解から生まれる決定や行動に注目する"
+    },
+    {
+      "targetId": "groupthink",
+      "type": "confused-with",
+      "note": "アビリーンのパラドックスでは内心で反対のまま従い、集団思考ではまとまりを重んじるうちに、異論や別の案の検討が妨げられる。",
+      "common": "異論が出ないまま、集団がまずい決定をする",
+      "difference": "アビリーンのパラドックスでは、一人ひとりが内心では決定に反対している"
+    }
+  ],
+  "sources": ["harvey-1974", "wikipedia-abilene-paradox"],
+  "lastReviewedAt": "2026-12-23"
+}

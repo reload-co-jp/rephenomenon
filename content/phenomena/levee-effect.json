@@ -1,0 +1,66 @@
+{
+  "id": "levee-effect",
+  "slug": "levee-effect",
+  "name": "堤防効果",
+  "reading": "ていぼうこうか",
+  "englishName": "Levee effect",
+  "aliases": [
+    {
+      "name": "堤防のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "堤防で洪水が減ると、守られた土地に人や建物が集まり、堤防が破れたときの被害がかえって大きくなりうること。",
+  "experience": "高い堤防ができて安心し、川沿いに新しい住宅地が広がる。",
+  "categories": ["sociology", "behavior"],
+  "tags": ["decision-making", "expectation", "paradox"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "supported",
+    "note": "堤防の整備後に宅地の開発が進むことは確かめられている。[@georgic-klaiber-2021] 全体の危険が増えるかどうかは、場所によって異なる。"
+  },
+  "profile": {
+    "subject": "堤防で守られた土地",
+    "mechanism": "小さな洪水が減って安心感が生まれ、開発が進む"
+  },
+  "description": [
+    "堤防は、ふだんの洪水をたしかに減らします。しかし、想定を超える水が来れば、集まった住宅や工場がまとめて被害を受けます。洪水を経験しなくなることで、危険の記憶も薄れます。"
+  ],
+  "examples": ["堤防の完成後、水につかりやすかった低い土地に商業施設が建つ。"],
+  "history": [
+    "洪水と人の暮らしの関係を調べる研究の中で論じられてきました。近年は、洪水と社会が互いに影響し合う様子を、数理モデルで表す研究も行われています。[@di-baldassarre-2013]"
+  ],
+  "experiments": [
+    {
+      "title": "堤防と新しい住宅",
+      "period": "2021年",
+      "participants": "米国の、堤防で守られた地域と守られていない地域",
+      "method": "新しい堤防ができる前後で、住宅の開発の進み方がどう変わったかを、堤防のない地域と比べました。",
+      "result": "新しい堤防ができた地域では、住宅の開発の速さが50%以上高まりました。影響は、弱まりながらも数十年続きました。",
+      "sources": ["georgic-klaiber-2021"]
+    }
+  ],
+  "research": [
+    "効果は主に所得の高い国で確かめられてきました。所得の低い国でも同じことが起こるかを調べるため、バングラデシュの川沿いで、守られ方の異なる地域を比べた研究も行われています。[@ferdous-2019]"
+  ],
+  "misconceptions": [
+    "堤防を作らない方がよいという意味ではありません。土地の使い方や避難の計画と組み合わせる必要を示すものです。"
+  ],
+  "relations": [
+    {
+      "targetId": "peltzman-effect",
+      "type": "similar",
+      "note": "堤防効果では守られた土地の開発が進み、ペルツマン効果では安全対策を受けた人の行動が大胆になる。",
+      "common": "安全対策への安心が、対策の効果の一部を打ち消す",
+      "difference": "堤防効果は土地の利用という社会全体の長期的な変化、ペルツマン効果は主に個人の行動を扱う"
+    },
+    {
+      "targetId": "preparedness-paradox",
+      "type": "related",
+      "note": "備えのパラドックスも堤防効果も、対策が成功して被害を見なくなることで、残っている危険が軽く見られることに関わる。"
+    }
+  ],
+  "sources": ["georgic-klaiber-2021", "di-baldassarre-2013", "ferdous-2019"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "ganter-strube-2009",
+  "type": "paper",
+  "title": "Finding hedges by chasing weasels: Hedge detection using Wikipedia tags and shallow linguistic features",
+  "authors": ["Viola Ganter", "Michael Strube"],
+  "publication": "Proceedings of the ACL-IJCNLP 2009 Conference Short Papers",
+  "publishedAt": "2009",
+  "doi": "10.3115/1667583.1667636"
+}

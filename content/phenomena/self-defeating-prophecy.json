@@ -1,0 +1,77 @@
+{
+  "id": "self-defeating-prophecy",
+  "slug": "self-defeating-prophecy",
+  "name": "自己破壊的予言",
+  "reading": "じこはかいてきよげん",
+  "englishName": "Self-defeating prophecy",
+  "aliases": [
+    {
+      "name": "自滅的予言",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "予言の自己破壊",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Prophet's dilemma",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "予測が発表されたことで人々が行動を変え、その結果、予測された出来事が起こらなくなること。",
+  "experience": "「大渋滞の予想」を見て皆が出発をずらし、道はすいていた。",
+  "categories": ["sociology"],
+  "tags": ["expectation", "social-influence", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "社会の予測について論じるときに使われる概念。どの程度起こるかは、予測の内容と人々の反応による。"
+  },
+  "profile": {
+    "subject": "予測と、それを知った人々の行動",
+    "mechanism": "予測を避けようとする行動が、結果を変える"
+  },
+  "description": [
+    "天気と違い、人の行動が関わる出来事では、予測そのものが結果に影響します。警告が役立ったために外れた予測は、失敗とは言い切れません。[@wikipedia-self-defeating-prophecy]"
+  ],
+  "examples": [
+    "電力不足の予測を受けて節電が進み、停電が起こらずに済む。",
+    "商品の品切れを伝える報道で増産が行われ、品切れにならない。"
+  ],
+  "experiments": [
+    {
+      "title": "感染の予測を組み込んだモデル",
+      "period": "2020年",
+      "method": "感染の広がりを表す数理モデルに、人々が予測を見て接触を減らすという反応を加え、感染の山がどう変わるかを計算しました。",
+      "result": "人々の反応が速いほど、感染の山は低くなりました。現在の感染状況に反応するより、予測に反応する方が、山は低くなりました。",
+      "sources": ["record-pershing-2020"]
+    }
+  ],
+  "misconceptions": [
+    "外れた予測が、すべて自己破壊的予言だったわけではありません。予測を知った人の行動が結果を変えたことを、別に確かめる必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "self-fulfilling-prophecy",
+      "type": "contrast",
+      "note": "自己破壊的予言では予測への反応がその実現を妨げ、予言の自己成就では予測への反応がそれを現実にする。",
+      "common": "予測を知った人々の行動が、結果を変える",
+      "difference": "自己破壊的予言は予測を外れさせ、予言の自己成就は予測を実現させる"
+    },
+    {
+      "targetId": "preparedness-paradox",
+      "type": "cause-effect",
+      "note": "自己破壊的予言で警告どおりの被害が防がれると、警告が大げさだったと見られ、備えのパラドックスが生じることがある。"
+    },
+    {
+      "targetId": "psychological-reactance",
+      "type": "related",
+      "note": "自己破壊的予言は、予測されたことへの反発から起こる場合がある。心理的リアクタンスは、自由を制限されたと感じたときの反発を指す。"
+    }
+  ],
+  "sources": ["record-pershing-2020", "wikipedia-self-defeating-prophecy"],
+  "lastReviewedAt": "2026-12-23"
+}

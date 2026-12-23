@@ -1,0 +1,76 @@
+{
+  "id": "law-of-triviality",
+  "slug": "law-of-triviality",
+  "name": "自転車置き場の議論",
+  "reading": "じてんしゃおきばのぎろん",
+  "englishName": "Law of triviality",
+  "aliases": [
+    {
+      "name": "パーキンソンの凡俗法則",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "凡俗法則",
+      "type": "abbreviation",
+      "language": "ja"
+    },
+    {
+      "name": "自転車置き場の色",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Bikeshedding",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "バイクシェディング",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "重要で難しい議題より、誰にでも意見の言える些細な議題に、議論の時間が多く使われるという指摘。",
+  "experience": "予算はすぐ通ったのに、懇親会の店選びで30分もめた。",
+  "categories": ["sociology", "behavior"],
+  "tags": ["work", "decision-making", "software"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "組織を風刺した著作に由来する。会議で広く成り立つことを示す研究は、ここでは確認できていない。"
+  },
+  "profile": {
+    "subject": "会議での時間の配分",
+    "mechanism": "理解しやすい議題ほど、多くの人が口を出せる"
+  },
+  "description": [
+    "難しい議題では「詳しい人が確かめたはず」と考えて黙り、身近な議題では誰もが自分の考えを示せるため、議論が長引くという説明です。[@wikipedia-law-of-triviality]"
+  ],
+  "examples": [
+    "新しいサービスの安全対策は質問なしで承認され、ボタンの色で意見が割れる。",
+    "プログラムの大きな設計変更は素通りし、変数の名前に指摘が集まる。"
+  ],
+  "history": [
+    "1957年、英国のC・N・パーキンソンが、原子炉の建設はすぐ承認する一方で、自転車置き場の屋根などには長い時間をかける架空の委員会を描きました。[@wikipedia-law-of-triviality]",
+    "1999年、開発者のポール＝ヘニング・カンプが、OSの開発者どうしの議論でこの話を引き、ソフトウェア開発の世界に広まりました。[@kamp-1999]"
+  ],
+  "misconceptions": [
+    "小さな議題がすべて無意味だということではありません。問題になるのは、重要さと使う時間が釣り合わないことです。",
+    "「仕事は、与えられた時間を使い切るまで膨らむ」というパーキンソンの法則とは別のものです。提唱者は同じです。"
+  ],
+  "relations": [
+    {
+      "targetId": "pluralistic-ignorance",
+      "type": "related",
+      "note": "自転車置き場の議論では、難しい議題に疑問があっても、周りが黙っているため問題ないと考えることがある。多元的無知は、互いの本心を誤解したまま沈黙や同調が続く状態を指す。"
+    },
+    {
+      "targetId": "illusion-of-explanatory-depth",
+      "type": "related",
+      "note": "自転車置き場の議論は分かりやすい議題に意見が集まることを、説明深度の錯覚は物事の仕組みを実際より理解していると感じることを指す。"
+    }
+  ],
+  "sources": ["kamp-1999", "wikipedia-law-of-triviality"],
+  "lastReviewedAt": "2026-12-23"
+}

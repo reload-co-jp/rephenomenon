@@ -1,0 +1,10 @@
+{
+  "id": "foote-yoder-1997",
+  "type": "paper",
+  "title": "Big Ball of Mud",
+  "authors": ["Brian Foote", "Joseph Yoder"],
+  "publication": "Fourth Conference on Patterns Languages of Programs (PLoP '97)",
+  "publishedAt": "1997",
+  "url": "http://www.laputan.org/mud/",
+  "accessedAt": "2026-12-23"
+}

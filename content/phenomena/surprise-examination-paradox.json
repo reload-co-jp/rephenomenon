@@ -1,0 +1,61 @@
+{
+  "id": "surprise-examination-paradox",
+  "slug": "surprise-examination-paradox",
+  "name": "抜き打ちテストのパラドックス",
+  "reading": "ぬきうちてすとのぱらどっくす",
+  "englishName": "Surprise test paradox",
+  "aliases": [
+    {
+      "name": "予期せぬ絞首刑のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "死刑囚のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Unexpected hanging paradox",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「来週、抜き打ちテストをする」という予告は、推論すると実行できないはずなのに、実際には実行できてしまうという問題。",
+  "experience": "「抜き打ちは不可能」と証明した生徒が、水曜のテストに驚いた。",
+  "categories": ["philosophy"],
+  "tags": ["paradox", "expectation"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "問題として確立しているが、推論のどこに誤りがあるかについて、定まった答えはない。[@sep-epistemic-paradoxes]"
+  },
+  "profile": {
+    "subject": "予告と、それを知った人の知識",
+    "mechanism": "最後の日から順に消していくと、すべての日が消える"
+  },
+  "description": [
+    "授業が月、水、金にあるとします。金曜まで何もなければ、その日だと分かるので抜き打ちになりません。金曜が消えると、火曜の時点で水曜だと分かるため、水曜も消えます。同じように月曜も消え、テストはできないという結論になります。[@sep-epistemic-paradoxes]",
+    "ところが、そう信じた生徒にとって、水曜のテストは完全な不意打ちです。先生の予告は守られたことになります。"
+  ],
+  "examples": [
+    "誕生日の前に「今週、予想できない日に祝う」と言われ、考えるほど祝われる日がなくなっていく。"
+  ],
+  "misconceptions": [
+    "「最終日にはできない」という最初の一歩だけなら、多くの人が納得します。難しいのは、それを前の日にも順に当てはめてよいのかという点です。"
+  ],
+  "relations": [
+    {
+      "targetId": "liar-paradox",
+      "type": "related",
+      "note": "抜き打ちテストのパラドックスを、予告が自分自身の知られ方に触れる文とみなし、嘘つきのパラドックスのような自己言及と結びつける考え方がある。"
+    },
+    {
+      "targetId": "sorites-paradox",
+      "type": "related",
+      "note": "抜き打ちテストのパラドックスも砂山のパラドックスも、一歩ずつはもっともらしい推論を繰り返すことで、受け入れがたい結論に至る。"
+    }
+  ],
+  "sources": ["sep-epistemic-paradoxes"],
+  "lastReviewedAt": "2026-12-23"
+}

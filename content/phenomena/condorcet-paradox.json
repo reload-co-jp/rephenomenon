@@ -1,0 +1,63 @@
+{
+  "id": "condorcet-paradox",
+  "slug": "condorcet-paradox",
+  "name": "コンドルセのパラドックス",
+  "reading": "こんどるせのぱらどっくす",
+  "englishName": "Condorcet paradox",
+  "aliases": [
+    {
+      "name": "投票のパラドックス",
+      "type": "synonym",
+      "language": "ja",
+      "note": "一票では結果がほぼ変わらないのに投票する人が多いという問題を指す場合もある。"
+    },
+    {
+      "name": "投票の逆説",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "一人ひとりの好みに矛盾がなくても、多数決で二つずつ比べると、勝ち負けがじゃんけんのように循環することがある現象。",
+  "experience": "カレーは寿司に、寿司は焼肉に、焼肉はカレーに多数決で勝った。",
+  "categories": ["mathematics-statistics", "sociology"],
+  "tags": ["paradox", "decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "起こりうることは数学的に示せる。実際の選挙で起こることは、まれだとする調査がある。[@barbaro-kurella-2025]"
+  },
+  "profile": {
+    "subject": "多数決による集団の好み",
+    "mechanism": "組み合わせごとに、多数派の顔ぶれが入れ替わる"
+  },
+  "description": [
+    "3人の好みの順が「A、B、C」「B、C、A」「C、A、B」だとします。AとBではAが2対1で勝ち、BとCではBが、CとAではCが勝ちます。どれを選んでも、それより好まれる案が残ります。[@sep-voting-methods]",
+    "この場合、二つずつ順に決めていくと、比べる順番によって最後に残る案が変わります。"
+  ],
+  "examples": ["三つの旅行先を二つずつ多数決で比べたら、決まらなくなった。"],
+  "history": [
+    "18世紀のフランスの思想家、コンドルセ侯爵の名にちなみます。20世紀には、ケネス・アローが、望ましい条件をすべて満たす集団の決め方は作れないことを証明し、投票の研究が大きく発展しました。"
+  ],
+  "experiments": [
+    {
+      "title": "253の選挙の世論調査を調べる",
+      "period": "2025年",
+      "participants": "59か国、253の選挙の世論調査",
+      "method": "有権者の政党の好みから、多数決の循環が起きているかを調べました。",
+      "result": "確かな循環は、一つも見つかりませんでした。著者らは、現実の選挙での重要性はほとんどないと結論づけました。",
+      "sources": ["barbaro-kurella-2025"]
+    }
+  ],
+  "misconceptions": [
+    "有権者が気まぐれなために起こるのではありません。一人ひとりの好みが筋の通ったものであっても起こります。"
+  ],
+  "relations": [
+    {
+      "targetId": "simpsons-paradox",
+      "type": "related",
+      "note": "コンドルセのパラドックスとシンプソンのパラドックスは、どちらも個々に見たときの関係が、まとめたときには保たれないことを示す。前者は好み、後者は割合を扱う。"
+    }
+  ],
+  "sources": ["sep-voting-methods", "barbaro-kurella-2025"],
+  "lastReviewedAt": "2026-12-23"
+}

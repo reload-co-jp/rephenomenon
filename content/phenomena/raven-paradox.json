@@ -1,0 +1,63 @@
+{
+  "id": "raven-paradox",
+  "slug": "raven-paradox",
+  "name": "ヘンペルのカラス",
+  "reading": "へんぺるのからす",
+  "englishName": "Raven paradox",
+  "aliases": [
+    {
+      "name": "カラスのパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "確証のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Hempel's paradox",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「すべてのカラスは黒い」という説が、緑のリンゴのような無関係に見えるものの観察でも支持されてしまうという問題。",
+  "experience": "部屋で緑のリンゴを見つけ、カラスの研究が一歩進んだ？",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["paradox", "data"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "科学哲学でよく知られた問題。確率を使った説明が有力だが、解決のしかたは一つではない。"
+  },
+  "profile": {
+    "subject": "仮説と証拠の関係",
+    "mechanism": "論理的に同じ意味の文に言い換えると、支持する証拠の範囲が広がる"
+  },
+  "description": [
+    "「すべてのカラスは黒い」は、「黒くないものは、どれもカラスではない」と論理的に同じ意味です。緑のリンゴは後の文に合う例なので、前の文も支持することになります。[@sep-confirmation]",
+    "よくある説明では、リンゴもわずかな証拠にはなると認めます。ただし、黒くないものはカラスに比べて圧倒的に多いため、リンゴを一つ見ても、確かさはほとんど増えません。"
+  ],
+  "history": [
+    "哲学者カール・ヘンペルが1930年代から1940年代にかけて、証拠が仮説を支持するとはどういうことかを論じる中で示しました。[@sep-confirmation]"
+  ],
+  "misconceptions": [
+    "リンゴを調べればカラスの色が分かる、という主張ではありません。「仮説に合う例は仮説を支持する」という素朴な考えの問題点を示すものです。"
+  ],
+  "relations": [
+    {
+      "targetId": "confirmation-bias",
+      "type": "confused-with",
+      "note": "ヘンペルのカラスは証拠と仮説の論理的な関係についての問題、確証バイアスは自分の考えに合う情報を重んじる心理的な傾向を指す。",
+      "common": "仮説に合う例を集めることの意味が問われる",
+      "difference": "ヘンペルのカラスは論理の問題で、人の思い込みを扱うものではない"
+    },
+    {
+      "targetId": "base-rate-fallacy",
+      "type": "related",
+      "note": "ヘンペルのカラスを確率で説明するときには、カラスと黒くないものの数の違いを考える。基準率の無視は、このような全体での割合を軽く見る誤りを指す。"
+    }
+  ],
+  "sources": ["sep-confirmation"],
+  "lastReviewedAt": "2026-12-23"
+}

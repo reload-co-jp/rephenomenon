@@ -1,0 +1,64 @@
+{
+  "id": "grandfather-paradox",
+  "slug": "grandfather-paradox",
+  "name": "親殺しのパラドックス",
+  "reading": "おやごろしのぱらどっくす",
+  "englishName": "Grandfather paradox",
+  "aliases": [
+    {
+      "name": "祖父殺しのパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "祖父のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "タイムパラドックス",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "過去への旅で生じる矛盾全般を指すことが多い。"
+    }
+  ],
+  "summary": "過去へ戻って自分の先祖の命を奪うと、自分は生まれず、過去へ戻ることもできなくなるという、時間旅行の問題。",
+  "experience": "過去を変えて出発の理由が消えたら、誰が過去を変えたのだろう。",
+  "categories": ["philosophy", "physics"],
+  "tags": ["paradox", "thought-experiment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "時間旅行を論じるときの代表的な思考実験。過去への時間旅行が可能だと示すものではない。"
+  },
+  "profile": {
+    "subject": "過去への時間旅行",
+    "mechanism": "結果が、自分の原因をなくしてしまう"
+  },
+  "description": [
+    "過去への時間旅行が不可能であることの証拠とされることがあります。一方で、旅行はできても、過去を変えることだけができないという考え方もあります。[@sep-time-travel]"
+  ],
+  "mechanism": [
+    "哲学者デイヴィッド・ルイスは、旅行者は、銃の故障や足を滑らせるといったありふれた理由で失敗すると考えました。先祖が生き延びたことは、すでに起きた事実だからです。[@sep-time-travel]",
+    "別の過去へ移動するだけで、元の過去は変わらないという考え方もあります。その場合、矛盾は生じませんが、自分の過去を変えたとは言えなくなります。"
+  ],
+  "misconceptions": [
+    "時間旅行が不可能だと証明したわけではありません。示しているのは、過去を変えて矛盾を生むことはできない、という点です。"
+  ],
+  "relations": [
+    {
+      "targetId": "twin-paradox",
+      "type": "contrast",
+      "note": "親殺しのパラドックスは過去への旅で生じる矛盾を、双子のパラドックスは高速で移動すると時間の進み方が変わることを扱う。",
+      "common": "時間についての常識を問い直す",
+      "difference": "双子のパラドックスのような時間のずれは、実験で確かめられている"
+    },
+    {
+      "targetId": "laplaces-demon",
+      "type": "related",
+      "note": "親殺しのパラドックスは過去を変えられるか、ラプラスの悪魔は未来があらかじめ決まっているかを通じて、自由な行動と時間の関係を考えさせる。"
+    }
+  ],
+  "sources": ["sep-time-travel"],
+  "lastReviewedAt": "2026-12-23"
+}

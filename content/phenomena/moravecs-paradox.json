@@ -1,0 +1,56 @@
+{
+  "id": "moravecs-paradox",
+  "slug": "moravecs-paradox",
+  "name": "モラベックのパラドックス",
+  "reading": "もらべっくのぱらどっくす",
+  "englishName": "Moravec's paradox",
+  "aliases": [
+    {
+      "name": "モラヴェックのパラドックス",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "コンピューターには、人が難しいと感じる計算や推論より、幼児にもできる知覚や動作の方が難しいという指摘。",
+  "experience": "将棋で名人に勝つ機械が、洗濯物をうまくたためない。",
+  "categories": ["information-science", "cognition"],
+  "tags": ["paradox", "perception", "software"],
+  "classification": ["academic-concept", "hypothesis"],
+  "confidence": {
+    "level": "supported",
+    "note": "人工知能の研究の経験から述べられたもので、厳密な法則ではない。技術の進歩によって、当てはまる範囲は変わる。"
+  },
+  "profile": {
+    "subject": "人と機械の、得意と不得意",
+    "mechanism": "人が無意識に行うことほど、複雑な処理が隠れている"
+  },
+  "description": [
+    "人にとって歩くことや顔を見分けることは簡単です。しかし、それは長い進化で磨かれた高度な能力で、難しさに気づいていないだけだと説明されます。"
+  ],
+  "examples": [
+    "難しい計算は一瞬で終わるのに、散らかった部屋の片付けは苦手なロボット。"
+  ],
+  "mechanism": [
+    "ロボット研究者のハンス・モラベックは、進化の歴史が長い能力ほど、機械で再現するのが難しいと考えました。数学や論理は、人が最近身につけたため、比較的まねしやすいことになります。[@wikipedia-moravecs-paradox]"
+  ],
+  "history": [
+    "1980年代に、モラベックやロドニー・ブルックス、マービン・ミンスキーらが論じました。1988年、モラベックは、知能検査で大人並みの成績を出させるのは比較的簡単だが、知覚や動きで1歳児の能力を持たせるのは難しいと書いています。[@wikipedia-moravecs-paradox]"
+  ],
+  "limitations": [
+    "画像や音声の認識のように、その後大きく進歩した分野もあります。進化にかかった時間と難しさの関係は、仮説の段階です。"
+  ],
+  "relations": [
+    {
+      "targetId": "chinese-room",
+      "type": "related",
+      "note": "モラベックのパラドックスは機械にとって何が難しいか、中国語の部屋は機械が言葉を理解していると言えるかを通じて、知能とは何かを考えさせる。"
+    },
+    {
+      "targetId": "curse-of-knowledge",
+      "type": "related",
+      "note": "モラベックのパラドックスでは無意識にできることの難しさに、知識の呪いでは知っていることを知らない人の難しさに、気づきにくい。"
+    }
+  ],
+  "sources": ["wikipedia-moravecs-paradox"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "impression-management",
+  "slug": "impression-management",
+  "name": "印象管理",
+  "reading": "いんしょうかんり",
+  "englishName": "Impression management",
+  "aliases": [
+    {
+      "name": "印象操作",
+      "type": "synonym",
+      "language": "ja",
+      "note": "日本語では、情報の見せ方で他者や出来事の印象を意図的にゆがめるという、批判的な意味で使われることも多い。"
+    },
+    {
+      "name": "自己呈示",
+      "type": "synonym",
+      "language": "ja",
+      "note": "自分についての印象に限って使う。印象管理とほぼ同じ意味で用いられることが多い。"
+    },
+    {
+      "name": "Self-presentation",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "他人が自分に抱く印象を、言葉、服装、態度などによって調整しようとすること。",
+  "experience": "来客の前だけ、本棚の難しそうな本を手前に置く。",
+  "categories": ["sociology", "psychology"],
+  "tags": ["self-perception", "communication", "work", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established"
+  },
+  "profile": {
+    "subject": "他人から見た自分の印象",
+    "mechanism": "見せたい自分に合わせて、言動や情報を選ぶ"
+  },
+  "description": [
+    "面接で服装を整える、SNSに載せる写真を選ぶといった、日常の行動の多くに含まれます。能力や親しみやすさを示すだけでなく、弱さを見せて助けを得ようとする場合もあります。"
+  ],
+  "examples": [
+    "面接では落ち着いた服を選び、友人との集まりでは好きな服を着る。",
+    "失敗談を話して、親しみやすい人だと思ってもらおうとする。"
+  ],
+  "mechanism": [
+    "1990年の理論的なまとめは、印象管理を二つの過程に分けました。印象を調整したいと思う「動機づけ」と、どのような印象をどう作るかを決める「構築」です。[@leary-kowalski-1990]",
+    "動機の強さには、その印象が目標に関わるか、得たい結果にどれだけ価値があるか、望む姿と今の見られ方がどれだけずれているかが影響するとされます。[@leary-kowalski-1990]"
+  ],
+  "history": [
+    "社会学者アーヴィング・ゴフマンは、1950年代の著作で、人の振る舞いを舞台での演技にたとえて論じました。その後、社会心理学でも研究が広がり、1990年にはマーク・リアリーとロビン・コワルスキが、それまでの研究を整理しました。[@leary-kowalski-1990]"
+  ],
+  "misconceptions": [
+    "うそをつくこととは限りません。本当の自分の中から、場面に合う面を選んで見せることも含みます。",
+    "いつも意識的に行われるわけではなく、習慣になっている場合もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "印象管理では、服装など目立つ特徴を整えることがある。ハロー効果は、そうした特徴が他の評価にも影響する傾向を指す。"
+    },
+    {
+      "targetId": "spotlight-effect",
+      "type": "related",
+      "note": "印象管理は見られ方を調整する行動で、スポットライト効果は、自分が注目されている程度を高く見積もる傾向を指す。"
+    }
+  ],
+  "sources": ["leary-kowalski-1990"],
+  "lastReviewedAt": "2026-12-23"
+}

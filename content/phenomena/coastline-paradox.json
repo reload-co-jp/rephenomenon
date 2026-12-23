@@ -1,0 +1,54 @@
+{
+  "id": "coastline-paradox",
+  "slug": "coastline-paradox",
+  "name": "海岸線のパラドックス",
+  "reading": "かいがんせんのぱらどっくす",
+  "englishName": "Coastline paradox",
+  "aliases": [],
+  "summary": "海岸線の長さは、細かく測るほど長くなり、一つの値に決まらないという問題。",
+  "experience": "同じ島なのに、資料によって海岸線の長さが大きく違う。",
+  "categories": ["mathematics-statistics", "nature"],
+  "tags": ["paradox", "data", "nature-observation"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "地図の測定で確かめられ、フラクタルの考え方で説明される。[@mandelbrot-1967]"
+  },
+  "profile": {
+    "subject": "入り組んだ線の長さ",
+    "mechanism": "物差しを短くするほど、小さな出入りが加わる"
+  },
+  "description": [
+    "100キロの物差しでは小さな湾を飛び越えてしまいますが、1キロの物差しなら湾に沿って測れます。岩や小石の輪郭まで測れば、さらに長くなります。",
+    "まっすぐな棒なら、細かく測るほど一つの値に近づきます。海岸線では、細かい部分にも似たような出入りが現れるため、そうなりません。"
+  ],
+  "examples": [
+    "国どうしで海岸線の長さを比べるときに、測り方が違うと順位が入れ替わる。"
+  ],
+  "history": [
+    "数学者ルイス・フライ・リチャードソンが、測る単位によって長さが変わることを体系的に調べました。[@wikipedia-coastline-paradox]",
+    "1967年、ブノワ・マンデルブロが「英国の海岸線の長さはどれくらいか」と題する論文で、入り組み方の度合いを、整数でない次元で表せることを示しました。[@mandelbrot-1967]"
+  ],
+  "misconceptions": [
+    "島の面積まで決まらないわけではありません。面積は、細かく測るほど一つの値に近づきます。"
+  ],
+  "limitations": [
+    "現実の海岸線を無限に細かく測ることはできません。長さを示すときは、どの細かさで測ったかを添える必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "sorites-paradox",
+      "type": "related",
+      "note": "海岸線のパラドックスは長さ、砂山のパラドックスは言葉の境目について、はっきり決まっていると思っていたものが定まらないことを示す。"
+    },
+    {
+      "targetId": "achilles-and-the-tortoise",
+      "type": "contrast",
+      "note": "海岸線のパラドックスでは細かく分けるほど長さが増え続け、アキレスと亀では無限に分けても合計は有限になる。",
+      "common": "限りなく細かく分けて考えるときに直感が裏切られる",
+      "difference": "細かく分けたものの合計が、増え続けるか、一定の値に収まるかが異なる"
+    }
+  ],
+  "sources": ["mandelbrot-1967", "wikipedia-coastline-paradox"],
+  "lastReviewedAt": "2026-12-23"
+}

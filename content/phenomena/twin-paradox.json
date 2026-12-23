@@ -1,0 +1,62 @@
+{
+  "id": "twin-paradox",
+  "slug": "twin-paradox",
+  "name": "双子のパラドックス",
+  "reading": "ふたごのぱらどっくす",
+  "englishName": "Twin paradox",
+  "aliases": [
+    {
+      "name": "時計のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ウラシマ効果",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "高速で移動した人の時間が遅れる現象を指す、日本での呼び名。"
+    }
+  ],
+  "summary": "高速の宇宙船で旅をした双子の一人が、地球に残った一人より若くなって帰ってくるという、相対性理論の思考実験。",
+  "experience": "宇宙から帰ると、双子のきょうだいの方が年上になっていた。",
+  "categories": ["physics"],
+  "tags": ["paradox", "thought-experiment"],
+  "classification": ["academic-concept", "empirical-effect"],
+  "confidence": {
+    "level": "established",
+    "note": "相対性理論の中で矛盾なく説明でき、時間のずれは時計の実験で確かめられている。[@hafele-keating-1972]"
+  },
+  "profile": {
+    "subject": "別々の経路をたどった二人の時間",
+    "mechanism": "経路によって、経過する時間が異なる"
+  },
+  "description": [
+    "互いに相手が動いているように見えるなら、どちらも相手の方が若いと言えそうです。そのため、矛盾しているように感じられます。",
+    "しかし、二人の立場は同じではありません。旅に出た方は途中で向きを変えるため、行きと帰りで基準が変わります。この違いを考えると、旅をした方が若いという答えに定まります。[@wikipedia-twin-paradox]"
+  ],
+  "experiments": [
+    {
+      "title": "原子時計を飛行機に載せる",
+      "period": "1971年",
+      "participants": "4台の原子時計",
+      "method": "原子時計を旅客機に載せて、東回りと西回りで地球を一周し、地上の時計と比べました。",
+      "result": "地上の時計に比べて、東回りでは約59ナノ秒遅れ、西回りでは約273ナノ秒進みました。速さと重力の両方の影響を考えた、相対性理論の予測とよく合いました。",
+      "sources": ["hafele-keating-1972"]
+    }
+  ],
+  "history": [
+    "1911年に、フランスの物理学者ポール・ランジュバンが、宇宙旅行者のたとえで論じました。その後、多くの物理学者が説明を試みてきました。[@wikipedia-twin-paradox]"
+  ],
+  "misconceptions": [
+    "旅をした本人が、時間をゆっくり感じるわけではありません。本人にはいつもどおりの時間が流れ、再会して比べたときに違いが分かります。"
+  ],
+  "relations": [
+    {
+      "targetId": "schrodingers-cat",
+      "type": "related",
+      "note": "双子のパラドックスは相対性理論、シュレディンガーの猫は量子力学について、日常の感覚との隔たりを示す思考実験である。"
+    }
+  ],
+  "sources": ["hafele-keating-1972", "wikipedia-twin-paradox"],
+  "lastReviewedAt": "2026-12-23"
+}

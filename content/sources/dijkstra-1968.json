@@ -1,0 +1,9 @@
+{
+  "id": "dijkstra-1968",
+  "type": "paper",
+  "title": "Go To Statement Considered Harmful",
+  "authors": ["Edsger W. Dijkstra"],
+  "publication": "Communications of the ACM",
+  "publishedAt": "1968",
+  "doi": "10.1145/362929.362947"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "eick-2001",
+  "type": "paper",
+  "title": "Does code decay? Assessing the evidence from change management data",
+  "authors": [
+    "S. G. Eick",
+    "T. L. Graves",
+    "A. F. Karr",
+    "J. S. Marron",
+    "A. Mockus"
+  ],
+  "publication": "IEEE Transactions on Software Engineering",
+  "publishedAt": "2001",
+  "doi": "10.1109/32.895984"
+}

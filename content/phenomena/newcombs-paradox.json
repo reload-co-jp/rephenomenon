@@ -1,0 +1,68 @@
+{
+  "id": "newcombs-paradox",
+  "slug": "newcombs-paradox",
+  "name": "ニューカムのパラドックス",
+  "reading": "にゅーかむのぱらどっくす",
+  "englishName": "Newcomb's paradox",
+  "aliases": [
+    {
+      "name": "ニューカム問題",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Newcomb's problem",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "自分の選択を高い精度で予測する相手がいるとき、箱を一つだけ取るべきか、二つとも取るべきかを問う思考実験。",
+  "experience": "箱の中身はもう決まっている。それでも選び方で結果が変わる気がする。",
+  "categories": ["philosophy", "economics"],
+  "tags": ["paradox", "thought-experiment", "decision-making"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "問題自体はよく知られているが、どちらを選ぶのが合理的かについては意見が分かれている。"
+  },
+  "profile": {
+    "subject": "予測された選択",
+    "mechanism": "期待できる金額と、すでに決まった中身のどちらを重く見るかで答えが変わる"
+  },
+  "description": [
+    "透明な箱には1000ドル、不透明な箱には100万ドルか0ドルが入っています。取れるのは、不透明な箱だけか、両方です。予測者は、あなたが不透明な箱だけを取ると予測していれば100万ドルを入れ、両方取ると予測していれば空にしています。中身はもう変わりません。[@sep-causal-decision]",
+    "予測がよく当たるなら、一つだけ取る人の方が多くを得ているはずです。一方、中身は決まっているので、両方取れば必ず1000ドル多くなります。どちらの理屈ももっともらしく見えます。"
+  ],
+  "history": [
+    "物理学者ウィリアム・ニューカムが考え、1969年に哲学者ロバート・ノージックが発表しました。原因と結果に注目して選択を考える「因果的意思決定理論」が発展するきっかけになりました。[@sep-causal-decision]"
+  ],
+  "experiments": [
+    {
+      "title": "実際に選んでもらう",
+      "period": "1992年",
+      "participants": "40人",
+      "method": "選択を予測するという設定で、一つの箱を取るか、両方を取るかを選んでもらいました。",
+      "result": "一つだけを選んだ人が65%、両方を選んだ人が35%でした。",
+      "sources": ["shafir-tversky-1992"]
+    }
+  ],
+  "misconceptions": [
+    "予測者が未来から来て中身を変えるという話ではありません。箱の中身は、選ぶ前に決まっています。"
+  ],
+  "relations": [
+    {
+      "targetId": "prisoners-dilemma",
+      "type": "similar",
+      "note": "ニューカムのパラドックスも囚人のジレンマも、相手の決定がどうであれ得になる選び方と、全体として良い結果につながる選び方が食い違う。",
+      "common": "どの場合でも得な選択が、良い結果につながるとは限らない",
+      "difference": "ニューカムのパラドックスは予測者と一人の選択、囚人のジレンマは二人の選択を扱う"
+    },
+    {
+      "targetId": "laplaces-demon",
+      "type": "related",
+      "note": "ニューカムのパラドックスの予測者は人の選択を言い当て、ラプラスの悪魔は世界のすべての未来を計算する。どちらも、予測できることと自由な選択の関係を考えさせる。"
+    }
+  ],
+  "sources": ["sep-causal-decision", "shafir-tversky-1992"],
+  "lastReviewedAt": "2026-12-23"
+}

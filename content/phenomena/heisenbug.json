@@ -1,0 +1,49 @@
+{
+  "id": "heisenbug",
+  "slug": "heisenbug",
+  "name": "ハイゼンバグ",
+  "reading": "はいぜんばぐ",
+  "englishName": "Heisenbug",
+  "aliases": [],
+  "summary": "原因を調べようとすると、消えたり、現れ方が変わったりするプログラムの不具合。",
+  "experience": "修理の人を呼んだ途端、なぜか調子よく動きだす。",
+  "categories": ["information-science"],
+  "tags": ["software", "work"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "プログラマーの間で使われる俗称。このような不具合が起こる仕組みは、技術的に説明できる。"
+  },
+  "profile": {
+    "subject": "プログラムの不具合",
+    "mechanism": "調べるための操作が、処理の時間や記憶の配置を変える"
+  },
+  "description": [
+    "不確定性原理で知られる物理学者ヴェルナー・ハイゼンベルクの名と、「バグ」を合わせた言葉です。[@wikipedia-heisenbug]"
+  ],
+  "examples": [
+    "途中の値を表示する命令を加えると、不具合が起こらなくなる。",
+    "画面の乱れを撮影したのに、保存した画像では正常に見える。"
+  ],
+  "mechanism": [
+    "調査用の命令を足したり、調査用のソフトで動かしたりすると、処理の速さや、データの置き場所が変わります。複数の処理の順番がわずかに入れ替わるだけで起こる不具合は、この変化で隠れてしまいます。[@wikipedia-heisenbug]"
+  ],
+  "misconceptions": [
+    "量子力学の現象が起きているわけではありません。",
+    "名前は不確定性原理に由来しますが、たとえとして近いのは、測定が対象を変える観測者効果です。両者は別の概念です。[@wikipedia-heisenbug]"
+  ],
+  "relations": [
+    {
+      "targetId": "observer-effect-physics",
+      "type": "related",
+      "note": "ハイゼンバグは、調べる操作が対象の振る舞いを変えるという点で、物理学の観測者効果にたとえられる。"
+    },
+    {
+      "targetId": "murphys-law",
+      "type": "related",
+      "note": "ハイゼンバグもマーフィーの法則も、機械が都合の悪いときに限って思いどおりにならないという実感と結びつけて語られる。"
+    }
+  ],
+  "sources": ["wikipedia-heisenbug"],
+  "lastReviewedAt": "2026-12-23"
+}

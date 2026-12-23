@@ -1,0 +1,59 @@
+{
+  "id": "petos-paradox",
+  "slug": "petos-paradox",
+  "name": "ピートのパラドックス",
+  "reading": "ぴーとのぱらどっくす",
+  "englishName": "Peto's paradox",
+  "aliases": [
+    {
+      "name": "ペトのパラドックス",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "体が大きく細胞の多い動物ほどがんになりやすいはずなのに、種どうしを比べると、そのような関係が見られないこと。",
+  "experience": "細胞がけた違いに多いゾウは、なぜがんだらけにならないのか。",
+  "categories": ["biology"],
+  "tags": ["paradox", "evolution", "medicine"],
+  "classification": ["empirical-effect", "academic-concept"],
+  "confidence": {
+    "level": "supported",
+    "note": "多くの哺乳類を比べた研究で支持されている。[@vincze-2021] 理由は種によって異なると考えられる。"
+  },
+  "profile": {
+    "subject": "体の大きさと、がんの起こりやすさ",
+    "mechanism": "大きく長生きな動物ほど、がんを防ぐ仕組みが進化したと考えられる"
+  },
+  "description": [
+    "がんは、細胞が分裂を繰り返すうちに変異がたまることで起こります。どの細胞も同じようにがんになりうるなら、クジラは人よりずっとがんになりやすいはずです。"
+  ],
+  "mechanism": [
+    "2015年の研究は、変異の起こる割合が2分の1から3分の1に減るだけでも、クジラと人のがんの危険が同じ程度になると計算しました。ゾウでは、がんを抑える遺伝子TP53が増えていることも確かめています。[@caulin-2015]"
+  ],
+  "history": [
+    "英国の統計学者で疫学者のリチャード・ピートが、1977年に指摘しました。[@wikipedia-petos-paradox]"
+  ],
+  "experiments": [
+    {
+      "title": "動物園の哺乳類を比べる",
+      "period": "2021年",
+      "participants": "191種、11万148頭の、動物園で飼育された大人の哺乳類",
+      "method": "飼育と死亡の記録から、がんで死ぬ割合を種ごとに見積もり、体重や寿命との関係を調べました。",
+      "result": "がんで死ぬ危険は、体の大きさや寿命とほとんど関係しませんでした。食べ物との関係は見られ、肉食の哺乳類で高い傾向がありました。",
+      "sources": ["vincze-2021"]
+    }
+  ],
+  "misconceptions": [
+    "ゾウやクジラが、がんにならないわけではありません。体の大きさから予想されるほど多くはない、という意味です。",
+    "同じ種の中では事情が異なります。人では、背の高い人ほど、がんになる危険がやや高いという報告があります。[@wikipedia-petos-paradox]"
+  ],
+  "relations": [
+    {
+      "targetId": "bergmanns-rule",
+      "type": "related",
+      "note": "ピートのパラドックスは体の大きさとがん、ベルクマンの法則は体の大きさと気候の関係を、動物の種どうしなどで比べる。"
+    }
+  ],
+  "sources": ["vincze-2021", "caulin-2015", "wikipedia-petos-paradox"],
+  "lastReviewedAt": "2026-12-23"
+}

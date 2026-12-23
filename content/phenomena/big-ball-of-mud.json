@@ -1,0 +1,56 @@
+{
+  "id": "big-ball-of-mud",
+  "slug": "big-ball-of-mud",
+  "name": "大きな泥だんご",
+  "reading": "おおきなどろだんご",
+  "englishName": "Big ball of mud",
+  "aliases": [
+    {
+      "name": "ビッグ・ボール・オブ・マッド",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "全体の設計がはっきりしないまま、必要に応じた継ぎ足しで大きくなったソフトウェアを指す言葉。",
+  "experience": "増築を重ねた旅館のように、作った人も全体の地図を描けない。",
+  "categories": ["information-science"],
+  "tags": ["software", "work"],
+  "classification": ["academic-concept", "popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "ソフトウェアの構成を表す名称。効果の大きさを測った法則ではない。"
+  },
+  "profile": {
+    "subject": "システム全体の構成",
+    "mechanism": "設計より目先の都合を優先した変更が積み重なる"
+  },
+  "description": [
+    "部分と部分の境目がはっきりせず、どこからでもどこにでも手が届くような作りになっています。そのため、変更の影響がどこまで及ぶのか分かりません。"
+  ],
+  "examples": [
+    "部署ごとの要望を足し続けた社内システムで、機能を一つ消すのにも全体の調査が必要になる。"
+  ],
+  "history": [
+    "1997年、ブライアン・フットとジョセフ・ヨーダーが、会議で発表した論文の題名にしました。二人は、行き当たりばったりに作られたシステムを、無計画に広がった街にたとえました。[@foote-yoder-1997]"
+  ],
+  "mechanism": [
+    "フットとヨーダーは、これほど広く見られるからには、単に設計を軽んじた結果とは言えないと論じ、時間や費用の制約など、この形を生む事情にも目を向けました。[@foote-yoder-1997]"
+  ],
+  "misconceptions": [
+    "もとの論文は、泥だんごを非難するだけのものではありません。なぜ広く使われ続けるのかを考え、改善の方法も論じています。"
+  ],
+  "relations": [
+    {
+      "targetId": "technical-debt",
+      "type": "related",
+      "note": "大きな泥だんごでは変更の影響を見通しにくく、技術的負債の「利息」に当たる手間が大きくなりやすい。"
+    },
+    {
+      "targetId": "conways-law",
+      "type": "related",
+      "note": "大きな泥だんごはシステムに明確な区切りがない状態を指す。コンウェイの法則は、システムの区切り方が組織の連絡の構造に似るという考えである。"
+    }
+  ],
+  "sources": ["foote-yoder-1997"],
+  "lastReviewedAt": "2026-12-23"
+}

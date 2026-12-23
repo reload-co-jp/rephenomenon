@@ -1,0 +1,17 @@
+{
+  "id": "politowski-2020",
+  "type": "paper",
+  "title": "A large scale empirical study of the impact of Spaghetti Code and Blob anti-patterns on program comprehension",
+  "authors": [
+    "Cristiano Politowski",
+    "Foutse Khomh",
+    "Simone Romano",
+    "Giuseppe Scanniello",
+    "Fabio Petrillo",
+    "Yann-Gaël Guéhéneuc",
+    "Abdou Maiga"
+  ],
+  "publication": "Information and Software Technology",
+  "publishedAt": "2020",
+  "doi": "10.1016/j.infsof.2020.106278"
+}

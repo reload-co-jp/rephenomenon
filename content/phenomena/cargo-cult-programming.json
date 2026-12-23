@@ -1,0 +1,65 @@
+{
+  "id": "cargo-cult-programming",
+  "slug": "cargo-cult-programming",
+  "name": "カーゴ・カルト・プログラミング",
+  "reading": "かーごかるとぷろぐらみんぐ",
+  "englishName": "Cargo cult programming",
+  "aliases": [
+    {
+      "name": "カーゴカルトプログラミング",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "働きや必要性を理解しないまま、うまくいった例の書き方をまねて、プログラムに取り入れること。",
+  "experience": "「この行、何のため？」「分からないけど、消すと怖い」",
+  "categories": ["information-science", "behavior"],
+  "tags": ["software", "learning", "work"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "効果や法則ではなく、プログラミングの進め方を批判的に指す俗称。"
+  },
+  "profile": {
+    "subject": "意味を理解していない書き方や手順",
+    "mechanism": "形をまねれば同じ結果が得られると考える"
+  },
+  "description": [
+    "写した部分が偶然動くと、不要な処理まで「必要なもの」として残ります。問題が起きたときに原因を突き止められないことも難点です。"
+  ],
+  "examples": [
+    "ネットで見つけたコードを、意味を確かめずに貼り付ける。",
+    "有名企業の会議の形式だけをまね、目的を誰も説明できない。"
+  ],
+  "history": [
+    "カーゴ・カルト（積み荷信仰）は、メラネシアで見られた宗教的な運動を指す言葉です。物理学者リチャード・ファインマンは、滑走路などの形をまねて飛行機を待つ人々の話を引き、形だけ科学に似たものを「カーゴ・カルト科学」と呼びました。[@wikipedia-cargo-cult-programming]",
+    "プログラミングの用語としては、1991年に公開された俗語集に載っています。[@wikipedia-cargo-cult-programming]"
+  ],
+  "misconceptions": [
+    "他人のコードを使うこと自体を指すのではありません。働きを理解し、必要かどうかを確かめて使うなら当てはまりません。"
+  ],
+  "limitations": [
+    "もとになった「カーゴ・カルト」という呼び名は、メラネシアの人々の信仰の複雑さを表せないとして、人類学では避けられるようになっています。[@wikipedia-cargo-cult-programming]"
+  ],
+  "relations": [
+    {
+      "targetId": "illusion-of-explanatory-depth",
+      "type": "related",
+      "note": "カーゴ・カルト・プログラミングでは、動いたことで仕組みまで理解したと思い込む場合がある。説明深度の錯覚は、自分の理解を実際より深いと感じる傾向を指す。"
+    },
+    {
+      "targetId": "reinventing-the-wheel",
+      "type": "contrast",
+      "note": "カーゴ・カルト・プログラミングは理解せずに既存のものをまね、車輪の再発明は既存のものを使わずに作り直す。",
+      "common": "既存のものとの付き合い方に問題がある",
+      "difference": "カーゴ・カルト・プログラミングは取り入れ方、車輪の再発明は取り入れないことが問題になる"
+    },
+    {
+      "targetId": "spaghetti-code",
+      "type": "related",
+      "note": "カーゴ・カルト・プログラミングで不要な処理が残ると、流れが読みにくくなり、スパゲッティコードにつながることがある。"
+    }
+  ],
+  "sources": ["wikipedia-cargo-cult-programming"],
+  "lastReviewedAt": "2026-12-23"
+}

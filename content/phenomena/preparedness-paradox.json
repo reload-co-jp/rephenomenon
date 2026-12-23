@@ -1,0 +1,82 @@
+{
+  "id": "preparedness-paradox",
+  "slug": "preparedness-paradox",
+  "name": "備えのパラドックス",
+  "reading": "そなえのぱらどっくす",
+  "englishName": "Preparedness paradox",
+  "aliases": [
+    {
+      "name": "準備のパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "対策がうまくいって被害が小さく済むと、危険そのものが小さく、対策は不要だったように見えてしまうこと。",
+  "experience": "台風に備えたのに何も起きず、「大げさだった」と言われた。",
+  "categories": ["sociology", "psychology"],
+  "tags": ["judgment", "decision-making", "work", "paradox"],
+  "classification": ["academic-concept", "popular-term"],
+  "confidence": {
+    "level": "supported",
+    "note": "名称は主に解説や報道で使われる。備えが評価されにくいという傾向には、選挙を使った研究がある。[@healy-malhotra-2009]"
+  },
+  "profile": {
+    "subject": "成功した対策への評価",
+    "mechanism": "起きなかった被害は目に見えず、比べる相手がない"
+  },
+  "description": [
+    "対策をしなかった場合に何が起きたかは、直接見ることができません。そのため「何も起きなかった」という結果が、対策の成果なのか、もともと危険が小さかったのかを区別しにくくなります。",
+    "感染症の対策、災害への備え、情報システムの保守などでよく話題になります。[@wikipedia-preparedness-paradox]"
+  ],
+  "examples": [
+    "西暦2000年問題は、多くの改修が行われて大きな混乱なく過ぎたため、「騒ぎすぎだった」と言われることがある。",
+    "障害を防いできた担当者より、起きた障害を直した担当者の方が褒められる。"
+  ],
+  "mechanism": [
+    "経営学者のレペニングとスターマンは、「起きなかった問題を直しても、誰にも評価されない」という言葉を論文の題名にし、改善の取り組みが組織に根づきにくい理由を論じました。[@repenning-sterman-2001]"
+  ],
+  "experiments": [
+    {
+      "title": "災害対策と選挙の結果",
+      "period": "2009年",
+      "participants": "米国の災害、政府の支出、選挙の記録",
+      "method": "災害の後の救援に使った費用と、災害への備えに使った費用が、現職の大統領の政党の得票にどう関わるかを調べました。",
+      "result": "有権者は救援の支出には票で応えましたが、備えの支出には応えませんでした。一方、備えに使った1ドルは、将来の約15ドル分の被害を防ぐと推定されました。",
+      "sources": ["healy-malhotra-2009"]
+    }
+  ],
+  "misconceptions": [
+    "被害がなかったことは、対策が正しかった証拠にもなりません。本当に過剰な対策だった可能性もあるため、対策をしなかった地域との比較などが必要です。"
+  ],
+  "limitations": [
+    "この言葉を使えば、どのような対策も「成功したから何も起きなかった」と正当化できてしまいます。効果は個別に確かめる必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "outcome-bias",
+      "type": "related",
+      "note": "備えのパラドックスでは、被害がなかったという結果から対策の判断を評価する。結果バイアスは、判断の良し悪しを後の結果で評価する傾向を指す。"
+    },
+    {
+      "targetId": "hindsight-bias",
+      "type": "related",
+      "note": "備えのパラドックスでは、無事に終わった後で「危険は小さいと分かっていた」と感じることがある。後知恵バイアスは、結果を前から予測できたかのように感じる傾向を指す。"
+    },
+    {
+      "targetId": "normalcy-bias",
+      "type": "related",
+      "note": "備えのパラドックスで前回の危険を小さく見積もると、次の警告も「いつものこと」と受け止める正常性バイアスにつながりうる。"
+    },
+    {
+      "targetId": "survivorship-bias",
+      "type": "related",
+      "note": "備えのパラドックスでは防がれた被害が、生存者バイアスでは脱落した例が目に入らないため、判断が偏る。"
+    }
+  ],
+  "sources": [
+    "healy-malhotra-2009",
+    "repenning-sterman-2001",
+    "wikipedia-preparedness-paradox"
+  ],
+  "lastReviewedAt": "2026-12-23"
+}
