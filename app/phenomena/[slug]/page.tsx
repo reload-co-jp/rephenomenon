@@ -300,7 +300,7 @@ const Page = async ({ params }: Props) => {
     {
       id: "sources",
       title: "参考文献・出典",
-      body: <SourceList sources={sources} />,
+      body: sources.length > 0 && <SourceList sources={sources} />,
     },
   ].filter(({ body }) => body)
 

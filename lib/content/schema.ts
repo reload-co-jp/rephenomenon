@@ -120,50 +120,56 @@ export const experimentSchema = z.strictObject({
   sources: slugs.min(1),
 })
 
-export const phenomenonSchema = z.strictObject({
-  id: slug,
-  slug,
-  name: text,
-  /** 五十音順の並べ替えに使う読み（ひらがな） */
-  reading: z.string().regex(/^[ぁ-んー]+$/, "ひらがなで指定してください"),
-  englishName: text.optional(),
-  aliases: z.array(aliasSchema).default([]),
-  summary: text.max(140),
-  /** 名前を知らない人が思い当たる、日常の一場面 */
-  experience: text.max(60).optional(),
-  categories: slugs.min(1),
-  tags: slugs.default([]),
-  /** original は、既存の名称を表す他の分類と併記できない */
-  classification: z
-    .array(z.enum(keysOf(classificationLabels)))
-    .min(1)
-    .refine(
-      (values) => values.length === 1 || !values.includes("original"),
-      "original は他の分類と併記できません"
-    ),
-  confidence: z.strictObject({
-    level: z.enum(keysOf(confidenceLabels)),
-    note: text.optional(),
-  }),
-  /** 比較表に表示する短い説明 */
-  profile: z
-    .strictObject({ subject: text.optional(), mechanism: text.optional() })
-    .optional(),
-  description: paragraphs.optional(),
-  examples: paragraphs.optional(),
-  /** 名称そのものを会話や文章で使う例 */
-  usages: paragraphs.optional(),
-  mechanism: paragraphs.optional(),
-  history: paragraphs.optional(),
-  experiments: z.array(experimentSchema).min(1).optional(),
-  research: paragraphs.optional(),
-  conditions: paragraphs.optional(),
-  misconceptions: paragraphs.optional(),
-  limitations: paragraphs.optional(),
-  relations: z.array(relationSchema).default([]),
-  sources: slugs.min(1),
-  lastReviewedAt: fullDate,
-})
+export const phenomenonSchema = z
+  .strictObject({
+    id: slug,
+    slug,
+    name: text,
+    /** 五十音順の並べ替えに使う読み（ひらがな） */
+    reading: z.string().regex(/^[ぁ-んー]+$/, "ひらがなで指定してください"),
+    englishName: text.optional(),
+    aliases: z.array(aliasSchema).default([]),
+    summary: text.max(140),
+    /** 名前を知らない人が思い当たる、日常の一場面 */
+    experience: text.max(60).optional(),
+    categories: slugs.min(1),
+    tags: slugs.default([]),
+    /** original は、既存の名称を表す他の分類と併記できない */
+    classification: z
+      .array(z.enum(keysOf(classificationLabels)))
+      .min(1)
+      .refine(
+        (values) => values.length === 1 || !values.includes("original"),
+        "original は他の分類と併記できません"
+      ),
+    confidence: z.strictObject({
+      level: z.enum(keysOf(confidenceLabels)),
+      note: text.optional(),
+    }),
+    /** 比較表に表示する短い説明 */
+    profile: z
+      .strictObject({ subject: text.optional(), mechanism: text.optional() })
+      .optional(),
+    description: paragraphs.optional(),
+    examples: paragraphs.optional(),
+    /** 名称そのものを会話や文章で使う例 */
+    usages: paragraphs.optional(),
+    mechanism: paragraphs.optional(),
+    history: paragraphs.optional(),
+    experiments: z.array(experimentSchema).min(1).optional(),
+    research: paragraphs.optional(),
+    conditions: paragraphs.optional(),
+    misconceptions: paragraphs.optional(),
+    limitations: paragraphs.optional(),
+    relations: z.array(relationSchema).default([]),
+    /** 当サイトが命名した現象に限り、省略できる */
+    sources: slugs.default([]),
+    lastReviewedAt: fullDate,
+  })
+  .refine(
+    (phenomenon) => phenomenon.sources.length > 0 || isOriginal(phenomenon),
+    { path: ["sources"], message: "出典を1件以上登録してください" }
+  )
 
 export const sourceSchema = z.strictObject({
   id: slug,
