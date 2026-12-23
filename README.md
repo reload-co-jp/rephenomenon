@@ -1,6 +1,6 @@
 # rephenomenon
 
-名前のついた現象・効果・法則・錯覚・パラドックスの辞典サイトです。別名、似ている概念との違い、出典をたどれます。
+名前のついた現象・効果・法則・錯覚・パラドックス・思考実験などの辞典サイトです。別名、似ている概念との違い、出典をたどれます。
 
 - 公開先: https://rephenomenon.reload.co.jp/
 - 構成: Next.js（App Router、静的書き出し）/ React / TypeScript / Zod / MDX

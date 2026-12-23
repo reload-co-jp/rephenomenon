@@ -1,0 +1,51 @@
+{
+  "id": "russells-teapot",
+  "slug": "russells-teapot",
+  "name": "ラッセルのティーポット",
+  "reading": "らっせるのてぃーぽっと",
+  "englishName": "Russell's teapot",
+  "aliases": [
+    {
+      "name": "天空のティーポット",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Celestial teapot",
+      "type": "synonym",
+      "language": "en"
+    }
+  ],
+  "summary": "「存在しないと証明できない」ことは存在する根拠にならず、証明する責任は主張する側にあることを示すたとえ話。",
+  "experience": "「幽霊がいないと証明できる？」と言われて、言葉に詰まる。",
+  "categories": ["philosophy"],
+  "tags": ["thought-experiment", "communication", "judgment"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "established",
+    "note": "立証責任を説明するたとえとして広く知られる。神の存在をめぐる議論に当てはめてよいかには異論がある。[@sep-atheism]"
+  },
+  "profile": {
+    "subject": "確かめようのない主張",
+    "mechanism": "反証できないことを、正しさの根拠と取り違えない"
+  },
+  "description": [
+    "地球と火星の間に、望遠鏡でも見えないほど小さな陶器のティーポットが浮かび、太陽の周りを回っていると誰かが主張したとします。誰も否定はできませんが、だからといって、信じる理由にはなりません。[@wikipedia-russells-teapot]"
+  ],
+  "examples": [
+    "「この健康法に効果がないと証明した研究はない」という宣伝。効果がある証拠を示したことにはならない。"
+  ],
+  "history": [
+    "1952年、哲学者バートランド・ラッセルが、雑誌の依頼で書いた「神は存在するか」という文章で用いました。この文章は当時は掲載されず、死後に公表されました。[@wikipedia-russells-teapot]"
+  ],
+  "misconceptions": [
+    "「証拠がないものは存在しない」と断定する議論ではありません。証拠がない段階では、信じる理由も示されていない、ということです。",
+    "「ないことは決して証明できない」という意味でもありません。範囲を区切れば、「この箱にリンゴはない」のように確かめられます。"
+  ],
+  "limitations": [
+    "神の存在を信じる人には、信仰にはティーポットと違って考慮すべき根拠があるとして、このたとえは適切でないと批判する意見もあります。[@sep-atheism]"
+  ],
+  "relations": [],
+  "sources": ["sep-atheism", "wikipedia-russells-teapot"],
+  "lastReviewedAt": "2026-12-23"
+}

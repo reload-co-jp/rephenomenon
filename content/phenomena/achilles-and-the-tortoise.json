@@ -1,0 +1,60 @@
+{
+  "id": "achilles-and-the-tortoise",
+  "slug": "achilles-and-the-tortoise",
+  "name": "アキレスと亀",
+  "reading": "あきれすとかめ",
+  "englishName": "Achilles and the tortoise",
+  "aliases": [
+    {
+      "name": "ゼノンのパラドックス",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "アキレスと亀のほか、「飛ぶ矢」「二分割」などを含む総称として使われる。"
+    },
+    {
+      "name": "Zeno's paradox",
+      "type": "popular-name",
+      "language": "en"
+    }
+  ],
+  "summary": "足の速いアキレスが、先に出発した亀に追いつこうとしても、追いつく前に亀が必ず少し進むため、永遠に追いつけないとする議論。",
+  "experience": "残りの半分、また半分と片づけても、終わりが来ない気がする。",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["paradox", "thought-experiment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "数学では有限の時間で追いつくことを示せる。哲学的な問いが残るかには議論がある。[@sep-zenos-paradoxes]"
+  },
+  "profile": {
+    "subject": "運動と、無限の分割",
+    "mechanism": "有限の距離と時間を、無限に多くの段階に分ける"
+  },
+  "description": [
+    "アキレスが亀のいた地点に着くころ、亀は少し先へ進んでいます。その地点に着くころには、また少し先へ進んでいます。これが限りなく繰り返されるため、追いつけないように思えます。[@sep-zenos-paradoxes]",
+    "もちろん、現実には追い越せます。どこで議論を誤ったのかを説明するところに、この問題の面白さがあります。"
+  ],
+  "mechanism": [
+    "アキレスが秒速10メートル、亀が秒速1メートルで、亀が90メートル先から出発したとします。追いつくまでの時間は9秒、0.9秒、0.09秒……と続きますが、すべて足しても10秒です。",
+    "無限に多くの数を足しても、合計が有限になることがあります。段階の数が無限でも、必要な時間が無限になるわけではありません。"
+  ],
+  "history": [
+    "紀元前5世紀の哲学者、エレアのゼノンの議論とされます。師のパルメニデスは、世界は一つで変化しないと説いており、ゼノンはそれを擁護するために、運動や多数のものを認めると不合理が生じると論じたと伝えられます。著作はほとんど残っておらず、内容はアリストテレスなどの記述から知られています。[@sep-zenos-paradoxes]",
+    "19世紀に、極限や無限を厳密に扱う数学が整うと、無限個の数の和を正確に論じられるようになりました。[@sep-zenos-paradoxes]"
+  ],
+  "misconceptions": [
+    "ゼノンは、足の速い人が実際に追いつけないと信じさせたかっただけではありません。運動についての当たり前の理解に、矛盾が潜むと示すことが狙いでした。"
+  ],
+  "limitations": [
+    "和が有限だと示すだけで、「無限個の行為をやり終える」とはどういうことかまで説明できるのかは、別に議論されています。[@sep-zenos-paradoxes]"
+  ],
+  "relations": [
+    {
+      "targetId": "liar-paradox",
+      "type": "related",
+      "note": "どちらも古代ギリシャから伝わるパラドックスで、アキレスと亀は運動と無限、嘘つきのパラドックスは真偽を扱う。"
+    }
+  ],
+  "sources": ["sep-zenos-paradoxes"],
+  "lastReviewedAt": "2026-12-23"
+}

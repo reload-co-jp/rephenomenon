@@ -1,0 +1,57 @@
+{
+  "id": "hanlons-razor",
+  "slug": "hanlons-razor",
+  "name": "ハンロンの剃刀",
+  "reading": "はんろんのかみそり",
+  "englishName": "Hanlon's razor",
+  "aliases": [
+    {
+      "name": "ハンロンのカミソリ",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "無知や不注意で十分に説明できることを、悪意のせいだと考えてはいけないという指針。",
+  "experience": "返信が来ない。無視ではなく、見落としただけかもしれない。",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["judgment", "communication", "work"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "格言であり、実証された法則ではない。"
+  },
+  "profile": {
+    "subject": "他人の行動の理由",
+    "mechanism": "悪意を疑う前に、過失や事情を考える"
+  },
+  "description": [
+    "人の行動には、悪意のほかにも、勘違い、忘れ、忙しさ、知識不足など、多くの理由があります。まずそちらを考えることで、不要な対立を避けられるという教えです。"
+  ],
+  "examples": [
+    "会議に呼ばれなかったとき、外されたと考える前に、連絡漏れがないかを確かめる。"
+  ],
+  "history": [
+    "1980年に出版された、アーサー・ブロックによるマーフィーの法則の本の続編に、この名で載りました。投稿者とされるロバート・J・ハンロンにちなむといわれます。[@wikipedia-hanlons-razor]",
+    "似た言葉はそれ以前にもあります。ロバート・A・ハインラインの1941年の小説には、愚かさから生じただけのことを悪意のせいにしている、という趣旨のせりふがあります。[@wikipedia-hanlons-razor]"
+  ],
+  "misconceptions": [
+    "悪意は存在しない、という意味ではありません。悪意でなければ説明しにくい証拠があれば、その可能性も考える必要があります。"
+  ],
+  "limitations": [
+    "何度も繰り返される被害や、詐欺などの不正を見過ごす理由にはなりません。過失であっても、起きた害への責任がなくなるわけではありません。"
+  ],
+  "relations": [
+    {
+      "targetId": "fundamental-attribution-error",
+      "type": "related",
+      "note": "ハンロンの剃刀は、他人の失敗を悪意のせいにする前に別の理由を考えるよう勧める。根本的な帰属の誤りは、行動の原因を状況より性格に求めやすい傾向を指す。"
+    },
+    {
+      "targetId": "murphys-law",
+      "type": "related",
+      "note": "ハンロンの剃刀は、マーフィーの法則に関する格言を集めた本で広まった。"
+    }
+  ],
+  "sources": ["wikipedia-hanlons-razor"],
+  "lastReviewedAt": "2026-12-23"
+}

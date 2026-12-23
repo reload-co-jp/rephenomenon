@@ -1,0 +1,83 @@
+{
+  "id": "occams-razor",
+  "slug": "occams-razor",
+  "name": "オッカムの剃刀",
+  "reading": "おっかむのかみそり",
+  "englishName": "Occam's razor",
+  "aliases": [
+    {
+      "name": "オッカムのカミソリ",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ケチの原理",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "思考節約の原理",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Ockham's razor",
+      "type": "variant",
+      "language": "en"
+    }
+  ],
+  "summary": "同じことを説明できるなら、余計な仮定の少ない説明を選ぶべきだという考え方の指針。",
+  "experience": "物音の正体は、幽霊よりも、まず風を疑う。",
+  "categories": ["philosophy"],
+  "tags": ["judgment", "decision-making"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "supported",
+    "note": "説明を選ぶ指針として広く使われる。なぜ単純さが正しさにつながるのかには議論がある。[@sep-simplicity]"
+  },
+  "profile": {
+    "subject": "複数の説明から一つを選ぶ場面",
+    "mechanism": "必要のない仮定をそぎ落とす"
+  },
+  "description": [
+    "「剃刀」は、不要な仮定をそぎ落とすことのたとえです。単純な説明が必ず正しいという法則ではなく、どの説明から検討するかを決める目安として使われます。"
+  ],
+  "examples": [
+    "パソコンが動かないとき、部品の故障を疑う前に、電源がつながっているかを確かめる。",
+    "データの傾向を、必要以上に複雑な数式で当てはめない。"
+  ],
+  "mechanism": [
+    "仮定を増やせば、どんな結果にも後から合わせられます。統計学では、複雑すぎるモデルは手元のデータの偶然のばらつきにまで合ってしまい、新しいデータの予測が悪くなることが知られています。"
+  ],
+  "history": [
+    "14世紀の哲学者、オッカムのウィリアムにちなむ名前です。ただし、「必要なしに存在者を増やしてはならない」という現代の形と、本人とのつながりは弱いとされます。[@sep-simplicity]",
+    "同様の考えは、古代のアリストテレスにも見られます。[@sep-simplicity] 「オッカムの剃刀」という呼び名は、17世紀に広まりました。[@wikipedia-occams-razor]"
+  ],
+  "misconceptions": [
+    "「単純な方が常に正しい」という意味ではありません。同じ程度に事実を説明できる場合の比較に使うもので、証拠が複雑な説明を求めるなら、それに従います。"
+  ],
+  "limitations": [
+    "何を「単純」と数えるかは、一通りに決まりません。仮定の種類の少なさ、存在するものの数、数式の短さなどで、評価が変わることがあります。[@sep-simplicity]"
+  ],
+  "relations": [
+    {
+      "targetId": "hanlons-razor",
+      "type": "similar",
+      "note": "どちらも説明を絞り込む指針で、オッカムの剃刀は仮定の少なさ、ハンロンの剃刀は悪意より過失を先に考えることを勧める。",
+      "common": "ありそうにない説明を、剃刀のように切り落とす指針である",
+      "difference": "オッカムの剃刀は説明一般に使われ、ハンロンの剃刀は人の行動の理由に限って使われる"
+    },
+    {
+      "targetId": "russells-teapot",
+      "type": "related",
+      "note": "どちらも根拠のない存在を認めることに慎重で、オッカムの剃刀は不要な仮定を減らすこと、ラッセルのティーポットは主張する側に立証を求めることを説く。"
+    },
+    {
+      "targetId": "conjunction-fallacy",
+      "type": "related",
+      "note": "条件が増えるほど、すべてが成り立つ確率は下がるか、変わらない。オッカムの剃刀を支える考えの一つで、連言錯誤はこれに反する判断を指す。"
+    }
+  ],
+  "sources": ["sep-simplicity", "wikipedia-occams-razor"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "whataboutism",
+  "slug": "whataboutism",
+  "name": "ワットアバウティズム",
+  "reading": "わっとあばうてぃずむ",
+  "englishName": "Whataboutism",
+  "aliases": [
+    {
+      "name": "そっちこそどうなんだ主義",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Whataboutery",
+      "type": "synonym",
+      "language": "en"
+    },
+    {
+      "name": "お前だって論法",
+      "type": "synonym",
+      "language": "ja",
+      "note": "批判への返答として相手側の落ち度を持ち出す場合。厳密には、相手の言行の不一致を突く形を指す。"
+    },
+    {
+      "name": "Tu quoque",
+      "type": "synonym",
+      "language": "en",
+      "note": "言行の不一致を理由に相手の主張を退ける論法の名称。"
+    }
+  ],
+  "summary": "批判されたときに、批判の内容には答えず、「では、あなたの方はどうなのか」と別の問題を持ち出して論点をそらす論法。",
+  "experience": "遅刻を注意したら「君だって先月、遅刻したよね」。",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["fallacy", "communication", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "論法の名称として定着している。話題を持ち出すこと自体が、常に不当とは限らない。"
+  },
+  "profile": {
+    "subject": "批判した側の落ち度",
+    "mechanism": "別の問題に注意を移し、元の批判への答えを避ける"
+  },
+  "description": [
+    "「What about ...?（……についてはどうなのか）」という言い方から生まれた名称です。相手に別の落ち度があったとしても、元の批判が誤りだったことにはなりません。",
+    "国どうしの非難の応酬から、家庭の口げんかまで、広く見られます。"
+  ],
+  "examples": [
+    "「宿題は終わったの」と聞かれ、「お姉ちゃんもやってない」と答える。",
+    "人権問題を批判された政府が、批判した国の過去の問題を持ち出す。"
+  ],
+  "history": [
+    "辞書編集者のベン・ジマーによれば、北アイルランド紛争が続いていた1970年代の言葉に由来します。1974年には、相手側の悪事を挙げて武装組織を弁護する人々を批判する投書が、アイルランドの新聞に載りました。[@wikipedia-whataboutism]",
+    "1978年には、オーストラリアの新聞の論説で、ソビエト連邦が人権侵害への批判をかわす手法に使われました。その後、国際政治の用語としても知られるようになりました。[@wikipedia-whataboutism]"
+  ],
+  "experiments": [
+    {
+      "title": "国際的な批判と世論",
+      "period": "2024年",
+      "participants": "米国の人々",
+      "method": "米国が他国を批判し、相手国が米国の似た行いを持ち出して言い返す、という場面を読んでもらい、米国の立場への支持を調べました。",
+      "result": "言い返しを読むと、米国の立場や制裁への支持が下がりました。似た内容で、最近の行いを持ち出した場合に、影響が強くなりました。",
+      "sources": ["chow-levin-2024"]
+    }
+  ],
+  "misconceptions": [
+    "比較を求めることが、すべてこの論法になるわけではありません。同じ基準がどの相手にも当てはめられているかを問うのは、正当な指摘になりえます。元の批判に答えるかどうかが分かれ目です。"
+  ],
+  "relations": [
+    {
+      "targetId": "moral-licensing",
+      "type": "related",
+      "note": "ワットアバウティズムは他人の落ち度を持ち出して批判をかわす論法で、モラル・ライセンシングは自分のよい行いが後の悪い行いを許しやすくする現象を指す。"
+    }
+  ],
+  "sources": ["wikipedia-whataboutism", "chow-levin-2024"],
+  "lastReviewedAt": "2026-12-23"
+}

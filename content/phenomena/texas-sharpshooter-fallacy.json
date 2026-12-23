@@ -1,0 +1,81 @@
+{
+  "id": "texas-sharpshooter-fallacy",
+  "slug": "texas-sharpshooter-fallacy",
+  "name": "テキサスの狙撃兵の誤謬",
+  "reading": "てきさすのそげきへいのごびゅう",
+  "englishName": "Texas sharpshooter fallacy",
+  "aliases": [
+    {
+      "name": "テキサス狙撃兵の誤謬",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "テキサスの射撃手の誤謬",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "データを見た後で、偶然集まった部分に合わせて説明や仮説を作り、最初から狙いどおりだったかのように扱う誤り。",
+  "experience": "外れた予想は忘れて、当たった予想だけを自慢する。",
+  "categories": ["mathematics-statistics", "philosophy"],
+  "tags": ["fallacy", "statistics", "data", "probability"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "統計やデータの解釈で注意すべき誤りとして知られる。"
+  },
+  "profile": {
+    "subject": "偶然できたデータの偏り",
+    "mechanism": "結果を見てから、合う部分の周りに的を描く"
+  },
+  "description": [
+    "納屋の壁に向けてでたらめに銃を撃ち、弾の跡が集まった場所の周りに的を描いて、自分は名手だと言い張る人の話から名づけられました。[@wikipedia-texas-sharpshooter]",
+    "でたらめに散らばった点にも、偶然の集まりはできます。集まりを見つけてから理由を考えると、どんなデータにも意味があるように見えてしまいます。"
+  ],
+  "examples": [
+    "地図上で病気の多い地域を見つけ、その範囲に合わせて線を引いてから、原因となる施設を探す。",
+    "何百もの項目を調べ、偶然関連が見えた項目だけを発見として報告する。"
+  ],
+  "mechanism": [
+    "本来は関係のない100項目を、「偶然なら5%の確率で起こる」という基準で調べると、平均して5項目ほどが基準を満たします。調べた項目の数を示さず、当たりだけを報告すると、偶然が発見に見えます。"
+  ],
+  "history": [
+    "矢を射てから的を描くという似た話は、少なくとも18世紀までさかのぼるとされます。19世紀には、数学者ジョン・ベンが、射撃のたとえで同じ種類の誤りを論じました。テキサスの射撃手という形は、1970年代の統計の文献に見られます。[@wikipedia-texas-sharpshooter]"
+  ],
+  "research": [
+    "2009年、ウィリアム・トンプソンは、DNA鑑定でも同じ誤りが起こりうると論じました。容疑者の型を知ってから、あいまいな試料の一致の基準を決めると、証拠の強さを過大に見積もるおそれがあります。[@thompson-2009]"
+  ],
+  "conditions": [
+    "避けるには、調べる仮説と基準をデータを見る前に決めておくこと、見つけた関連を別の新しいデータで確かめることが役立ちます。"
+  ],
+  "misconceptions": [
+    "データを見て仮説を思いつくこと自体は、誤りではありません。同じデータを、その仮説の証拠としても使うことが問題です。"
+  ],
+  "relations": [
+    {
+      "targetId": "survivorship-bias",
+      "type": "similar",
+      "note": "どちらもデータの一部だけから結論を出す誤りで、テキサスの狙撃兵の誤謬は都合のよい部分を後から選び、生存者バイアスは脱落した例を見落とす。",
+      "common": "全体を見ずに、目立つ一部から結論を引き出してしまう",
+      "difference": "テキサスの狙撃兵の誤謬は後から基準を決めること、生存者バイアスは残ったものしか見えないことが原因になる"
+    },
+    {
+      "targetId": "pareidolia",
+      "type": "related",
+      "note": "どちらも偶然の模様に意味を見いだすことに関わる。テキサスの狙撃兵の誤謬はデータの解釈、パレイドリアは顔などの知覚に現れる。"
+    },
+    {
+      "targetId": "publication-bias",
+      "type": "related",
+      "note": "テキサスの狙撃兵の誤謬は一つのデータの中で目立つ結果を選び、出版バイアスは多数の研究の中で目立つ結果が公表されやすいことを指す。"
+    },
+    {
+      "targetId": "hindsight-bias",
+      "type": "related",
+      "note": "テキサスの狙撃兵の誤謬は結果に合わせて仮説を作る誤りで、後知恵バイアスは結果を知った後に予測できたと感じる傾向を指す。"
+    }
+  ],
+  "sources": ["wikipedia-texas-sharpshooter", "thompson-2009"],
+  "lastReviewedAt": "2026-12-23"
+}

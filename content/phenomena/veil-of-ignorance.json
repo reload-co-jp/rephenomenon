@@ -1,0 +1,57 @@
+{
+  "id": "veil-of-ignorance",
+  "slug": "veil-of-ignorance",
+  "name": "無知のヴェール",
+  "reading": "むちのべーる",
+  "englishName": "Veil of ignorance",
+  "aliases": [
+    {
+      "name": "無知のベール",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "自分がどんな立場に生まれるかを知らないと仮定すれば、誰にとっても公正な社会の決まりを選べるという思考実験。",
+  "experience": "ケーキを切る人が最後に取るなら、できるだけ等しく切る。",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["thought-experiment", "decision-making"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "established",
+    "note": "政治哲学の考え方として定着している。そこからどんな原理が選ばれるかには議論がある。[@sep-original-position]"
+  },
+  "profile": {
+    "subject": "社会の基本的な決まり",
+    "mechanism": "自分の立場を知らないので、自分だけに有利な決まりを選べない"
+  },
+  "description": [
+    "新しい社会の決まりを、全員で話し合って選ぶとします。ただし、自分の性別、財産、才能、健康状態、信条などは誰も知りません。その状態で選ばれる決まりなら公正だろう、という考えです。[@sep-original-position]",
+    "この話し合いの場は「原初状態」と呼ばれ、無知のヴェールは、その参加者に課される条件です。"
+  ],
+  "examples": [
+    "家族の誰がどの部屋を使うかをくじで決める前に、家賃の分け方を決めておく。"
+  ],
+  "mechanism": [
+    "自分が最も恵まれない立場になる可能性もあるため、極端に不利な人が出る決まりは選びにくくなります。提唱者のロールズは、最悪の場合がなるべくよくなる選択肢をとる「マキシミン」という規則を用いて説明しました。[@sep-original-position]"
+  ],
+  "history": [
+    "1971年、政治哲学者ジョン・ロールズが『正義論』で示しました。当時の米国では、公民権運動やベトナム戦争を背景に、社会の公正さが激しく議論されていました。社会全体の幸福の合計を増やすことを重んじる功利主義に代わる理論を作ることが、ロールズの目標でした。[@sep-original-position]"
+  ],
+  "misconceptions": [
+    "全員の結果を完全に等しくすべきだ、という主張ではありません。ロールズは、最も恵まれない人の利益になる場合などには、格差も認められるとしました。[@sep-original-position]"
+  ],
+  "limitations": [
+    "経済学者ジョン・ハーサニは、同じような状態に置かれた人は、最悪の場合ではなく平均の幸福を重んじると論じました。どちらが合理的かは、大きな争点です。[@sep-original-position]"
+  ],
+  "relations": [
+    {
+      "targetId": "in-group-favoritism",
+      "type": "contrast",
+      "note": "無知のヴェールは自分の属する集団を知らない状態で考える方法で、内集団バイアスは自分の属する集団をひいきする傾向を指す。",
+      "common": "自分の立場や所属が、公正さの判断に影響することに関わる",
+      "difference": "無知のヴェールは所属の影響を取り除く想定、内集団バイアスは所属によって生じる偏りを表す"
+    }
+  ],
+  "sources": ["sep-original-position"],
+  "lastReviewedAt": "2026-12-23"
+}

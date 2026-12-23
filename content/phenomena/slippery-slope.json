@@ -1,0 +1,68 @@
+{
+  "id": "slippery-slope",
+  "slug": "slippery-slope",
+  "name": "滑りやすい坂論法",
+  "reading": "すべりやすいさかろんぽう",
+  "englishName": "Slippery slope",
+  "aliases": [
+    {
+      "name": "滑り坂論法",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "ドミノ理論",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "冷戦期の外交で、一国の共産化が周辺国に連鎖するとした説を指すことが多い。"
+    }
+  ],
+  "summary": "小さな一歩を認めると、次々に事態が進んで、必ずひどい結果に行き着くと主張して、最初の一歩に反対する論法。",
+  "experience": "「一度おやつを許したら、ご飯を食べない子になる」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication", "judgment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "連鎖の根拠が乏しければ誤った論法になる。根拠が十分なら、妥当な議論にもなりうる。[@sep-fallacies]"
+  },
+  "profile": {
+    "subject": "小さな変化を認めるかどうかの議論",
+    "mechanism": "途中の段階を確かめずに、極端な結果までつなげる"
+  },
+  "description": [
+    "坂で足を滑らせると下まで落ちてしまう、というたとえです。AならB、BならCと連鎖を並べ、最後の望ましくない結果を理由に、最初のAに反対します。",
+    "問題になるのは、途中のつながりが確かめられていない場合です。一つひとつは起こりそうでも、すべてが続けて起こる確率は、段階が増えるほど低くなります。"
+  ],
+  "examples": [
+    "「在宅勤務を週1日認めたら、そのうち誰も出社しなくなり、会社がつぶれる」と反対する。"
+  ],
+  "mechanism": [
+    "例えば、各段階が80%の確率で次に進み、それぞれが独立だとすると、5段階すべてが続く確率は約33%です。"
+  ],
+  "research": [
+    "法学者ユージン・ヴォロクは2003年、最初の決定が後の決定を実際に起こりやすくする場合を分析しました。最初の決定が次の決定の費用を下げる、人々の考え方を変える、などの仕組みを挙げています。[@volokh-2003]"
+  ],
+  "misconceptions": [
+    "将来の影響を心配する議論が、すべて誤りというわけではありません。どの段階で、なぜ次へ進むのかを具体的に示せるなら、検討に値します。[@volokh-2003]"
+  ],
+  "relations": [
+    {
+      "targetId": "boiling-frog",
+      "type": "related",
+      "note": "滑りやすい坂論法は小さな一歩が極端な結果を招くとする論法で、ゆでガエルは、ゆるやかな悪化に気づかないことを表す寓話。"
+    },
+    {
+      "targetId": "sorites-paradox",
+      "type": "related",
+      "note": "境界のあいまいな言葉では、小さな一歩ごとに線を引きにくい。砂山のパラドックスと同じ構造が、滑りやすい坂論法にも現れることがある。"
+    },
+    {
+      "targetId": "false-dilemma",
+      "type": "related",
+      "note": "滑りやすい坂論法は途中で止まる可能性を、誤った二分法は中間の選択肢を見落とさせる。"
+    }
+  ],
+  "sources": ["sep-fallacies", "volokh-2003"],
+  "lastReviewedAt": "2026-12-23"
+}

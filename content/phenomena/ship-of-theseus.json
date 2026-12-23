@@ -1,0 +1,61 @@
+{
+  "id": "ship-of-theseus",
+  "slug": "ship-of-theseus",
+  "name": "テセウスの船",
+  "reading": "てせうすのふね",
+  "englishName": "Ship of Theseus",
+  "aliases": [
+    {
+      "name": "テーセウスの船",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "テセウスのパラドックス",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "部品を少しずつ取り替え、元の部品がすべてなくなったとき、それは元と同じものだと言えるのかを問う思考実験。",
+  "experience": "メンバーが全員入れ替わったバンドは、同じバンド？",
+  "categories": ["philosophy"],
+  "tags": ["thought-experiment", "paradox", "everyday"],
+  "classification": ["academic-concept", "debated"],
+  "confidence": {
+    "level": "established",
+    "note": "古くから知られる問題で、答えには複数の立場がある。[@sep-material-constitution]"
+  },
+  "profile": {
+    "subject": "時間とともに変わる物の同一性",
+    "mechanism": "少しずつの変化では同じ物に見えるが、積み重なると元の物が残らない"
+  },
+  "description": [
+    "木の船の傷んだ板を、一枚ずつ新しい板に取り替えていきます。一枚替えただけなら、同じ船だと言えそうです。では、すべての板が替わった後も、同じ船でしょうか。",
+    "さらに、取り外した古い板を集めて船を組み立て直したとします。元の船は、修理を続けた船と、古い板でできた船のどちらでしょうか。[@sep-material-constitution]"
+  ],
+  "examples": [
+    "長く続く店で、建物も店員も料理人も替わったが、同じ店として親しまれている。",
+    "部品を替えながら使い続けた自作のパソコンに、最初の部品が一つも残っていない。"
+  ],
+  "mechanism": [
+    "「同じ」には、いくつかの基準があります。材料が同じか、形や働きが受け継がれているか、変化が途切れず続いているか。どの基準を重んじるかで答えが変わります。"
+  ],
+  "history": [
+    "古代ギリシャの英雄テセウスの船がアテネで保存され、朽ちた板が取り替えられていったという話を、プルタルコスが伝えています。哲学者たちは、それが同じ船かどうかを議論したといいます。[@sep-material-constitution]",
+    "17世紀には、トマス・ホッブズが、取り外した板を集めて別の船を組み立てるという問いを加えました。[@sep-material-constitution]"
+  ],
+  "misconceptions": [
+    "「人の細胞は7年ですべて入れ替わる」という話と一緒に語られることがありますが、神経細胞の多くのように、長く入れ替わらない細胞もあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "sorites-paradox",
+      "type": "similar",
+      "note": "どちらも小さな変化の積み重ねが難問になるが、テセウスの船は同じ物であり続ける条件を、砂山のパラドックスは言葉の境界のあいまいさを問う。",
+      "common": "一つひとつは取るに足らない変化を重ねると、判断に困る",
+      "difference": "テセウスの船は物の同一性、砂山のパラドックスは「砂山」のような言葉の境界が問題になる"
+    }
+  ],
+  "sources": ["sep-material-constitution"],
+  "lastReviewedAt": "2026-12-23"
+}

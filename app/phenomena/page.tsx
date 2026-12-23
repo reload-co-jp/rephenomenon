@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/site"
 
 const title = "現象辞典"
 const description =
-  "名前のついた現象・効果・法則・錯覚・パラドックスの一覧。正式名称、別名、英語名、身近な体験から探し、カテゴリーや他の現象との関係で絞り込めます。"
+  "名前のついた現象・効果・法則・錯覚・パラドックス・思考実験の一覧。正式名称、別名、英語名、身近な体験から探し、カテゴリーや他の現象との関係で絞り込めます。"
 
 export const metadata = createMetadata({
   title,
