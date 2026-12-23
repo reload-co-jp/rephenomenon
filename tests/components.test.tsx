@@ -1,5 +1,6 @@
 import { fireEvent, render, screen, within } from "@testing-library/react"
 import { afterEach, describe, expect, it } from "vitest"
+import { ExperimentList } from "@/components/ExperimentList"
 import { PhenomenonComparison } from "@/components/PhenomenonComparison"
 import { PhenomenonExplorer } from "@/components/PhenomenonExplorer"
 import { RichText } from "@/components/RichText"
@@ -23,6 +24,26 @@ describe("RichText", () => {
       "href",
       expect.stringMatching(/^\/phenomena\/anchoring\/?$/)
     )
+    expect(screen.getByRole("link", { name: "出典2" })).toHaveAttribute(
+      "href",
+      "#source-b"
+    )
+  })
+})
+
+describe("ExperimentList", () => {
+  it("登録した項目と出典だけを表示する", () => {
+    render(
+      <ExperimentList
+        experiments={[
+          { title: "実験A", method: "手順", result: "結果文", sources: ["b"] },
+        ]}
+        sourceIds={["a", "b"]}
+      />
+    )
+    expect(screen.getByRole("heading", { name: /実験A/ })).toBeInTheDocument()
+    expect(screen.getByText("方法")).toBeInTheDocument()
+    expect(screen.queryByText("対象")).not.toBeInTheDocument()
     expect(screen.getByRole("link", { name: "出典2" })).toHaveAttribute(
       "href",
       "#source-b"

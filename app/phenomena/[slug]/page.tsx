@@ -3,6 +3,7 @@ import { Fragment, type ReactNode } from "react"
 import { AliasList } from "@/components/AliasList"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { CategoryBadge } from "@/components/CategoryBadge"
+import { ExperimentList } from "@/components/ExperimentList"
 import { InArticleAd } from "@/components/InArticleAd"
 import { JsonLd } from "@/components/JsonLd"
 import { PhenomenonComparison } from "@/components/PhenomenonComparison"
@@ -217,6 +218,16 @@ const Page = async ({ params }: Props) => {
           {phenomenon.research && <h3>研究で分かっていること</h3>}
           {prose(phenomenon.research)}
         </>
+      ),
+    },
+    {
+      id: "experiments",
+      title: "実際に行われた実験・調査",
+      body: phenomenon.experiments && (
+        <ExperimentList
+          experiments={phenomenon.experiments}
+          sourceIds={sourceIds}
+        />
       ),
     },
     {

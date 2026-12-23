@@ -24,6 +24,12 @@ export const phenomenonTexts = (phenomenon: Phenomenon): string[] => [
   ...(phenomenon.examples ?? []),
   ...(phenomenon.mechanism ?? []),
   ...(phenomenon.history ?? []),
+  ...(phenomenon.experiments ?? []).flatMap(
+    ({ title, period, participants, method, result }) =>
+      [title, period, participants, method, result].filter(
+        (value) => value !== undefined
+      )
+  ),
   ...(phenomenon.research ?? []),
   ...(phenomenon.conditions ?? []),
   ...(phenomenon.misconceptions ?? []),
@@ -133,9 +139,12 @@ export const validateContent = (
     phenomenon.sources.forEach((source) => usedSources.add(source))
 
     const tokens = phenomenonTexts(phenomenon).flatMap(parseInline)
-    const cited = tokens.flatMap((token) =>
-      token.type === "citation" ? [token.id] : []
-    )
+    const cited = [
+      ...tokens.flatMap((token) =>
+        token.type === "citation" ? [token.id] : []
+      ),
+      ...(phenomenon.experiments ?? []).flatMap(({ sources: ids }) => ids),
+    ]
     const mentioned = tokens.flatMap((token) =>
       token.type === "phenomenon" ? [token.id] : []
     )
