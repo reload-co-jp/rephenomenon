@@ -2,7 +2,7 @@ import Link from "next/link"
 import type { FC } from "react"
 import { styled } from "@/lib/styled"
 import { media, theme } from "@/lib/theme"
-import { site } from "@/lib/site"
+import { paths, site } from "@/lib/site"
 import { Container } from "./Layout"
 import { Search } from "./Search"
 
@@ -73,6 +73,9 @@ export const Header: FC = () => (
           <ul>
             <li>
               <Link href="/phenomena/">現象辞典</Link>
+            </li>
+            <li>
+              <Link href={paths.originals}>オリジナル</Link>
             </li>
             <li>
               <Link href="/articles/">読み物</Link>

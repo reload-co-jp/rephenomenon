@@ -124,6 +124,19 @@ describe("PhenomenonExplorer", () => {
     expect(names.length).toBeLessThan(entries.length)
   })
 
+  it("当サイトが命名した現象を五十音の一覧から分ける", () => {
+    render(<PhenomenonExplorer entries={getSearchEntries()} />)
+    const sectionOf = (name: string) =>
+      screen.getByRole("heading", { level: 2, name }).closest("section")!
+    const name = "ピラトの手洗い"
+    expect(
+      within(sectionOf("当サイトが命名した現象")).getByRole("link", { name })
+    ).toBeInTheDocument()
+    expect(
+      within(sectionOf("は行")).queryByRole("link", { name })
+    ).not.toBeInTheDocument()
+  })
+
   it("曖昧な名称では複数の候補を知らせる", () => {
     window.history.replaceState(null, "", "/phenomena/?q=観察者効果")
     render(<PhenomenonExplorer entries={getSearchEntries()} />)

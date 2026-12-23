@@ -17,7 +17,15 @@ export const classificationLabels = {
   "popular-term": "通称・俗称",
   "internet-origin": "インターネット発祥",
   debated: "議論がある",
+  original: "当サイトによる命名",
 } as const
+
+/** 運営者が考案した名称か。既存の現象とは分けて表示する */
+export const isOriginal = ({
+  classification,
+}: {
+  classification: readonly string[]
+}) => classification.includes("original")
 
 export const confidenceLabels = {
   established: "確立している",
@@ -125,7 +133,14 @@ export const phenomenonSchema = z.strictObject({
   experience: text.max(60).optional(),
   categories: slugs.min(1),
   tags: slugs.default([]),
-  classification: z.array(z.enum(keysOf(classificationLabels))).min(1),
+  /** original は、既存の名称を表す他の分類と併記できない */
+  classification: z
+    .array(z.enum(keysOf(classificationLabels)))
+    .min(1)
+    .refine(
+      (values) => values.length === 1 || !values.includes("original"),
+      "original は他の分類と併記できません"
+    ),
   confidence: z.strictObject({
     level: z.enum(keysOf(confidenceLabels)),
     note: text.optional(),
@@ -136,6 +151,8 @@ export const phenomenonSchema = z.strictObject({
     .optional(),
   description: paragraphs.optional(),
   examples: paragraphs.optional(),
+  /** 名称そのものを会話や文章で使う例 */
+  usages: paragraphs.optional(),
   mechanism: paragraphs.optional(),
   history: paragraphs.optional(),
   experiments: z.array(experimentSchema).min(1).optional(),

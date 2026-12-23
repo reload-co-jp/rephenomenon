@@ -1,4 +1,9 @@
-import type { Article, Phenomenon, Source } from "./content/schema"
+import {
+  isOriginal,
+  type Article,
+  type Phenomenon,
+  type Source,
+} from "./content/schema"
 import { absoluteUrl, paths, site } from "./site"
 
 const publisher = {
@@ -12,6 +17,12 @@ const termSet = {
   "@id": absoluteUrl("/phenomena/#set"),
   name: `${site.name} 現象辞典`,
   url: absoluteUrl("/phenomena/"),
+}
+const originalTermSet = {
+  "@type": "DefinedTermSet",
+  "@id": absoluteUrl(`${paths.originals}#set`),
+  name: `${site.name} オリジナル現象名`,
+  url: absoluteUrl(paths.originals),
 }
 
 const citation = (source: Source) => ({
@@ -70,7 +81,7 @@ export const phenomenonJsonLd = (
     description: summary,
     termCode: phenomenon.id,
     url: absoluteUrl(paths.phenomenon(phenomenon.slug)),
-    inDefinedTermSet: termSet,
+    inDefinedTermSet: isOriginal(phenomenon) ? originalTermSet : termSet,
   },
 })
 

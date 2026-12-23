@@ -186,6 +186,8 @@ describe("schema", () => {
     expect(accepts({})).toBe(true)
     expect(accepts({ unknown: 1 })).toBe(false)
     expect(accepts({ classification: ["fact"] })).toBe(false)
+    expect(accepts({ classification: ["original"] })).toBe(true)
+    expect(accepts({ classification: ["original", "hypothesis"] })).toBe(false)
     expect(accepts({ lastReviewedAt: "2026-02-30" })).toBe(false)
     expect(accepts({ name: undefined })).toBe(false)
   })
