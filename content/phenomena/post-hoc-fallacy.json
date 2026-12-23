@@ -1,0 +1,68 @@
+{
+  "id": "post-hoc-fallacy",
+  "slug": "post-hoc-fallacy",
+  "name": "前後即因果の誤謬",
+  "reading": "ぜんごそくいんがのごびゅう",
+  "englishName": "Post hoc fallacy",
+  "aliases": [
+    {
+      "name": "前後関係と因果関係の混同",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Post hoc ergo propter hoc",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "ある出来事の後に別の出来事が起きたというだけで、先の出来事が原因だと決めつけてしまう誤り。",
+  "experience": "お守りを買った翌週に合格。「お守りのおかげだ」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["fallacy", "judgment", "statistics"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "続けて起きた二つの出来事",
+    "mechanism": "時間の順序を、原因と結果の関係に読み替える"
+  },
+  "description": [
+    "名称はラテン語の「この後に、ゆえにこのために」に由来します。原因は結果より先に起こりますが、先に起きたことがすべて原因とは限りません。[@iep-fallacies]",
+    "偶然の一致のほか、両方を引き起こした別の原因がある場合も考えられます。[@sep-fallacies]"
+  ],
+  "examples": [
+    "雄鶏が鳴いた後に日が昇るのを見て、「雄鶏が太陽を昇らせている」と考える。[@wikipedia-post-hoc]",
+    "風邪薬を飲んで3日後に治り、「薬で治った」と考える。飲まなくても治っていたかもしれない。",
+    "サッカー選手のペレは、ユニフォームをファンに渡した後に不調になり、そのせいだと考えました。友人が「取り戻した」ユニフォームを渡すと調子は戻りましたが、実は別のものだったと伝えられています。[@wikipedia-post-hoc]"
+  ],
+  "conditions": [
+    "確かめるには、「それがなかったら、どうなっていたか」を考えます。似た条件の人を、行った場合と行わなかった場合に分けて比べる方法が代表的です。"
+  ],
+  "misconceptions": [
+    "前後関係が手がかりにならないわけではありません。誤りになるのは、ほかの可能性を確かめずに原因だと決めつける場合です。[@iep-fallacies]"
+  ],
+  "relations": [
+    {
+      "targetId": "regression-toward-the-mean",
+      "type": "related",
+      "note": "極端な状態の後は、何もしなくても平均に近づきやすい。平均への回帰を直前の対策の効果とみなすと、前後即因果の誤謬になる。"
+    },
+    {
+      "targetId": "placebo-effect",
+      "type": "confused-with",
+      "note": "どちらも「薬を飲んだ後によくなった」場面で問題になる。前後即因果の誤謬は推論の誤りで、プラセボ効果は期待などによって実際に生じる変化を指す。",
+      "common": "「使った後によくなった」という体験に関わる",
+      "difference": "前後即因果の誤謬は順序だけで原因を決める誤りで、プラセボ効果は期待などから生じる変化"
+    },
+    {
+      "targetId": "illusion-of-control",
+      "type": "related",
+      "note": "前後即因果の誤謬で自分の行動を原因とみなすと、結果を左右できると感じるコントロールの錯覚につながる。"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies", "wikipedia-post-hoc"],
+  "lastReviewedAt": "2026-12-23"
+}

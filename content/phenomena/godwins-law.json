@@ -1,0 +1,69 @@
+{
+  "id": "godwins-law",
+  "slug": "godwins-law",
+  "name": "ゴドウィンの法則",
+  "reading": "ごどうぃんのほうそく",
+  "englishName": "Godwin's law",
+  "aliases": [
+    {
+      "name": "Godwin's rule",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "インターネット上の議論が長引くほど、ナチスやヒトラーを引き合いに出す発言が現れる確率は1に近づく、という経験則。",
+  "experience": "掲示板の口論が続き、ついに「まるでナチスだ」と書き込まれた。",
+  "categories": ["sociology", "information-science"],
+  "tags": ["internet", "communication"],
+  "classification": ["internet-origin", "debated"],
+  "confidence": {
+    "level": "contested",
+    "note": "戒めとして作られた格言。投稿を大量に分析した研究では、言葉どおりの傾向は確かめられなかった。[@fariello-2021]"
+  },
+  "profile": {
+    "subject": "インターネット上の長い議論",
+    "mechanism": "議論が続くうちに、極端な比較が持ち出される"
+  },
+  "description": [
+    "「ヒトラーも同じことを言っていた」という理由だけで主張を退ける論法は、背理法のラテン語名をもじって「ヒトラーに訴える論証（reductio ad Hitlerum）」と呼ばれます。[@wikipedia-godwins-law]",
+    "作者のマイク・ゴドウィンは、安易な比較がホロコーストの重大さを軽くしてしまうことを懸念し、人々に考え直してもらうために作ったと説明しています。[@wikipedia-godwins-law]"
+  ],
+  "examples": [
+    "校則の是非を話し合っていたスレッドで、校長がヒトラーにたとえられる。"
+  ],
+  "history": [
+    "米国の弁護士で著述家のマイク・ゴドウィンが1990年、当時のネット掲示板「Usenet」の議論を見て提唱しました。2012年には、オックスフォード英語辞典の項目になりました。[@wikipedia-godwins-law]"
+  ],
+  "experiments": [
+    {
+      "title": "1億9900万件の投稿で確かめる",
+      "period": "2021年",
+      "participants": "掲示板サイト Reddit の投稿1億9900万件",
+      "method": "会話の長さと、「ナチス」「ヒトラー」という言葉が現れる確率との関係を調べました。",
+      "result": "会話がある程度より長くなると、言葉が現れる確率は、かえって下がりました。言葉が初めて出た後に会話が終わりやすい傾向もなく、会話はむしろ長くなっていました。",
+      "sources": ["fariello-2021"]
+    }
+  ],
+  "misconceptions": [
+    "「ナチスを持ち出した方が議論に負ける」という決まりではありません。一部の掲示板の慣習が混同されたもので、ゴドウィン自身も、よく考えたうえでの比較は否定していません。[@wikipedia-godwins-law]"
+  ],
+  "relations": [
+    {
+      "targetId": "ad-hominem",
+      "type": "related",
+      "note": "ゴドウィンの法則は、相手をナチスにたとえる発言が現れやすいことを述べた格言。相手の主張に答えずにたとえるだけなら、人身攻撃になる。"
+    },
+    {
+      "targetId": "false-analogy",
+      "type": "related",
+      "note": "ゴドウィンの法則が戒めるナチスとの安易な比較は、共通点の乏しいものを並べる誤った類推になりやすい。"
+    },
+    {
+      "targetId": "group-polarization",
+      "type": "related",
+      "note": "ゴドウィンの法則は議論が続くほど極端な比較が現れるという経験則で、集団極性化は、話し合いによって意見が極端になる現象を指す。"
+    }
+  ],
+  "sources": ["fariello-2021", "wikipedia-godwins-law"],
+  "lastReviewedAt": "2026-12-23"
+}

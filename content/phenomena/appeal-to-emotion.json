@@ -1,0 +1,57 @@
+{
+  "id": "appeal-to-emotion",
+  "slug": "appeal-to-emotion",
+  "name": "感情に訴える論証",
+  "reading": "かんじょうにうったえるろんしょう",
+  "englishName": "Appeal to emotion",
+  "aliases": [
+    {
+      "name": "情に訴える論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Appeal to emotions",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "根拠を示す代わりに、怒り、恐れ、同情などの感情をかき立てて、主張を受け入れさせる論法。",
+  "experience": "「こんなに頑張ったのに、不合格にするんですか」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "議論で感情を使うこと自体は誤りではなく、根拠の代わりにすることが誤りとされる。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "聞き手の感情",
+    "mechanism": "感情の強さを、主張の正しさと取り違えさせる"
+  },
+  "description": [
+    "利用される感情は、怒り、恐れ、悲しみ、誇り、同情、安堵など、さまざまです。[@iep-fallacies]",
+    "同情に訴えるものは「同情論証」、脅しで恐れさせるものは「脅迫論証」として、別に扱われることもあります。[@sep-fallacies]"
+  ],
+  "examples": [
+    "「骨折していて大変だったから」という理由で、テストの点を上げるよう頼む。",
+    "不安をあおる映像を見せた後で、効果の説明をせずに商品を勧める。"
+  ],
+  "misconceptions": [
+    "感情を交えて語ることが、すべて誤りになるわけではありません。困っている人の気持ちは、助けるべきかを考えるときの大切な材料です。感情が、確かめるべき事実の代わりに使われているかどうかが分かれ目です。"
+  ],
+  "relations": [
+    {
+      "targetId": "affect-heuristic",
+      "type": "related",
+      "note": "感情ヒューリスティックは感情を手がかりに判断する心の働きで、感情に訴える論証は、その働きに訴えて主張を通そうとする論法。"
+    },
+    {
+      "targetId": "identifiable-victim-effect",
+      "type": "related",
+      "note": "特定の一人の物語が強い同情を呼ぶ「身元の分かる犠牲者効果」は、感情に訴える論証の力を強めることがある。"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gish-gallop",
+  "slug": "gish-gallop",
+  "name": "ギッシュ・ギャロップ",
+  "reading": "ぎっしゅぎゃろっぷ",
+  "englishName": "Gish gallop",
+  "aliases": [
+    {
+      "name": "ギッシュギャロップ",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "正しさや質を気にせず、大量の主張を次々に浴びせて、相手が反論しきれないようにする論法。",
+  "experience": "一つ反論する間に、新しい主張が五つ増えている。",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["fallacy", "communication", "internet"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "討論の手法を指す通称として知られている。[@wikipedia-gish-gallop]"
+  },
+  "profile": {
+    "subject": "時間の限られた討論",
+    "mechanism": "主張するより反論する方が手間がかかることを利用する"
+  },
+  "description": [
+    "一つひとつの主張は弱くても、反論されなかったものが残るため、聞き手には優勢に見えることがあります。",
+    "誤った話を広めるより、正す方がはるかに手間がかかることは「ブランドリーニの法則」とも呼ばれます。[@wikipedia-gish-gallop]"
+  ],
+  "examples": [
+    "討論会の持ち時間に、根拠の怪しい主張を十数個並べ、「一つも反論がなかった」と言う。",
+    "SNSの議論で、内容を確かめていないリンクを何十件も貼りつける。"
+  ],
+  "history": [
+    "人類学者ユージニー・スコットが1994年、進化論を否定する創造論者デュエイン・ギッシュの討論の仕方にちなんで名づけました。ギャロップは、馬が全速力で駆けることです。[@wikipedia-gish-gallop]"
+  ],
+  "conditions": [
+    "ジャーナリストのメディ・ハサンは、最も弱い主張を一つ選んで徹底して反論する、答えが出るまで話題を移さない、手法の名前を挙げて聞き手に知らせる、という対処を勧めています。[@wikipedia-gish-gallop]"
+  ],
+  "misconceptions": [
+    "論点が多いだけでは、ギッシュ・ギャロップとはいえません。根拠のある論点を整理して示し、相手に答える時間を与えているなら、通常の議論です。"
+  ],
+  "relations": [
+    {
+      "targetId": "sealioning",
+      "type": "similar",
+      "note": "どちらも相手の時間と労力を奪う手法で、ギッシュ・ギャロップは大量の主張を、シーライオニングは終わらない質問を浴びせる。",
+      "common": "相手を疲れさせ、答えきれなくする",
+      "difference": "ギッシュ・ギャロップは主張を並べ、シーライオニングは礼儀正しく質問を重ねる"
+    },
+    {
+      "targetId": "illusory-truth-effect",
+      "type": "related",
+      "note": "ギッシュ・ギャロップで並べられた誤った主張は、反論されずに耳に残る。繰り返し接した情報は、真実性の錯覚によって正しく感じられやすくなる。"
+    }
+  ],
+  "sources": ["wikipedia-gish-gallop"],
+  "lastReviewedAt": "2026-12-23"
+}

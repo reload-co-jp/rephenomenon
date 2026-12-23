@@ -1,0 +1,61 @@
+{
+  "id": "mathematical-induction",
+  "slug": "mathematical-induction",
+  "name": "数学的帰納法",
+  "reading": "すうがくてききのうほう",
+  "englishName": "Mathematical induction",
+  "aliases": [
+    {
+      "name": "Proof by induction",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "最初の場合に成り立つことと、ある場合に成り立てば次も成り立つことを示し、すべての自然数で成り立つと証明する方法。",
+  "experience": "先頭のドミノを倒せば、後は最後まで順に倒れていく。",
+  "categories": ["mathematics-statistics", "philosophy"],
+  "tags": ["argument"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "数学の基本的な証明方法として確立している。[@wikipedia-mathematical-induction]"
+  },
+  "profile": {
+    "subject": "自然数の順に並んだ、無限に続く場合",
+    "mechanism": "最初の一歩と、次へ進む一歩を示す"
+  },
+  "description": [
+    "ドミノ倒しにたとえられます。先頭の一枚が倒れ、どの一枚が倒れても次の一枚が倒れるなら、何枚並んでいてもすべて倒れます。はしごの一段目に上がれて、どの段からも次の段に上がれるなら、どこまでも上がれる、というたとえもあります。[@wikipedia-mathematical-induction]"
+  ],
+  "examples": [
+    "1から順に奇数を足すと、1、4、9、16と、足した個数の2乗になります。n個の和がnの2乗なら、次の奇数2n+1を足した和は、n+1の2乗です。最初の1も1の2乗なので、すべての自然数で成り立ちます。",
+    "プログラムが正しく動くことの証明にも使われます。[@wikipedia-mathematical-induction]"
+  ],
+  "history": [
+    "1000年ごろ、数学者アル＝カラジーが、この考え方を暗に使った証明を書いたとされています。原理をはっきりと述べたのは、ブレーズ・パスカルが1665年に刊行された著作で行ったものが最初とされます。[@wikipedia-mathematical-induction]"
+  ],
+  "misconceptions": [
+    "「次も成り立つ」ことだけを示しても、証明にはなりません。ドミノがきれいに並んでいても、先頭が倒れなければ何も起こらないように、最初の場合を確かめることも欠かせません。"
+  ],
+  "relations": [
+    {
+      "targetId": "deduction",
+      "type": "broader",
+      "note": "数学的帰納法は名前に「帰納」とつくが、結論が必ず正しくなる演繹法の一つ。"
+    },
+    {
+      "targetId": "induction",
+      "type": "confused-with",
+      "note": "どちらも名前に「帰納」とつく。帰納法は例から一般的な結論を推測し、数学的帰納法は無限に続くすべての場合を確実に証明する。",
+      "common": "個々の場合から、すべての場合についての結論に至る",
+      "difference": "帰納法の結論は確からしさにとどまり、数学的帰納法の結論は証明になる"
+    },
+    {
+      "targetId": "sorites-paradox",
+      "type": "related",
+      "note": "砂山のパラドックスは、「1粒取っても砂山のまま」という一歩を繰り返す点で、数学的帰納法と似た形をしている。言葉の境目があいまいなため、おかしな結論になる。"
+    }
+  ],
+  "sources": ["wikipedia-mathematical-induction"],
+  "lastReviewedAt": "2026-12-23"
+}

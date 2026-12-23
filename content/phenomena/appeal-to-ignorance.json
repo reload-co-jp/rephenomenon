@@ -1,0 +1,74 @@
+{
+  "id": "appeal-to-ignorance",
+  "slug": "appeal-to-ignorance",
+  "name": "無知に訴える論証",
+  "reading": "むちにうったえるろんしょう",
+  "englishName": "Appeal to ignorance",
+  "aliases": [
+    {
+      "name": "未知論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Argument from ignorance",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Argumentum ad ignorantiam",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「誤りだと証明されていない」ことを正しい証拠に、「正しいと証明されていない」ことを誤りの証拠にしてしまう論法。",
+  "experience": "「幽霊がいないと証明できないなら、いるんだよ」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとされるが、十分に調べたうえでの「見つからない」は、弱いながら根拠になりうる。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "まだ証拠がそろっていない主張",
+    "mechanism": "分からないことを、一方の結論の証拠として扱う"
+  },
+  "description": [
+    "証拠がないという事実から言えるのは、多くの場合「まだ分からない」ということだけです。ところがこの論法では、分からないことが、どちらか一方の結論の根拠に使われます。[@iep-fallacies]",
+    "主張した側が根拠を示す代わりに、相手に反証を求める「立証責任の転嫁」を伴うことがあります。[@iep-fallacies]"
+  ],
+  "examples": [
+    "「この健康法が効かないという証拠はない。だから効く」と勧める。",
+    "「苦情が来ていないのだから、問題はないはずだ」と判断する。"
+  ],
+  "history": [
+    "哲学者ジョン・ロックは『人間知性論』（1690年）で、議論で相手を黙らせるために使われる論じ方の一つとして、この名を挙げました。ただし、ロック自身は誤りとは呼んでいません。[@sep-fallacies]"
+  ],
+  "experiments": [
+    {
+      "title": "論法の説得力は内容で変わるか",
+      "period": "2007年",
+      "method": "無知に訴える論証、循環論法、滑りやすい坂論法について、証拠の量などの条件を変えた文章を示し、どの程度説得力を感じるかを判断してもらいました。著者らは、確率の考え方（ベイズ理論）から予測される要因が判断に影響するかを調べました。",
+      "result": "著者らは、同じ形の論法でも、内容によって根拠としての強さが異なると論じ、人の議論の評価も確率の考え方で扱えるとしました。",
+      "sources": ["hahn-oaksford-2007"]
+    }
+  ],
+  "misconceptions": [
+    "「見つからなかった」がいつも無意味なわけではありません。あれば見つかるはずの方法で十分に探したなら、見つからないことは、存在しないと考える理由になります。"
+  ],
+  "relations": [
+    {
+      "targetId": "russells-teapot",
+      "type": "related",
+      "note": "ラッセルのティーポットは、反証できないことを理由に主張を受け入れさせる、無知に訴える論証の問題点を示すたとえ話。"
+    },
+    {
+      "targetId": "false-dilemma",
+      "type": "related",
+      "note": "無知に訴える論証は「まだ分からない」という選択肢を落とし、正しいか誤りかの二つに限る点で、誤った二分法に通じる。"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies", "hahn-oaksford-2007"],
+  "lastReviewedAt": "2026-12-23"
+}

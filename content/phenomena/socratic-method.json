@@ -1,0 +1,84 @@
+{
+  "id": "socratic-method",
+  "slug": "socratic-method",
+  "name": "ソクラテス式問答法",
+  "reading": "そくらてすしきもんどうほう",
+  "englishName": "Socratic method",
+  "aliases": [
+    {
+      "name": "問答法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "産婆術",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ソクラテスメソッド",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Elenchus",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Maieutics",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "答えを教える代わりに質問を重ね、相手が自分の考えの矛盾や、分かっていないことに気づくようにする対話の方法。",
+  "experience": "「勇気って何？」と何度も問われ、答えられなくなった。",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["argument", "communication", "learning"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "古代ギリシャに由来し、現在も形を変えて教育などで使われている。[@wikipedia-socratic-method]"
+  },
+  "profile": {
+    "subject": "相手が当然だと思っている考え",
+    "mechanism": "質問によって、考えどうしの食い違いを表に出す"
+  },
+  "description": [
+    "広く信じられている考えから始め、質問によって、その考えに矛盾がないか、ほかの考えと合うかを確かめます。[@wikipedia-socratic-method]",
+    "プラトンの『テアイテトス』で、ソクラテスは自分の方法を、出産を助ける産婆の仕事にたとえています。知識を与えるのではなく、相手の中から考えが生まれるのを助ける、という意味です。[@wikipedia-socratic-method]"
+  ],
+  "examples": [
+    "「うそは悪いことだ」という人に、「では、病人を安心させるためのうそはどうですか」と尋ね、考えを練り直してもらう。"
+  ],
+  "history": [
+    "紀元前5世紀のアテナイで、ソクラテスが市民を相手に行った対話に由来します。ソクラテス自身は著作を残さず、主に弟子のプラトンの対話篇によって伝えられています。始めたのはプロタゴラスだとする古代の記録もあります。[@wikipedia-socratic-method]"
+  ],
+  "conditions": [
+    "質問する側が、答えを決めつけずに相手の言葉を受け止めることが大切です。相手を言い負かすための質問になると、対話は続きません。"
+  ],
+  "misconceptions": [
+    "正解へ誘導する質問を並べることとは異なります。プラトンの初期の対話篇には、答えが出ないまま終わるものもあります。"
+  ],
+  "relations": [
+    {
+      "targetId": "illusion-of-explanatory-depth",
+      "type": "related",
+      "note": "ソクラテス式問答法では、説明を求められて初めて、分かっていないことに気づく。理解しているという思い込みは、説明深度の錯覚と呼ばれる。"
+    },
+    {
+      "targetId": "sealioning",
+      "type": "contrast",
+      "note": "どちらも質問を重ねる。ソクラテス式問答法は考えを深めるために問い、シーライオニングは相手を疲れさせるために問う。",
+      "common": "相手に質問を重ねる",
+      "difference": "ソクラテス式問答法は答えを踏まえて次を問い、シーライオニングは答えを無視して問い続ける"
+    },
+    {
+      "targetId": "reductio-ad-absurdum",
+      "type": "related",
+      "note": "ソクラテス式問答法では、相手の主張から受け入れがたい結論を引き出す、背理法に似た進め方がよく使われる。"
+    }
+  ],
+  "sources": ["wikipedia-socratic-method"],
+  "lastReviewedAt": "2026-12-23"
+}

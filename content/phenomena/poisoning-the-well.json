@@ -1,0 +1,52 @@
+{
+  "id": "poisoning-the-well",
+  "slug": "poisoning-the-well",
+  "name": "井戸に毒を入れる",
+  "reading": "いどにどくをいれる",
+  "englishName": "Poisoning the well",
+  "aliases": [
+    {
+      "name": "井戸に毒を盛る",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "相手が話す前に、相手についての悪い情報を聞き手に伝えておき、何を言っても信用されないようにする論法。",
+  "experience": "「次に話す人は大げさだから、話半分に聞いてね」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "これから話す人への信用",
+    "mechanism": "悪い先入観を、先に植えつける"
+  },
+  "description": [
+    "井戸に毒を入れれば、そこから汲む水はすべて飲めなくなります。同じように、話し手への信用を先に損なうと、その後のどんな発言も疑われます。",
+    "主張が示される前に行われるため、聞き手は内容を確かめる前から、退ける準備ができてしまいます。[@iep-fallacies]"
+  ],
+  "examples": [
+    "「反対する人は、業界からお金をもらっている人だけです」と、議論の前に言っておく。",
+    "「どうせ言い訳をすると思いますが、彼の話も聞きましょう」と紹介する。"
+  ],
+  "misconceptions": [
+    "発言者の利害関係を知らせることが、すべてこの論法になるわけではありません。資金の出所などの事実を示し、主張の中身も検討するなら、聞き手の判断を助けます。"
+  ],
+  "relations": [
+    {
+      "targetId": "ad-hominem",
+      "type": "broader",
+      "note": "井戸に毒を入れるのは、相手が主張する前に先回りして行う人身攻撃の一種。"
+    },
+    {
+      "targetId": "priming-effect",
+      "type": "related",
+      "note": "先に与えた情報が後の受け取り方を左右する点で、井戸に毒を入れる論法は、プライミング効果と似ている。"
+    }
+  ],
+  "sources": ["iep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

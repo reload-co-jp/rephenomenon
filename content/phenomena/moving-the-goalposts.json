@@ -1,0 +1,63 @@
+{
+  "id": "moving-the-goalposts",
+  "slug": "moving-the-goalposts",
+  "name": "ゴールポストの移動",
+  "reading": "ごーるぽすとのいどう",
+  "englishName": "Moving the goalposts",
+  "aliases": [
+    {
+      "name": "ゴールポストを動かす",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Shifting the goalposts",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "求められた証拠や条件が満たされた後で、基準を変えて、さらに別のものを求める論法。",
+  "experience": "「80点なら買ってあげる」が、80点を取ったら「やっぱり90点」に。",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication", "work"],
+  "classification": ["popular-term"],
+  "confidence": {
+    "level": "established",
+    "note": "比喩から生まれた通称で、誤った論法の一つとして広く知られている。[@wikipedia-moving-the-goalposts]"
+  },
+  "profile": {
+    "subject": "主張を認めるための基準",
+    "mechanism": "基準が満たされるたびに、基準を変える"
+  },
+  "description": [
+    "サッカーなどの試合中に、ゴールの位置を動かしてしまうようなものだ、というたとえです。求められた証拠を示しても、それは退けられ、より多くの証拠を求められます。[@wikipedia-moving-the-goalposts]",
+    "議論に限らず、交渉や仕事の目標で、途中から条件が変わる場合にも使われます。"
+  ],
+  "examples": [
+    "「研究が一つでもあれば信じる」と言った人が、研究を示されると「一つでは足りない」と言う。",
+    "目標を達成するたびに上司が目標を引き上げ、評価してくれない。"
+  ],
+  "history": [
+    "英国で生まれた表現とされ、ゴールポストを使う競技に由来します。[@wikipedia-moving-the-goalposts]"
+  ],
+  "conditions": [
+    "議論の前に「何が示されたら、考えを変えますか」と確かめておくと、防ぎやすくなります。"
+  ],
+  "misconceptions": [
+    "基準を見直すこと自体は、必ずしも不誠実ではありません。新しい事実が分かって基準を変えるときは、変えたことと理由を明らかにするかどうかが分かれ目です。"
+  ],
+  "relations": [
+    {
+      "targetId": "nirvana-fallacy",
+      "type": "related",
+      "note": "ゴールポストの移動は基準を後から上げ、ニルヴァーナの誤謬は、はじめから実現できない完璧さを基準にする。"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "信じたくない証拠にだけ厳しい基準を求める点で、ゴールポストの移動は確証バイアスの表れになることがある。"
+    }
+  ],
+  "sources": ["wikipedia-moving-the-goalposts"],
+  "lastReviewedAt": "2026-12-23"
+}

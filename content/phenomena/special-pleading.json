@@ -1,0 +1,72 @@
+{
+  "id": "special-pleading",
+  "slug": "special-pleading",
+  "name": "特別扱いの論法",
+  "reading": "とくべつあつかいのろんぽう",
+  "englishName": "Special pleading",
+  "aliases": [
+    {
+      "name": "特別訴答",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "ダブルスタンダード",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "相手によって基準を変えること全般を指す。特別扱いの論法は、正当な理由のない例外を設ける場合をいう。"
+    },
+    {
+      "name": "二重基準",
+      "type": "popular-name",
+      "language": "ja",
+      "note": "相手によって基準を変えること全般を指す。特別扱いの論法は、正当な理由のない例外を設ける場合をいう。"
+    }
+  ],
+  "summary": "ほかには当てはめる原則を、正当な理由を示さずに、自分や自分に都合のよい場合にだけ当てはめない論法。",
+  "experience": "「列に割り込むのは駄目。でも私は急いでいるから」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "誰にでも当てはまるはずの原則",
+    "mechanism": "理由のない例外を作る"
+  },
+  "description": [
+    "例外を設けること自体は、問題ではありません。ほかの人との違いが、例外を認める理由として通るかどうかが問われます。[@iep-fallacies]",
+    "日常で「ダブルスタンダード」と呼ばれるものの多くは、この形をとります。"
+  ],
+  "examples": [
+    "「経費は細かく申請すべきだ」と言う上司が、自分の分は「忙しいから」と申請しない。",
+    "「占いは科学的に確かめるべきだ。ただし、私の占いは特別なので、実験では測れない」"
+  ],
+  "conditions": [
+    "立場を入れ替えて、「ほかの人が同じ理由を挙げたら、認めるか」と考えると、気づきやすくなります。"
+  ],
+  "misconceptions": [
+    "扱いが違えば、必ず二重基準になるわけではありません。救急車が赤信号を通れるように、誰もが納得できる理由があれば、正当な例外です。"
+  ],
+  "relations": [
+    {
+      "targetId": "self-serving-bias",
+      "type": "related",
+      "note": "特別扱いの論法は自分にだけ例外を認める論じ方で、自己奉仕バイアスは、成功を自分の力、失敗を状況のせいにしやすい傾向を指す。"
+    },
+    {
+      "targetId": "actor-observer-asymmetry",
+      "type": "related",
+      "note": "自分の行動には事情を、他人の行動には性格を見る行為者―観察者バイアスは、特別扱いの論法の背景になりうる。"
+    },
+    {
+      "targetId": "whataboutism",
+      "type": "related",
+      "note": "特別扱いの論法は基準をそろえないことが問題になり、ワットアバウティズムは、基準がそろっていないという指摘を使って元の批判をかわす。"
+    }
+  ],
+  "sources": ["iep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

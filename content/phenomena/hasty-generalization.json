@@ -1,0 +1,69 @@
+{
+  "id": "hasty-generalization",
+  "slug": "hasty-generalization",
+  "name": "早まった一般化",
+  "reading": "はやまったいっぱんか",
+  "englishName": "Hasty generalization",
+  "aliases": [
+    {
+      "name": "軽率な一般化",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "性急な一般化",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "少ない例や偏った例だけを見て、全体もそうだと結論づけてしまう誤り。",
+  "experience": "旅先で親切な人に二人会い、「この国の人はみんな親切だ」。",
+  "categories": ["philosophy", "cognition"],
+  "tags": ["fallacy", "judgment", "statistics"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "少ない例から導いた全体についての結論",
+    "mechanism": "例の数や選ばれ方を確かめずに、全体へ広げる"
+  },
+  "description": [
+    "例から全体を推測することは、日常にも科学にも欠かせません。問題は、例が少なすぎるか、偏っているのに、確かなことのように言い切ることです。"
+  ],
+  "examples": [
+    "一度の故障で「このメーカーの製品はすぐ壊れる」と言う。",
+    "知人の成功談だけをもとに、「この投資は必ずもうかる」と考える。"
+  ],
+  "mechanism": [
+    "数の少ない標本では、偶然による偏りが大きくなります。公平な硬貨でも、3回投げてすべて同じ面が出る確率は25%ありますが、20回続けて同じ面が出ることはほとんどありません。"
+  ],
+  "research": [
+    "心理学者のエイモス・トベルスキーとダニエル・カーネマンは1971年、人は小さな標本でも元の集団によく似ていると考えがちだと論じ、これを「少数の法則」への信念と呼びました。大きな標本で成り立つ「大数の法則」をもじった名です。[@tversky-kahneman-1971]"
+  ],
+  "misconceptions": [
+    "例が一つあれば十分な場合もあります。「すべてのカラスは黒い」という主張を否定するには、黒くないカラスが一羽いれば足ります。"
+  ],
+  "relations": [
+    {
+      "targetId": "cherry-picking",
+      "type": "related",
+      "note": "早まった一般化は少ない例から結論を急ぐ誤りで、チェリー・ピッキングは、都合のよい例だけを選んで示すこと。"
+    },
+    {
+      "targetId": "availability-heuristic",
+      "type": "related",
+      "note": "思い出しやすい例を多いと感じる利用可能性ヒューリスティックは、早まった一般化の一因になりうる。"
+    },
+    {
+      "targetId": "fallacy-of-composition",
+      "type": "confused-with",
+      "note": "どちらも一部から全体を語る。早まった一般化は「ほかの一人ひとりも同じだ」と考え、合成の誤謬は「集まった全体も同じだ」と考える。",
+      "common": "一部の性質を、全体に当てはめる",
+      "difference": "早まった一般化は残りの一つひとつについて、合成の誤謬は一つのまとまりとしての全体について誤る"
+    }
+  ],
+  "sources": ["iep-fallacies", "tversky-kahneman-1971"],
+  "lastReviewedAt": "2026-12-23"
+}

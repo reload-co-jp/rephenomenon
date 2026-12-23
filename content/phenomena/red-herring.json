@@ -1,0 +1,72 @@
+{
+  "id": "red-herring",
+  "slug": "red-herring",
+  "name": "レッド・ヘリング",
+  "reading": "れっどへりんぐ",
+  "englishName": "Red herring",
+  "aliases": [
+    {
+      "name": "論点のすり替え",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "燻製ニシンの虚偽",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "レッドヘリング",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "本題とは関係のない話題を持ち出して、相手や聞き手の注意をそらす論法。",
+  "experience": "「お小遣いの使い道は？」「そういえば、テストが返ってきた」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "議論の話題",
+    "mechanism": "もっともらしい別の話題で、注意を引きつける"
+  },
+  "description": [
+    "名称は「赤いニシン」、つまり燻製にしたニシンのことです。強いにおいで猟犬の注意をそらす、という話から、人を惑わすものを指すようになりました。[@wikipedia-red-herring]",
+    "推理小説では、読者を誤った犯人に導く偽の手がかりも、この名で呼ばれます。[@wikipedia-red-herring]"
+  ],
+  "examples": [
+    "製品の欠陥を問われた企業が、社会貢献活動の実績を長く説明する。",
+    "シャーロック・ホームズの『緋色の研究』では、現場に残されたドイツ語の「復讐」の文字が、ドイツ人の犯行だと思わせます。[@wikipedia-red-herring]"
+  ],
+  "history": [
+    "英国の論客ウィリアム・コベットが1807年、燻製ニシンで猟犬をウサギの跡からそらしたという話を書き、この表現が広まりました。[@wikipedia-red-herring]"
+  ],
+  "misconceptions": [
+    "話がそれることは、意図がなくても起こります。だます意図があったと決めつける前に、「元の質問に戻ってもいいですか」と確かめる方法があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "whataboutism",
+      "type": "narrower",
+      "note": "ワットアバウティズムは、批判した側の別の問題を持ち出して論点をそらす、レッド・ヘリングの一種とみなせる。"
+    },
+    {
+      "targetId": "straw-man",
+      "type": "similar",
+      "note": "どちらも元の論点に答えない論法で、レッド・ヘリングは別の話題を持ち出し、ストローマン論法は相手の主張をゆがめる。",
+      "common": "元の論点への答えになっていない",
+      "difference": "レッド・ヘリングは話題を変え、ストローマン論法は相手の主張を作り変える"
+    },
+    {
+      "targetId": "inattentional-blindness",
+      "type": "related",
+      "note": "レッド・ヘリングは注意を別の話題に向けさせる論法で、非注意性盲目は、注意が別に向いているために目の前のものに気づかない現象。"
+    }
+  ],
+  "sources": ["iep-fallacies", "wikipedia-red-herring"],
+  "lastReviewedAt": "2026-12-23"
+}

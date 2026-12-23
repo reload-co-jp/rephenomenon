@@ -1,0 +1,63 @@
+{
+  "id": "counterexample",
+  "slug": "counterexample",
+  "name": "反例",
+  "reading": "はんれい",
+  "englishName": "Counterexample",
+  "aliases": [
+    {
+      "name": "反証例",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Counter-example",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「すべての〜は…だ」という主張に当てはまらない例。一つ示すだけで、その主張を否定できる。",
+  "experience": "「猫はみんな水が嫌い」「うちの子、お風呂が好きだよ」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "論理学と数学で確立した、一般的な主張を否定する方法。[@wikipedia-counterexample]"
+  },
+  "profile": {
+    "subject": "例外を認めない一般的な主張",
+    "mechanism": "当てはまらない例を、一つ示す"
+  },
+  "description": [
+    "「すべての長方形は正方形だ」という主張は、縦5、横7の長方形を一つ示せば否定できます。賛成の例をいくら集めても証明にはなりませんが、反例は一つで足ります。[@wikipedia-counterexample]"
+  ],
+  "examples": [
+    "「素数はすべて奇数だ」の反例は2です。2は素数ですが、偶数です。"
+  ],
+  "conditions": [
+    "反例が見つかったら、主張を捨てるだけでなく、「2以外の素数はすべて奇数だ」のように条件を加えて、正しい主張に直せることもあります。数学では、こうして定理の成り立つ範囲を確かめます。[@wikipedia-counterexample]"
+  ],
+  "misconceptions": [
+    "「多くの場合」「傾向がある」という主張は、例外が一つあっても否定されません。「喫煙者でも長生きした人がいる」は、「喫煙は病気の危険を高める」への反例にはなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "no-true-scotsman",
+      "type": "related",
+      "note": "真のスコットランド人論法は、反例を示されたときに「本物ではない」と定義を変え、反例を認めずに済ませる論法。"
+    },
+    {
+      "targetId": "falsifiability",
+      "type": "related",
+      "note": "反証可能性は、反例となる観察がありうるかどうかを問い、反例は、実際に主張に反する例を指す。"
+    },
+    {
+      "targetId": "hasty-generalization",
+      "type": "related",
+      "note": "早まった一般化でできた「みんなそうだ」という主張は、反例が一つあれば崩れる。"
+    }
+  ],
+  "sources": ["wikipedia-counterexample"],
+  "lastReviewedAt": "2026-12-23"
+}

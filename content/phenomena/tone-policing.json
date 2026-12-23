@@ -1,0 +1,63 @@
+{
+  "id": "tone-policing",
+  "slug": "tone-policing",
+  "name": "トーン・ポリシング",
+  "reading": "とーんぽりしんぐ",
+  "englishName": "Tone policing",
+  "aliases": [
+    {
+      "name": "トーンポリシング",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Tone argument",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "主張の内容には答えず、話し方や感情的な態度を問題にして、主張を退けたり、論点をそらしたりすること。",
+  "experience": "「言いたいことは分かるけど、その言い方では聞く気になれない」",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["fallacy", "communication", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "社会運動の場から広まった用語。話し方への指摘がすべて不当になるわけではない。[@wikipedia-tone-policing]"
+  },
+  "profile": {
+    "subject": "主張する人の口調や感情",
+    "mechanism": "内容への評価を、話し方への評価に置き換える"
+  },
+  "description": [
+    "怒りながら語られた主張でも、正しいことはあります。話し方の問題と、内容の正しさは、別々に考えられます。",
+    "不当な扱いを受けた人ほど感情を込めて語りやすいため、落ち着いた話し方を条件にすると、当事者の声が届きにくくなると批判されています。[@wikipedia-tone-policing]"
+  ],
+  "examples": [
+    "被害を訴える人に「もっと冷静に話してくれれば聞くのに」と返し、訴えの内容には触れない。"
+  ],
+  "history": [
+    "2010年代半ばまでに、米国の社会運動の中で広く使われるようになりました。2015年にウェブサイト「Everyday Feminism」が公開した漫画も、広まるきっかけの一つになりました。[@wikipedia-tone-policing]"
+  ],
+  "misconceptions": [
+    "暴言や脅しをやめるよう求めることは、トーン・ポリシングとは限りません。話し方を理由に、主張の根拠や結論まで退けるかどうかが分かれ目です。[@wikipedia-tone-policing]"
+  ],
+  "relations": [
+    {
+      "targetId": "ad-hominem",
+      "type": "similar",
+      "note": "どちらも主張の中身に答えない。トーン・ポリシングは話し方を、人身攻撃は話し手の性格や立場を問題にする。",
+      "common": "主張の内容以外のものを理由に、主張を退ける",
+      "difference": "トーン・ポリシングは話し方や感情を、人身攻撃は人物そのものを問題にする"
+    },
+    {
+      "targetId": "appeal-to-emotion",
+      "type": "contrast",
+      "note": "感情に訴える論証は感情を理由に主張を受け入れさせ、トーン・ポリシングは感情的であることを理由に主張を退ける。",
+      "common": "感情を、主張の正しさの判断に持ち込む",
+      "difference": "感情に訴える論証は受け入れさせるために、トーン・ポリシングは退けるために感情を持ち出す"
+    }
+  ],
+  "sources": ["wikipedia-tone-policing"],
+  "lastReviewedAt": "2026-12-23"
+}

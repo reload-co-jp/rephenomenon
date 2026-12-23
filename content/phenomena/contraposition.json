@@ -1,0 +1,87 @@
+{
+  "id": "contraposition",
+  "slug": "contraposition",
+  "name": "対偶",
+  "reading": "たいぐう",
+  "englishName": "Contraposition",
+  "aliases": [
+    {
+      "name": "対偶論法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "対偶法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Contrapositive",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Proof by contrapositive",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「AならばB」を「BでなければAでない」と裏返して言い換えたもの。元の主張と真偽が必ず一致する。",
+  "experience": "「好きなら連絡する」なら、「連絡しないのは好きでないから」？",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "論理学と数学で確立した関係。[@wikipedia-contraposition]"
+  },
+  "profile": {
+    "subject": "「AならばB」の形の主張",
+    "mechanism": "否定して向きを入れ替え、同じ意味の主張に変える"
+  },
+  "description": [
+    "「雨なら上着を着る」の対偶は、「上着を着ていないなら雨ではない」です。[@wikipedia-contraposition]",
+    "向きだけを入れ替えた「逆」と、否定だけをした「裏」は、元の主張が正しくても、正しいとは限りません。"
+  ],
+  "examples": [
+    "「ある整数の2乗が偶数なら、元の整数も偶数である」を示すには、対偶の「元の整数が奇数なら、2乗も奇数である」を示す方が簡単です。"
+  ],
+  "mechanism": [
+    "AがすべてBの中に含まれているなら、Bの外にあるものは、Aの中にもありません。[@wikipedia-contraposition]"
+  ],
+  "experiments": [
+    {
+      "title": "対偶を使う推論の難しさ",
+      "period": "1968年",
+      "method": "「PならばQ」という形の文について、「QでないならPでない」と導けるかを調べる二つの実験を行いました。考え方を切り替えるための手助けも試しました。",
+      "result": "この推論は難しく、手助けをしても導きやすくはなりませんでした。",
+      "sources": ["wason-1968"]
+    }
+  ],
+  "misconceptions": [
+    "日常の文では、機械的に対偶を作ると不自然になることがあります。「叱られないと勉強しない」から「勉強すると叱られる」を作ると、時間の順序や原因の関係まで入れ替わって見えます。"
+  ],
+  "relations": [
+    {
+      "targetId": "affirming-the-consequent",
+      "type": "contrast",
+      "note": "対偶は「AならばB」と真偽が一致するが、後件肯定の誤謬は、一致するとは限らない逆の「BならばA」を正しいとみなす。",
+      "common": "「AならばB」の向きを入れ替えて考える",
+      "difference": "対偶は両方を否定して入れ替えるので正しく、逆は入れ替えるだけなので正しいとは限らない"
+    },
+    {
+      "targetId": "raven-paradox",
+      "type": "related",
+      "note": "ヘンペルのカラスは、「すべてのカラスは黒い」とその対偶「黒くないものはカラスではない」が同じ意味になることから生じる。"
+    },
+    {
+      "targetId": "reductio-ad-absurdum",
+      "type": "confused-with",
+      "note": "どちらも否定から始める証明に使われる。対偶は言い換えた主張を直接証明し、背理法は、結論を否定したときに矛盾が生じることを示す。",
+      "common": "結論の否定を出発点にする",
+      "difference": "対偶による証明は「Aでないこと」を導き、背理法は何らかの矛盾を導く"
+    }
+  ],
+  "sources": ["wikipedia-contraposition", "wason-1968"],
+  "lastReviewedAt": "2026-12-23"
+}

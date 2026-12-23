@@ -1,0 +1,71 @@
+{
+  "id": "disjunctive-syllogism",
+  "slug": "disjunctive-syllogism",
+  "name": "消去法",
+  "reading": "しょうきょほう",
+  "englishName": "Disjunctive syllogism",
+  "aliases": [
+    {
+      "name": "選言三段論法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "選言的三段論法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Process of elimination",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Modus tollendo ponens",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "考えられる選択肢を並べ、当てはまらないものを除いて、残ったものを結論とする論法。",
+  "experience": "鍵は、かばんか机の上。かばんにはない。なら机の上だ。",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument", "decision-making"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "「AまたはB」と「Aではない」からBを導く形は、論理学の正しい推論として確立している。[@wikipedia-disjunctive-syllogism]"
+  },
+  "profile": {
+    "subject": "考えられる選択肢",
+    "mechanism": "当てはまらない選択肢を、順に除く"
+  },
+  "description": [
+    "結論が確実になるのは、正しい答えが選択肢の中に必ず含まれ、除いたものが本当に誤っている場合です。"
+  ],
+  "examples": [
+    "「スープかサラダのどちらかを選ぶ。スープは選ばない。だからサラダを選ぶ」[@wikipedia-disjunctive-syllogism]",
+    "選択問題で、明らかに違う選択肢を消していき、残った答えを選ぶ。"
+  ],
+  "misconceptions": [
+    "「AまたはB」でAが正しいと分かっても、Bが誤りとは限りません。「または」には、両方が成り立つ場合も含まれることがあるからです。"
+  ],
+  "limitations": [
+    "最初の選択肢に漏れがあると、残ったものが正しいとは限りません。「ほかに可能性はないか」を先に確かめる必要があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "deduction",
+      "type": "broader",
+      "note": "消去法は、選択肢がすべて出そろっていれば結論が確実になる、演繹法の一つ。"
+    },
+    {
+      "targetId": "false-dilemma",
+      "type": "contrast",
+      "note": "消去法は選択肢がすべて並んでいるときに正しく働き、誤った二分法は、ほかの選択肢を隠したまま残りを選ばせる。",
+      "common": "選択肢の一方を否定して、残りを結論とする",
+      "difference": "消去法は選択肢がそろっていて、誤った二分法は選択肢が抜けている"
+    }
+  ],
+  "sources": ["wikipedia-disjunctive-syllogism"],
+  "lastReviewedAt": "2026-12-23"
+}

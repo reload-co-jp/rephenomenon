@@ -1,0 +1,66 @@
+{
+  "id": "gohan-ronpo",
+  "slug": "gohan-ronpo",
+  "name": "ご飯論法",
+  "reading": "ごはんろんぽう",
+  "englishName": "Gohan ronpo",
+  "aliases": [
+    {
+      "name": "ごはん論法",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "御飯論法",
+      "type": "variant",
+      "language": "ja"
+    }
+  ],
+  "summary": "質問の言葉をわざと狭い意味に取り、うそはつかずに、質問の意図とは違う答えを返してはぐらかす論法。",
+  "experience": "「朝ご飯は食べた？」「ご飯は食べていません（パンは食べた）」",
+  "categories": ["linguistics", "sociology"],
+  "tags": ["fallacy", "communication", "language"],
+  "classification": ["popular-term", "internet-origin"],
+  "confidence": {
+    "level": "anecdotal",
+    "note": "2018年に日本で生まれた通称。学術用語ではないが、報道などで広く使われた。[@wikipedia-gohan-ronpo]"
+  },
+  "profile": {
+    "subject": "質問に使われた言葉",
+    "mechanism": "言葉を狭く解釈し、隠した部分を伝えない"
+  },
+  "description": [
+    "「朝ご飯」は、普通は朝の食事全体を指します。それを「米のご飯」だけの意味に取れば、パンを食べたのに「ご飯は食べていない」と答えられます。[@wikipedia-gohan-ronpo]",
+    "言葉の上ではうそをついていないので、後から責められても言い逃れができます。一方で、質問した人には、事実と異なる印象が残ります。"
+  ],
+  "examples": [
+    "「会議の記録はありますか」と尋ねられ、手書きのメモがあるのに「正式な議事録はありません」とだけ答える。"
+  ],
+  "history": [
+    "2018年5月、法政大学教授の上西充子が、働き方改革関連法案をめぐる国会答弁を、朝ご飯の問答にたとえてTwitterに投稿しました。これをもとに、ブロガーの紙屋高雪が「ご飯論法」と名づけました。[@wikipedia-gohan-ronpo]",
+    "同じ年のユーキャン新語・流行語大賞で、トップ10に選ばれました。[@wikipedia-gohan-ronpo]"
+  ],
+  "conditions": [
+    "「ご飯に限らず、何か食べましたか」のように、言葉の範囲を広げて聞き直すと、はぐらかしにくくなります。"
+  ],
+  "misconceptions": [
+    "質問の意味を取り違えただけの場合は、ご飯論法とはいえません。意図を分かっていながら、狭い意味で答える点に特徴があります。",
+    "政治の答弁を批判する言葉として広まりましたが、職場や家庭のやり取りにも見られます。"
+  ],
+  "relations": [
+    {
+      "targetId": "equivocation",
+      "type": "similar",
+      "note": "どちらも言葉の意味の幅を利用する。ご飯論法は質問の言葉を狭く取って答え、多義の誤謬は同じ言葉の意味を議論の途中で入れ替える。",
+      "common": "一つの言葉の複数の意味を利用する",
+      "difference": "ご飯論法は質問への答えをはぐらかし、多義の誤謬は誤った結論を導く"
+    },
+    {
+      "targetId": "red-herring",
+      "type": "related",
+      "note": "どちらも質問から逃れる論法で、ご飯論法は答えたように見せかけ、レッド・ヘリングは別の話題に注意を向けさせる。"
+    }
+  ],
+  "sources": ["wikipedia-gohan-ronpo"],
+  "lastReviewedAt": "2026-12-23"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "no-true-scotsman",
+  "slug": "no-true-scotsman",
+  "name": "真のスコットランド人論法",
+  "reading": "しんのすこっとらんどじんろんぽう",
+  "englishName": "No true Scotsman",
+  "aliases": [
+    {
+      "name": "本当のスコットランド人論法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Appeal to purity",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "反例を示されたとき、「それは本物ではない」と定義を後から狭めて、元の主張を守ろうとする論法。",
+  "experience": "「真のファンなら、そんなことは言わない」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["fallacy", "communication", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして知られる。都合に合わせて一般論を救う「その場しのぎの救済」の一種とされる。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "反例を示された一般論",
+    "mechanism": "「本物」の定義を変えて、反例を除く"
+  },
+  "description": [
+    "典型的には、次のように進みます。「スコットランド人は、おかゆに砂糖を入れない」「私のおじはスコットランド人だが、入れている」「真のスコットランド人なら、入れない」。[@wikipedia-no-true-scotsman]",
+    "言い換えた後の主張は、反例が出るたびに「本物ではない」と言えるので、決して間違いになりません。その代わり、現実について何も伝えない主張になっています。"
+  ],
+  "examples": [
+    "「本当に努力した人は必ず報われる」と言い、報われなかった人には「努力が本物ではなかった」と言う。",
+    "仲間が問題を起こすと、「あんな人は、本当の仲間ではない」と言う。"
+  ],
+  "history": [
+    "哲学者アントニー・フルーが、1966年の著書でおかゆの例を挙げました。1975年の著書では、新聞の事件記事を読んだ人が「真のスコットランド人なら、そんなことはしない」と言う例を示しています。[@wikipedia-no-true-scotsman]"
+  ],
+  "misconceptions": [
+    "定義を正確にすることが、すべてこの論法になるわけではありません。「資格を持つ医師なら」のように、反例とは関係なく決まっている基準を使うのは正当です。"
+  ],
+  "relations": [
+    {
+      "targetId": "moving-the-goalposts",
+      "type": "similar",
+      "note": "どちらも反論を受けた後で条件を変える論法で、真のスコットランド人論法は言葉の定義を、ゴールポストの移動は求める証拠の基準を変える。",
+      "common": "反論を受けてから、条件を都合よく変える",
+      "difference": "真のスコットランド人論法は対象の定義を狭め、ゴールポストの移動は証明の基準を上げる"
+    },
+    {
+      "targetId": "in-group-favoritism",
+      "type": "related",
+      "note": "真のスコットランド人論法は、仲間の悪い行いを「本物の仲間ではない」と切り離すために使われることがあり、内集団びいきと結びつきやすい。"
+    }
+  ],
+  "sources": ["iep-fallacies", "wikipedia-no-true-scotsman"],
+  "lastReviewedAt": "2026-12-23"
+}

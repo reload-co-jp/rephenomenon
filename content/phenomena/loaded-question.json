@@ -1,0 +1,80 @@
+{
+  "id": "loaded-question",
+  "slug": "loaded-question",
+  "name": "多重質問の誤謬",
+  "reading": "たじゅうしつもんのごびゅう",
+  "englishName": "Loaded question",
+  "aliases": [
+    {
+      "name": "複合質問の誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Complex question",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Fallacy of many questions",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "まだ認められていない前提を質問の中に含めて、どう答えても前提を認めたことになるようにする論法。",
+  "experience": "「もう浮気はやめたの？」と聞かれ、はいともいいえとも言えない。",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとされるが、質問は議論ではないとして、誤謬に含めない見方もある。[@sep-fallacies]"
+  },
+  "profile": {
+    "subject": "質問に含まれる前提",
+    "mechanism": "前提を問わずに、答えだけを求める"
+  },
+  "description": [
+    "「はい」と答えれば以前していたことを認め、「いいえ」と答えれば今も続けていることを認めてしまいます。実際には、一つの質問に二つの問いが含まれています。",
+    "偏った前提を含む質問は、世論調査にも現れることがあります。[@iep-fallacies]"
+  ],
+  "examples": [
+    "「なぜ、あなたはいつも人の話を聞かないのですか」",
+    "「税金の無駄づかいである、この事業に賛成ですか」と尋ねるアンケート。"
+  ],
+  "history": [
+    "二つの質問を一つであるかのように尋ねる誤りは、アリストテレスが挙げた誤りの一覧に含まれています。[@sep-fallacies]"
+  ],
+  "experiments": [
+    {
+      "title": "「その割れたライト」という尋ね方",
+      "period": "1975年",
+      "participants": "大学生",
+      "method": "自動車事故の映像を見せた後、割れたヘッドライトを見たかを尋ねました。英語の質問文で、あることを前提とする the と、前提としない a を使い分けました。",
+      "result": "前提を含む the で尋ねられた人の方が、映像になかったものでも「見た」と答えやすくなりました。",
+      "sources": ["loftus-zanni-1975"]
+    }
+  ],
+  "conditions": [
+    "答える前に「その前提は正しくありません」と、質問を分けて返す方法があります。"
+  ],
+  "relations": [
+    {
+      "targetId": "false-dilemma",
+      "type": "related",
+      "note": "多重質問の誤謬は「はい」か「いいえ」での答えを迫り、前提が誤っているという第三の答えを隠す点で、誤った二分法と重なる。"
+    },
+    {
+      "targetId": "misinformation-effect",
+      "type": "related",
+      "note": "質問に含まれた前提は、答えだけでなく記憶にも影響しうる。出来事の後に得た情報で記憶が変わる現象は、誤情報効果と呼ばれる。"
+    },
+    {
+      "targetId": "framing-effect",
+      "type": "related",
+      "note": "どちらも尋ね方が答えを左右する。多重質問の誤謬は前提を忍び込ませ、フレーミング効果は同じ内容の表し方の違いによって生じる。"
+    }
+  ],
+  "sources": ["sep-fallacies", "iep-fallacies", "loftus-zanni-1975"],
+  "lastReviewedAt": "2026-12-23"
+}

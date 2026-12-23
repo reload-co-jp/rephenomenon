@@ -1,0 +1,72 @@
+{
+  "id": "modus-ponens",
+  "slug": "modus-ponens",
+  "name": "前件肯定",
+  "reading": "ぜんけんこうてい",
+  "englishName": "Modus ponens",
+  "aliases": [
+    {
+      "name": "肯定式",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "モーダスポネンス",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Affirming the antecedent",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「AならばB」と「Aである」から、「だからBだ」と結論する、正しい推論の形。",
+  "experience": "「雨なら中止」「今日は雨」「じゃあ、中止だね」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "論理学の最も基本的な推論規則の一つ。[@wikipedia-modus-ponens]"
+  },
+  "profile": {
+    "subject": "「AならばB」の形の前提",
+    "mechanism": "条件が満たされたことから、その結果を導く"
+  },
+  "description": [
+    "「AならばB」のAを前件、Bを後件と呼びます。前件が成り立つと確かめるので、前件肯定といいます。"
+  ],
+  "examples": ["「会員なら割引になる。私は会員だ。だから割引になる」"],
+  "history": [
+    "この形をはっきり述べた最初の人物は、アリストテレスの弟子テオプラストスとされています。[@wikipedia-modus-ponens]"
+  ],
+  "experiments": [
+    {
+      "title": "条件が加わると、正しい推論が控えられる",
+      "period": "1989年",
+      "method": "「友人に会えば、芝居に行く」という前提と、「友人に会う」という事実から、「芝居に行く」と結論できるかを判断してもらいました。一部の人には「十分なお金があれば、芝居に行く」という条件も示しました。",
+      "result": "条件が加わると、「芝居に行く」という正しい形の推論を受け入れない人が増えました。人は形だけでなく、前提をどう解釈するかによって推論していると考えられました。",
+      "sources": ["byrne-1989"]
+    }
+  ],
+  "misconceptions": [
+    "形が正しくても、「AならばB」という前提に例外があれば、結論は誤ることがあります。日常の「ならば」は、多くの場合、「普通は」という条件つきで使われます。"
+  ],
+  "relations": [
+    {
+      "targetId": "deduction",
+      "type": "broader",
+      "note": "前件肯定は、演繹法の最も基本的な形の一つ。"
+    },
+    {
+      "targetId": "affirming-the-consequent",
+      "type": "confused-with",
+      "note": "前件肯定は「AならばB」と「A」からBを導く正しい推論で、後件肯定の誤謬は「B」からAを導く誤った推論。",
+      "common": "「AならばB」と、もう一つの前提から結論を導く",
+      "difference": "前件肯定は条件のAを確かめ、後件肯定の誤謬は結果のBを確かめて逆向きに進む"
+    }
+  ],
+  "sources": ["wikipedia-modus-ponens", "byrne-1989"],
+  "lastReviewedAt": "2026-12-23"
+}

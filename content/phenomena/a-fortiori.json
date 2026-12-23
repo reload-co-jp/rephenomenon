@@ -1,0 +1,73 @@
+{
+  "id": "a-fortiori",
+  "slug": "a-fortiori",
+  "name": "ア・フォルティオリ",
+  "reading": "あふぉるてぃおり",
+  "englishName": "Argumentum a fortiori",
+  "aliases": [
+    {
+      "name": "なおさら論法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "より強い理由による論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "A fortiori",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "ある場合に成り立つなら、もっと条件のそろった別の場合には、なおさら成り立つと考える論法。",
+  "experience": "「大人でも持てないのに、子どもに持てるはずがない」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["argument", "communication", "language"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "古くから法律や宗教の解釈でも使われてきた論法。[@wikipedia-a-fortiori]"
+  },
+  "profile": {
+    "subject": "程度の違う二つの場合",
+    "mechanism": "一方で成り立つことを、より強い理由のある場合に広げる"
+  },
+  "description": [
+    "ラテン語で「より強いものから」という意味です。日本語では「まして」「なおさら」「いわんや」という言葉で表されます。",
+    "法律の分野には、条文に書かれていなくても、趣旨からいって当然含まれると読む「勿論解釈」という、よく似た考え方があります。"
+  ],
+  "examples": [
+    "制限速度を10キロ超えると罰金なら、20キロ超えたときも、少なくとも同じ罰金になる。[@wikipedia-a-fortiori]",
+    "先生が5点の加点を断ったなら、10点の加点も断るはずだ。[@wikipedia-a-fortiori]",
+    "「善人でさえ往生できるのだから、悪人はなおさらだ」という『歎異抄』の言葉も、常識とは逆の順序で、この形を使っています。"
+  ],
+  "history": [
+    "ユダヤ教の法の解釈では「カル・ヴァホメル」の名で用いられています。古代インドの論理学にも、似た論法があります。[@wikipedia-a-fortiori]"
+  ],
+  "conditions": [
+    "成り立つのは、二つの場合を同じ物差しで比べられ、理由がその方向に強くなるときです。"
+  ],
+  "misconceptions": [
+    "程度が大きければ、必ずなおさら成り立つわけではありません。「薬を1錠飲めば効く。だから10錠ならもっと効く」は、量が増えると害が出るため、成り立ちません。"
+  ],
+  "relations": [
+    {
+      "targetId": "argument-from-analogy",
+      "type": "similar",
+      "note": "どちらも一つの場合から別の場合を推測する。類推は似ていることを、ア・フォルティオリは、より強い理由があることを根拠にする。",
+      "common": "分かっている場合から、別の場合の結論を導く",
+      "difference": "類推は二つの類似に、ア・フォルティオリは二つの程度の差に基づく"
+    },
+    {
+      "targetId": "slippery-slope",
+      "type": "confused-with",
+      "note": "どちらも一つの場合から、より程度の大きい場合へ話を進める。ア・フォルティオリは同じ理由がより強く当てはまることを示し、滑りやすい坂論法は、次々に事態が進むと予測する。",
+      "common": "程度の違う場合をつなげて論じる",
+      "difference": "ア・フォルティオリは理由の強さを比べ、滑りやすい坂論法は出来事の連鎖を主張する"
+    }
+  ],
+  "sources": ["wikipedia-a-fortiori"],
+  "lastReviewedAt": "2026-12-23"
+}

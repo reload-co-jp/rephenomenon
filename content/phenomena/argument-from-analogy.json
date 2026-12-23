@@ -1,0 +1,71 @@
+{
+  "id": "argument-from-analogy",
+  "slug": "argument-from-analogy",
+  "name": "類推",
+  "reading": "るいすい",
+  "englishName": "Argument from analogy",
+  "aliases": [
+    {
+      "name": "類比推論",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "類推論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "アナロジー",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Analogical reasoning",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "二つのものに似ている点があることを手がかりに、ほかの点も似ているだろうと考える推論。",
+  "experience": "「前の機種と同じ会社だから、操作も似ているはず」",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["argument", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "日常、科学、法律などで使われる推論。強さは、似ている点が結論に関係するかどうかで変わる。[@sep-analogy]"
+  },
+  "profile": {
+    "subject": "似ている二つのもの",
+    "mechanism": "一方で分かっていることを、もう一方にも当てはめる"
+  },
+  "description": [
+    "結論は確実ではなく、支えられる強さにも幅があります。二つのものが同じだと主張するのではなく、似ていることを根拠に、もう一つの共通点を推測します。[@wikipedia-argument-from-analogy]"
+  ],
+  "examples": [
+    "ネズミで効いた薬が、体の仕組みの似ている点から、人にも効くかもしれないと考える。[@wikipedia-argument-from-analogy]",
+    "1932年の英国の裁判では、瓶入り飲料の製造者に、消費者への注意義務があると認められました。この考え方は、修理した昇降機の事故など、似た構造の事件にも類推によって広げられました。[@sep-analogy]"
+  ],
+  "conditions": [
+    "一般に、似ている点が多く、違いが少ないほど説得力が増します。表面が似ているだけの場合より、仕組みや原因の関係が似ている場合の方が、強い類推になります。[@sep-analogy]"
+  ],
+  "misconceptions": [
+    "似ている点の数だけでは、強さは決まりません。結論に関係する共通点かどうかが重要です。[@sep-analogy]"
+  ],
+  "relations": [
+    {
+      "targetId": "false-analogy",
+      "type": "contrast",
+      "note": "類推は結論に関わる共通点をもとに推測し、誤った類推は、関係の薄い共通点や重要な違いを見落としたまま結論を出す。",
+      "common": "似ている点をもとに、一方からもう一方を推測する",
+      "difference": "類推は共通点が結論に関係し、誤った類推は関係しないか、重要な違いがある"
+    },
+    {
+      "targetId": "induction",
+      "type": "broader",
+      "note": "類推は、分かっている事例をもとに別の事例を推測する、帰納法の一種とされる。"
+    }
+  ],
+  "sources": ["sep-analogy", "wikipedia-argument-from-analogy"],
+  "lastReviewedAt": "2026-12-23"
+}

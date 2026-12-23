@@ -1,0 +1,60 @@
+{
+  "id": "affirming-the-consequent",
+  "slug": "affirming-the-consequent",
+  "name": "後件肯定の誤謬",
+  "reading": "こうけんこうていのごびゅう",
+  "englishName": "Affirming the consequent",
+  "aliases": [
+    {
+      "name": "後件肯定",
+      "type": "synonym",
+      "language": "ja"
+    }
+  ],
+  "summary": "「AならばB」と「Bである」から、「だからAだ」と結論してしまう、推論の形の誤り。",
+  "experience": "「雨なら道がぬれる。道がぬれている。だから雨が降った」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["fallacy", "judgment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "推論の形そのものが正しくない、形式的な誤謬の代表例。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "「AならばB」の形の推論",
+    "mechanism": "「AならばB」を「BならばA」と取り違える"
+  },
+  "description": [
+    "「AならばB」のうち、Aを前件、Bを後件と呼びます。道がぬれる原因は、雨のほかに散水や水漏れも考えられるので、Bが成り立ってもAとは限りません。",
+    "裏返しの誤りに「前件否定」があります。「雨なら道がぬれる。雨は降っていない。だから道はぬれていない」という形です。[@iep-fallacies]"
+  ],
+  "examples": [
+    "「犯人は左利きだ。彼は左利きだ。だから彼が犯人だ」",
+    "「優れた人は若いころに失敗している。私は失敗した。だから私は優れている」"
+  ],
+  "mechanism": [
+    "日常の言葉では、「AならばB」が「Aのときだけ、B」の意味で使われることがよくあります。「宿題が終わったら遊んでいい」は、普通、終わらなければ遊べないという意味に受け取られます。"
+  ],
+  "history": [
+    "アリストテレスは、「後件による誤り」を誤りの一覧に含めました。[@sep-fallacies]"
+  ],
+  "misconceptions": [
+    "結論が必ず誤りになるわけではありません。道がぬれていれば、雨の可能性は高まります。「かもしれない」という推測としては役立ちますが、証明にはなりません。"
+  ],
+  "relations": [
+    {
+      "targetId": "syllogism",
+      "type": "contrast",
+      "note": "どちらも二つの前提から結論を導く形をとる。正しい三段論法では前提が正しければ結論も必ず正しいが、後件肯定の誤謬ではそうならない。",
+      "common": "二つの前提から一つの結論を導く",
+      "difference": "三段論法の正しい形は結論を保証し、後件肯定の誤謬は保証しない"
+    },
+    {
+      "targetId": "base-rate-fallacy",
+      "type": "related",
+      "note": "「病気なら陽性になる」から「陽性なら病気だ」と考えるのは後件肯定の誤謬にあたり、基準率の無視とも重なる。"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

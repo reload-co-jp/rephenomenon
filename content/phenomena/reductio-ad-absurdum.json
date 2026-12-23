@@ -1,0 +1,70 @@
+{
+  "id": "reductio-ad-absurdum",
+  "slug": "reductio-ad-absurdum",
+  "name": "背理法",
+  "reading": "はいりほう",
+  "englishName": "Reductio ad absurdum",
+  "aliases": [
+    {
+      "name": "帰謬法",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Proof by contradiction",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "ある主張を仮に正しいとすると矛盾や不合理な結論に行き着くことを示して、その主張を否定する論法。",
+  "experience": "「全員が遅刻してもいいなら、授業はいつ始まるの？」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "数学や哲学で古くから使われてきた、正当な論法。[@wikipedia-reductio-ad-absurdum]"
+  },
+  "profile": {
+    "subject": "否定したい主張",
+    "mechanism": "主張を仮に認め、導かれる矛盾を示す"
+  },
+  "description": [
+    "主張Pを証明したいとき、まず「Pではない」と仮定し、そこから矛盾を導きます。矛盾が出たのは仮定が誤っていたからだと考え、Pが正しいと結論します。[@wikipedia-reductio-ad-absurdum]",
+    "日常の議論では、厳密な矛盾ではなく、常識に照らしておかしな結論を示す形でもよく使われます。"
+  ],
+  "examples": [
+    "「正の分数の中に、最も小さいものがある」と仮定します。それを半分にすると、さらに小さい正の分数になるので矛盾します。よって、最も小さいものはありません。[@wikipedia-reductio-ad-absurdum]",
+    "「例外のない規則はない」と言う人に、「その規則にも例外があるのか」と返す。"
+  ],
+  "history": [
+    "古代ギリシャの哲学と数学で広く使われました。プラトンが描くソクラテスの問答では、相手の主張から受け入れがたい結論を引き出して、考え直させます。ユークリッドやアルキメデスも証明に用いました。[@wikipedia-reductio-ad-absurdum]"
+  ],
+  "limitations": [
+    "矛盾が見つかっても、誤っているのは、途中で使った別の前提かもしれません。",
+    "数学の立場によっては、具体的な例を示さず、背理法だけで「存在する」と証明することを認めません。[@wikipedia-reductio-ad-absurdum]"
+  ],
+  "relations": [
+    {
+      "targetId": "slippery-slope",
+      "type": "confused-with",
+      "note": "どちらも主張を認めた先にある困った結論を示す。背理法は論理的に必ず導かれる結論を示し、滑りやすい坂論法は、起こるかどうか分からない出来事の連鎖に頼る。",
+      "common": "受け入れにくい結論を示して、もとの主張に反対する",
+      "difference": "背理法は論理の上で必ず導かれる矛盾、滑りやすい坂論法は確かめられていない連鎖"
+    },
+    {
+      "targetId": "straw-man",
+      "type": "confused-with",
+      "note": "どちらも相手の主張から不合理な結論を引き出すように見える。背理法は主張を正確に使い、ストローマン論法は主張をゆがめて使う。",
+      "common": "相手の主張を不合理に見せる",
+      "difference": "背理法は元の主張から正しく導き、ストローマン論法は別の主張にすり替える"
+    },
+    {
+      "targetId": "achilles-and-the-tortoise",
+      "type": "related",
+      "note": "アキレスと亀は、運動があると認めると不合理な結論に至ると示そうとする点で、背理法に似た形をとる。"
+    }
+  ],
+  "sources": ["wikipedia-reductio-ad-absurdum"],
+  "lastReviewedAt": "2026-12-23"
+}

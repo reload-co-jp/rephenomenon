@@ -1,0 +1,67 @@
+{
+  "id": "dialectic",
+  "slug": "dialectic",
+  "name": "弁証法",
+  "reading": "べんしょうほう",
+  "englishName": "Dialectic",
+  "aliases": [
+    {
+      "name": "ディアレクティーク",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Dialectics",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Dialectical method",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "対立する考えを突き合わせ、その矛盾を手がかりに、より進んだ考えへ至ろうとする方法。",
+  "experience": "「便利さか安さか」の議論から、両方をかなえる案が生まれた。",
+  "categories": ["philosophy", "sociology"],
+  "tags": ["argument", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "古代から続く哲学の方法。時代や哲学者によって意味が大きく異なる。[@wikipedia-dialectic]"
+  },
+  "profile": {
+    "subject": "対立する考えや概念",
+    "mechanism": "矛盾をきっかけに、考えを作り直す"
+  },
+  "description": [
+    "古代ギリシャでは、異なる意見をもつ人が、対話を通じて真理に近づく方法を指しました。[@wikipedia-dialectic]",
+    "19世紀の哲学者ヘーゲルの弁証法では、対立するのは人どうしではなく、概念どうしです。ある概念が自らと対立するものを生み、その両方を踏まえた概念へ進むと考えました。[@sep-hegel-dialectics]"
+  ],
+  "examples": [
+    "「個人の自由」と「全体の安全」が対立する議論で、どちらかを捨てずに、両方が成り立つ条件を考え直す。"
+  ],
+  "history": [
+    "プラトンは弁証法を哲学の最高の方法と位置づけました。近代にはヘーゲルが体系化し、カール・マルクスとフリードリヒ・エンゲルスは、社会や歴史が物質的な条件の矛盾によって動くという考えに作り替えました。[@wikipedia-dialectic]"
+  ],
+  "misconceptions": [
+    "「正・反・合」の三段階は、ヘーゲルの方法の説明として有名です。しかし、ヘーゲルの議論にはこの型に合わない部分も多く、当てはめすぎないよう注意が促されています。[@sep-hegel-dialectics]",
+    "二つの意見の中間をとる妥協とは異なります。対立が生じた前提を見直し、新しい考えに進むことを目指します。"
+  ],
+  "relations": [
+    {
+      "targetId": "socratic-method",
+      "type": "related",
+      "note": "プラトンが描いたソクラテス式問答法は、対話を通じて考えを改めていく、弁証法の古典的な形とされる。"
+    },
+    {
+      "targetId": "false-dilemma",
+      "type": "contrast",
+      "note": "弁証法は対立する二つの考えから新しい見方を探り、誤った二分法は二つのどちらかを選ばせる。",
+      "common": "対立する二つの立場を扱う",
+      "difference": "弁証法は二つを超える考えを探し、誤った二分法は二つ以外の可能性を隠す"
+    }
+  ],
+  "sources": ["wikipedia-dialectic", "sep-hegel-dialectics"],
+  "lastReviewedAt": "2026-12-23"
+}

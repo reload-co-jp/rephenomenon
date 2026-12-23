@@ -1,0 +1,64 @@
+{
+  "id": "genetic-fallacy",
+  "slug": "genetic-fallacy",
+  "name": "発生論の誤謬",
+  "reading": "はっせいろんのごびゅう",
+  "englishName": "Genetic fallacy",
+  "aliases": [
+    {
+      "name": "起源に訴える誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Fallacy of origins",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "主張や物事を、内容や現状ではなく、起源や出どころだけを理由に評価してしまう誤り。",
+  "experience": "「あの雑誌に載っていた話なら、うそに決まっている」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "誤った論法の一つとして広く認められている。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "主張や物事の起源",
+    "mechanism": "起源への評価を、現在の内容に移す"
+  },
+  "description": [
+    "考えがどこから生まれたかと、その考えが正しいかは、別の問題です。夢で思いついた仮説でも、実験で確かめられれば正しいといえます。",
+    "名称の「発生論」は起源を指す言葉で、遺伝子とは関係がありません。"
+  ],
+  "examples": [
+    "「その習慣は、もともと迷信から始まった。だから、続ける意味はない」",
+    "化学者ケクレがベンゼン環の構造を夢から思いついた、という逸話を理由に、構造そのものを疑う。"
+  ],
+  "misconceptions": [
+    "出どころを気にすることが、いつも誤りになるわけではありません。自分で確かめられない情報では、情報源の信頼性が大切な手がかりになります。起源が結論と関係しない場合に、誤りとなります。[@iep-fallacies]"
+  ],
+  "relations": [
+    {
+      "targetId": "ad-hominem",
+      "type": "similar",
+      "note": "どちらも内容以外の理由で主張を評価する。発生論の誤謬は主張の起源を、人身攻撃は主張した人を問題にする。",
+      "common": "主張の中身を確かめずに評価する",
+      "difference": "発生論の誤謬は出どころや成り立ち全般を、人身攻撃は話し手を問題にする"
+    },
+    {
+      "targetId": "not-invented-here-syndrome",
+      "type": "related",
+      "note": "NIH症候群は外部で生まれたものを避ける傾向で、出どころだけで価値を決める点が、発生論の誤謬と重なる。"
+    },
+    {
+      "targetId": "appeal-to-tradition",
+      "type": "related",
+      "note": "発生論の誤謬は始まり方を、伝統に訴える論証は続いてきた長さを、現在の正しさの根拠にする。"
+    }
+  ],
+  "sources": ["iep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}

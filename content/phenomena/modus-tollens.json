@@ -1,0 +1,87 @@
+{
+  "id": "modus-tollens",
+  "slug": "modus-tollens",
+  "name": "後件否定",
+  "reading": "こうけんひてい",
+  "englishName": "Modus tollens",
+  "aliases": [
+    {
+      "name": "否定式",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "モーダストレンス",
+      "type": "variant",
+      "language": "ja"
+    },
+    {
+      "name": "Denying the consequent",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "「AならばB」と「Bではない」から、「だからAではない」と結論する、正しい推論の形。",
+  "experience": "「在宅なら車がある」「車がない」「留守だね」",
+  "categories": ["philosophy", "mathematics-statistics"],
+  "tags": ["argument", "judgment"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "論理学の基本的な推論規則の一つ。[@wikipedia-modus-tollens]"
+  },
+  "profile": {
+    "subject": "「AならばB」の形の前提",
+    "mechanism": "起こるはずの結果がないことから、条件を否定する"
+  },
+  "description": [
+    "日常では「もしそうなら、こうなっているはずだ。なっていない。だから違う」という考え方として使われます。"
+  ],
+  "examples": [
+    "「電池が切れているなら、時計は止まる。時計は動いている。だから電池は切れていない」",
+    "「彼が犯人なら、現場にいたはずだ。彼は現場にいなかった。だから犯人ではない」というアリバイの考え方。"
+  ],
+  "experiments": [
+    {
+      "title": "4枚カード問題",
+      "period": "1966年に考案",
+      "method": "片面に数字、もう片面に色のあるカードが4枚あり、「3」「8」「青」「赤」が見えています。「偶数の裏は青」という規則を確かめるには、どれをめくるべきかを問う課題です。最初の課題では、数字と文字が使われました。",
+      "result": "正解は「8」と「赤」です。「赤」をめくるには後件否定の考え方が必要です。ウェイソンの研究で正解した人は、1割に届きませんでした。社会の決まりを守っているかを確かめる場面に置き換えると、解きやすくなることも知られています。",
+      "sources": ["wikipedia-wason-selection-task"]
+    }
+  ],
+  "misconceptions": [
+    "「AならばB」と「Aではない」から「Bではない」と結論するのは、前件否定という誤りです。後件否定とは、否定する側が違います。[@wikipedia-modus-tollens]"
+  ],
+  "relations": [
+    {
+      "targetId": "deduction",
+      "type": "broader",
+      "note": "後件否定は、演繹法の基本的な形の一つ。"
+    },
+    {
+      "targetId": "modus-ponens",
+      "type": "similar",
+      "note": "どちらも「AならばB」を使う正しい推論で、前件肯定はAからBを導き、後件否定はBでないことからAでないことを導く。",
+      "common": "「AならばB」から確実な結論を導く",
+      "difference": "前件肯定は条件を確かめて進み、後件否定は結果がないことからさかのぼる"
+    },
+    {
+      "targetId": "contraposition",
+      "type": "related",
+      "note": "「AならばB」を対偶の「BでなければAでない」に置き換えると、後件否定は前件肯定と同じ形になる。"
+    },
+    {
+      "targetId": "falsifiability",
+      "type": "related",
+      "note": "「理論が正しければ、この結果になる」という予測が外れたとき、理論を疑うのは後件否定の形をとる。反証可能性は、理論がそのような予測をもつことを求める。"
+    },
+    {
+      "targetId": "confirmation-bias",
+      "type": "related",
+      "note": "4枚カード問題では、規則に反する例を探す後件否定の確認が見落とされやすい。課題を考えたウェイソンは、確証バイアスが関わると考えた。"
+    }
+  ],
+  "sources": ["wikipedia-modus-tollens", "wikipedia-wason-selection-task"],
+  "lastReviewedAt": "2026-12-23"
+}

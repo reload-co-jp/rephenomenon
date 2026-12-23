@@ -1,0 +1,63 @@
+{
+  "id": "motte-and-bailey",
+  "slug": "motte-and-bailey",
+  "name": "モット・アンド・ベイリー論法",
+  "reading": "もっとあんどべいりーろんぽう",
+  "englishName": "Motte-and-bailey fallacy",
+  "aliases": [
+    {
+      "name": "モットとベイリーの誤謬",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Motte-and-bailey doctrine",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "大胆な主張をしておき、批判されると無難な主張に引き下がり、批判が去るとまた大胆な主張に戻る論法。",
+  "experience": "批判されると「一般論を言っただけ」。翌日、また同じ主張。",
+  "categories": ["philosophy", "linguistics"],
+  "tags": ["fallacy", "communication", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "2005年に提案された比較的新しい用語。提案者自身は、誤謬ではなく「教説」と呼ぶことを好んでいる。[@wikipedia-motte-and-bailey]"
+  },
+  "profile": {
+    "subject": "よく似た、強い主張と弱い主張",
+    "mechanism": "守りやすい主張を盾に、守りにくい主張を保つ"
+  },
+  "description": [
+    "中世ヨーロッパの城の形にたとえた名称です。ベイリーは暮らしやすいが守りにくい中庭、モットは狭くて不便だが守りの堅い丘の上の塔を指します。普段は中庭で過ごし、攻められると塔に逃げ込みます。[@wikipedia-motte-and-bailey]",
+    "無難な主張が認められても、大胆な主張まで認められたことにはなりません。"
+  ],
+  "examples": [
+    "「この水は病気を治す」と宣伝し、批判されると「水分補給は健康に大切だと言っただけだ」と答える。",
+    "「道徳は社会が作ったものだ」という言葉を、「善悪は存在しない」という意味で使い、批判されると「善悪についての考え方は社会の影響を受ける」という意味だと言う。[@wikipedia-motte-and-bailey]"
+  ],
+  "history": [
+    "哲学者ニコラス・シャッケルが2005年の論文で、一部の学者の論じ方を批判するために名づけました。[@shackel-2005] 2014年にブログ「Slate Star Codex」で取り上げられて、広く知られるようになりました。[@wikipedia-motte-and-bailey]"
+  ],
+  "misconceptions": [
+    "批判を受けて主張を弱めることは、誠実な態度でもあります。問題は、弱めたことを認めず、後で元の主張に戻る場合です。",
+    "同じ陣営の別々の人が、それぞれ強い主張と弱い主張をしている場合は、この論法とは限りません。"
+  ],
+  "relations": [
+    {
+      "targetId": "straw-man",
+      "type": "contrast",
+      "note": "どちらも似た二つの主張を入れ替える論法で、モット・アンド・ベイリー論法は自分の主張を、ストローマン論法は相手の主張を入れ替える。",
+      "common": "強さの違う二つの主張を、同じもののように扱う",
+      "difference": "モット・アンド・ベイリー論法は自分の主張を守りやすい形に、ストローマン論法は相手の主張を攻めやすい形に替える"
+    },
+    {
+      "targetId": "hedging",
+      "type": "related",
+      "note": "どちらも主張の強さを変えることに関わる。モット・アンド・ベイリー論法は批判されたときだけ主張を弱め、ヘッジングは、はじめから断定を和らげる。"
+    }
+  ],
+  "sources": ["wikipedia-motte-and-bailey", "shackel-2005"],
+  "lastReviewedAt": "2026-12-23"
+}

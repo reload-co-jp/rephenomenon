@@ -1,0 +1,64 @@
+{
+  "id": "fallacy-fallacy",
+  "slug": "fallacy-fallacy",
+  "name": "誤謬の誤謬",
+  "reading": "ごびゅうのごびゅう",
+  "englishName": "Argument from fallacy",
+  "aliases": [
+    {
+      "name": "誤謬に基づく論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Fallacy fallacy",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Argumentum ad logicam",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "相手の論証に誤りがあるというだけで、結論まで間違っていると決めつけてしまう誤り。",
+  "experience": "「それはストローマン論法。はい、君の負け」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication", "internet"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "推論の形の誤りとして知られる。[@wikipedia-argument-from-fallacy]"
+  },
+  "profile": {
+    "subject": "誤った論証の結論",
+    "mechanism": "論証の失敗を、結論の否定と取り違える"
+  },
+  "description": [
+    "論証に誤りがあると分かっても、言えるのは「その論証では結論を示せていない」ということまでです。同じ結論が、別の正しい根拠で支えられることもあります。[@wikipedia-argument-from-fallacy]"
+  ],
+  "examples": [
+    "「猫は動物だ。タマは動物だ。だからタマは猫だ」という推論は誤りですが、タマが猫ではないとは限りません。[@wikipedia-argument-from-fallacy]",
+    "「有名人が言うから、運動は体によい」という主張を、「権威に訴えているから、運動は体に悪い」と退ける。"
+  ],
+  "conditions": [
+    "論法の名前を挙げるだけで終わらせず、どの前提や、どのつながりに問題があるのかを説明すると、議論が先に進みます。"
+  ],
+  "misconceptions": [
+    "論証の誤りを指摘することに、意味がないわけではありません。根拠が崩れれば、その結論を信じる理由は一つ減ります。"
+  ],
+  "relations": [
+    {
+      "targetId": "ad-hominem",
+      "type": "related",
+      "note": "誤謬の誤謬は論証の欠点を、人身攻撃は話し手の欠点を示しただけで、結論まで否定したつもりになる。"
+    },
+    {
+      "targetId": "affirming-the-consequent",
+      "type": "related",
+      "note": "誤謬の誤謬は、「正しい論証なら結論は正しい」から「正しい論証でなければ結論は誤り」と考えるもので、後件肯定の誤謬と対になる前件否定の形をとる。"
+    }
+  ],
+  "sources": ["wikipedia-argument-from-fallacy"],
+  "lastReviewedAt": "2026-12-23"
+}

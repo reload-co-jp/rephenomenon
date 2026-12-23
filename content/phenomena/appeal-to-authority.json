@@ -1,0 +1,70 @@
+{
+  "id": "appeal-to-authority",
+  "slug": "appeal-to-authority",
+  "name": "権威に訴える論証",
+  "reading": "けんいにうったえるろんしょう",
+  "englishName": "Appeal to authority",
+  "aliases": [
+    {
+      "name": "権威論証",
+      "type": "synonym",
+      "language": "ja"
+    },
+    {
+      "name": "Argument from authority",
+      "type": "english-name",
+      "language": "en"
+    },
+    {
+      "name": "Argumentum ad verecundiam",
+      "type": "english-name",
+      "language": "en"
+    }
+  ],
+  "summary": "権威のある人が言っているというだけで、分野違いや意見の対立を無視して、主張を正しいとみなす論法。",
+  "experience": "「有名な俳優が愛用しているから、体にいいはず」",
+  "categories": ["philosophy", "psychology"],
+  "tags": ["fallacy", "communication"],
+  "classification": ["academic-concept"],
+  "confidence": {
+    "level": "established",
+    "note": "権威を根拠にすること自体は誤りではなく、専門外の権威に頼る場合などが誤りとされる。[@iep-fallacies]"
+  },
+  "profile": {
+    "subject": "主張を支える人物や組織",
+    "mechanism": "話し手の地位や名声を、内容の正しさの代わりにする"
+  },
+  "description": [
+    "専門家の見解に頼ることは、多くの場合もっともな方法です。知識の大半は、自分で確かめずに誰かから学んだものです。[@iep-fallacies]",
+    "問題になるのは、その人が当の分野の専門家ではない場合、専門家の間で意見が割れている場合、発言が正しく引用されていない場合などです。[@iep-fallacies]"
+  ],
+  "examples": [
+    "物理学の賞を受けた人の、栄養についての意見を決め手にする。",
+    "「専門家も認めた」とだけ書かれ、誰が何を認めたのかが分からない広告。"
+  ],
+  "history": [
+    "哲学者ジョン・ロックが『人間知性論』（1690年）で論じたものが、古典的な出典とされています。権威に逆らうのは慎みがないと思わせ、相手を黙らせる論じ方として挙げられました。[@sep-fallacies]"
+  ],
+  "conditions": [
+    "「その分野の専門家か」「ほかの専門家はどう言っているか」「元の発言を確かめられるか」と問うと、頼ってよい権威かどうかを見分けやすくなります。"
+  ],
+  "misconceptions": [
+    "「専門家の意見を引くのは、権威に訴える誤りだ」という批判は、必ずしも当たりません。専門家の間で広く一致した見解は、有力な根拠になります。"
+  ],
+  "relations": [
+    {
+      "targetId": "ad-hominem",
+      "type": "contrast",
+      "note": "どちらも誰が言ったかで主張を評価する。権威に訴える論証は話し手の地位を理由に受け入れ、人身攻撃は話し手の欠点を理由に退ける。",
+      "common": "主張の中身ではなく、話し手を根拠にする",
+      "difference": "権威に訴える論証は受け入れる理由に、人身攻撃は退ける理由に話し手を使う"
+    },
+    {
+      "targetId": "halo-effect",
+      "type": "related",
+      "note": "ある分野での名声が別の分野の発言の信用にまで及ぶ点で、権威に訴える論証にはハロー効果が関わりうる。"
+    }
+  ],
+  "sources": ["iep-fallacies", "sep-fallacies"],
+  "lastReviewedAt": "2026-12-23"
+}
